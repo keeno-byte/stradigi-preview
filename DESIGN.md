@@ -1,0 +1,160 @@
+# Design
+
+## Design Read (Taste Skill, Phase 2)
+
+**Reading this as:** a trust-first B2B service landing site (multi-page: home,
+six system pages, pricing, about/Jason, contact, blog) for non-technical
+small-business trade and professional-service owners, with a
+**confident-operator-editorial** language (direct, first-person, credibility
+before cleverness) — leaning toward native CSS + Tailwind utilities with a
+disciplined one-blue/one-accent/two-font system, restrained motion. Not a
+component-library app; this is `Persuade` mode per Impeccable's surface
+taxonomy, and the audience is exactly the "quiet constraint" case in the
+Taste Skill's own brief-inference section: trust-first commerce overrides
+aesthetic experimentation.
+
+**Mode:** `Persuade` (Impeccable) — the visitor decides and acts; the six
+service pages and pricing are where credibility has to land.
+
+**Redesign classification:** Overhaul. Per `docs/STRADIGI_SOURCE_OF_TRUTH.md`
+§9 and Keeno's explicit instruction, the client's current visual system
+(seven Google font families, six-plus ad hoc blues, 563KB Thrive-built
+homepage) is not a system to preserve — it is evidence of the problem and an
+anti-reference. Content and product truth carry over (PRODUCT.md); the
+visual world is new.
+
+### Dials
+
+| Dial | Value | Why |
+|---|---|---|
+| `DESIGN_VARIANCE` | **6** | Enough asymmetry to feel designed, not templated (Awwwards-anchored: Kasia Siwosz's split/offset rhythm, Catalyze AI's angled card stack) — but well short of Awwwards-chaos (9-10), because the buyer is a roofer deciding whether to trust this company with their bookkeeping and lead flow, not a design-forward SaaS buyer. |
+| `MOTION_INTENSITY` | **4** | Fluid CSS transitions and light `whileInView` scroll-reveals only (Section 5.C pattern). No scroll-hijacking, no parallax, no GSAP pin/scrub. This audience is often on a phone in a truck between jobs — motion has to feel premium, never slow the page down or get in the way of finding the phone number. |
+| `VISUAL_DENSITY` | **4** | Daily-app range. There is real content to carry (six systems, three pricing tiers, FAQ, testimonials) so this isn't art-gallery-empty, but every reference (both Awwwards picks) uses generous whitespace over packed cards. |
+
+Baseline would have been 8/6/4; both VARIANCE and MOTION are pulled down
+from baseline specifically because of the trust-first small-business
+audience, per the Taste Skill's own override table (Section 0.A.6 and 1.A).
+
+### What each Awwwards reference contributes (not literal, structural)
+
+- **Kasia Siwosz — Coaching for Leaders** (monochrome `#191917`/`#FFFFFF`,
+  huge condensed declarative headlines, generous negative space) →
+  contributes the **one-mentor voice and confidence**. Stradigi's headlines
+  should read like Jason talking directly to one business owner, not a
+  feature list. Contributes nothing on color (their palette doesn't fit an
+  audience that needs to trust a company with money and leads, not just
+  aspire to elegance).
+- **Catalyze AI** (navy `#07133b` + green `#1ad079`, clean dashboard-card
+  illustration, stat-trio proof, two-tone CTA panels) → contributes the
+  **credibility/systems structure**: a disciplined two-color palette, a
+  clean way to represent "automation" without a fake dashboard screenshot,
+  and stat-led proof blocks.
+
+Neither reference's copy, imagery, or literal palette ships as-is. Every
+word of copy still traces only to `docs/STRADIGI_SOURCE_OF_TRUTH.md` or
+`references/client-existing/`.
+
+---
+
+## Design system
+
+### Color — one blue, one accent
+
+Deliberately not matching any of the client's six-plus existing blues
+(`#0468BF`, `#005CB9`, `#2F8AE7`, `#3569b4`, `#0177b5`, `#29ace0`,
+`#03a9f4`, `#42b3ea` — source-of-truth §9); those are the ad hoc accumulation
+this rebuild replaces, not source material to average. Blue stays the base
+hue because trust-blue is already the category default for this kind of
+service and Stradigi already trades on it, but it's now **one** deliberate
+blue instead of six accidental ones. Green survives as the single accent
+because it already carries real meaning in their brand (their
+"reduce cost" / financial-clarity green, `#029009`, used ~99 times per
+source-of-truth) and because Catalyze AI proves navy+green reads as
+credible-automation, not just "another blue SaaS site."
+
+```css
+:root {
+  /* Base neutrals - off-black/off-white, never pure */
+  --ink:        #0B1220;   /* primary text, light mode */
+  --paper:      #FAFAF8;   /* primary background, light mode */
+  --paper-dim:  #F1F2F0;   /* section-alternate background, light mode */
+
+  /* Brand blue - one, deliberate, deep (not a Thrive-picker blue) */
+  --blue-900:   #0B2A55;
+  --blue-700:   #123E7A;
+  --blue-500:   #1D5FBF;   /* primary interactive blue */
+  --blue-100:   #E4ECFA;
+
+  /* Accent - single green, used sparingly for growth/results signals */
+  --green-600:  #147A3D;
+  --green-100:  #DFF3E6;
+
+  --radius: 12px;          /* one radius scale, applied everywhere */
+}
+
+[data-theme="dark"] {
+  --ink:        #F2F3F1;
+  --paper:      #0A0E16;
+  --paper-dim:  #10151F;
+  --blue-500:   #4E8CE8;
+  --blue-100:   #16233B;
+  --green-600:  #3FBE73;
+  --green-100:  #10261A;
+}
+```
+
+Accent lock: green appears only for growth/results/positive-outcome signals
+(stat callouts, "what you get" checkmarks, success states) - never as a
+second competing CTA color. Every CTA on the site is the same blue.
+
+### Type — two fonts
+
+- **Display / headlines:** **Sora** (geometric, confident, humanist grotesk
+  - not Inter, not a serif; a serif would misread as "law firm" or "luxury
+  coach," neither of which is this audience). Self-hosted via `@font-face`
+  with `font-display: swap`.
+- **Body / UI:** **Source Sans 3** - built for long-form legibility at
+  small sizes, distinct enough from Sora to pair cleanly, boring in the
+  correct way for a business owner reading pricing terms on a phone.
+
+```css
+--font-display: "Sora", system-ui, sans-serif;
+--font-body: "Source Sans 3", system-ui, sans-serif;
+```
+
+No serif anywhere on the site. No Inter. One radius scale (`--radius:
+12px`, soft-but-not-pill) applied to cards, inputs, and buttons alike.
+
+### Layout
+
+- Container: `max-width: 1200px`, centered, `padding-inline: 1.25rem` on
+  mobile.
+- Breakpoints: 480 / 768 / 1024 / 1280 (standard).
+- Hero: asymmetric split (text left, real photo or six-systems visual
+  right) on desktop per Awwwards-anchored variance; collapses to a single
+  centered column under 768px. Headline max two lines, subtext max ~20
+  words, one primary CTA visible without scrolling - per the Taste Skill's
+  hard hero rules.
+- Section rhythm alternates layout families (asymmetric split, full-width
+  stat band, card grid for the six systems, testimonial strip, FAQ
+  accordion) - no more than two consecutive image+text zig-zag sections.
+
+### Motion
+
+- Entry: `whileInView` fade+rise (`opacity 0→1`, `y: 16px→0`, ~500ms,
+  ease `[0.16,1,0.3,1]`), staggered per section, once-only (`viewport:
+  {once: true}`).
+- Interactive: buttons/cards get a small `-translate-y-[1px]` on `:active`
+  and a soft shadow-lift on hover. No infinite loops, no parallax, no
+  scroll-hijack.
+- Everything above `MOTION_INTENSITY 3` respects `prefers-reduced-motion`
+  and collapses to instant/static.
+
+### What this replaces from the client's current site
+
+Seven Google font families (Manrope, Poppins, Literata, Muli, Inter,
+Roboto, Libre Franklin, Karla) on one page down to two. Six-plus ad hoc
+blues down to one deliberate blue plus one accent. A 563KB Thrive-built
+homepage down to a small, self-hosted font set and no page-builder bloat.
+Logo stays as-is (transparent PNG wordmark, no vector source available) -
+placed, not redrawn.
