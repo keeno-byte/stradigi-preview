@@ -45,11 +45,40 @@ Stop and ask me only for:
     GoHighLevel account
   - Anything reaching into ~/authority-builder-engine
 
-Note on the source-of-truth file: §9 holds verbatim copy pulled from their live
-site. Use it as the raw material for the rebuild's language. You should STILL do
-the Phase 1 wget + screenshot snapshot yourself — the text pull can't capture
-logo, colour, type or layout, and Phase 4's fact cross-check runs against
-references/client-existing/, not against §9.
+READ §2 FIRST — it reorders the whole project. Their site is mid-migration
+between two different positioning strategies and BOTH are live: the nav sells
+"Big Business AI Automation on a Small Business Budget", while /service/* and
+twelve -new pages sell "One Mentor. Six Systems." Some URLs already redirect to
+the new site while the nav still points at the old one. Which one we commit to
+is open question #1 and every other decision follows from it. Don't split the
+difference and don't pick silently — if I haven't answered it yet, build the
+variants on the "One Mentor" positioning (it's the stronger and newer one), say
+clearly that you assumed it, and make the assumption easy to reverse.
+
+§11 lists their credibility numbers, which contradict each other four different
+ways — years in business, number of companies, exit figures, award counts.
+Everything there is tagged CONFLICT and is BLOCKED from the new site until Jason
+picks one version. Do not resolve a CONFLICT by choosing the more impressive
+number. Leave the slot empty and flag it.
+
+§10 is not a rebuild task — it's seven things damaging their site right now,
+including a Thrive Themes demo placeholder still answering a homepage FAQ and
+linking prospects to a competitor. I'm handling that separately with Keeno. Don't
+touch their live site; just don't carry any of it into the new build.
+
+Note on the source-of-truth file: §9 points at references/client-existing/
+wp-extract/ — 32 files of verbatim copy already pulled from their WordPress API,
+including every page body. That's your raw material for language. You should
+STILL do the Phase 1 wget + screenshot snapshot yourself — the text pull can't
+capture logo, colour, type or layout, and Phase 4's fact cross-check runs against
+references/client-existing/.
+
+On design: don't preserve their current visual system. There isn't one to
+preserve — the audit found seven Google font families and six-plus distinct blues
+accumulated ad hoc through three years of Thrive point-and-click edits, on a
+563KB homepage. Their logo exists only as a transparent PNG wordmark; there is no
+SVG anywhere. Treat the existing look as evidence and anti-reference, keep the
+product truth, and build a real system: one blue, one accent, two fonts.
 
 When you've got a winning variant through the ship gate, show me: the mobile and
 desktop screenshots, what you changed from their current site and why, and the
