@@ -1,0 +1,19 @@
+# Scraped third-party sites and screenshots. Source material, not our code —
+# and one of these mirrors is the client's own live site.
+references/
+
+node_modules/
+.next/
+out/
+dist/
+build/
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+*.log
+npm-debug.log*
+.vscode/
+.idea/
