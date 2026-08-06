@@ -1,16 +1,24 @@
 @import url("tokens.css");
 
-/* Self-hosted font faces - swap in real font files at build/deploy time */
+/* Self-hosted variable fonts - real files in assets/fonts/, not a local()
+   guess. A local() fallback made this silently collapse to one system font
+   for any visitor who didn't happen to have Sora/Source Sans 3 installed
+   (i.e. everyone), which defeated the two-font hierarchy DESIGN.md commits
+   to (impeccable detector: single-font finding, 2026-08-06). */
 @font-face {
   font-family: "Sora";
-  src: local("Sora");
+  src: url("../assets/fonts/sora-variable.woff2") format("woff2-variations"),
+       url("../assets/fonts/sora-variable.woff2") format("woff2");
   font-weight: 400 800;
+  font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Source Sans 3";
-  src: local("Source Sans 3"), local("Source Sans Pro");
+  src: url("../assets/fonts/source-sans-3-variable.woff2") format("woff2-variations"),
+       url("../assets/fonts/source-sans-3-variable.woff2") format("woff2");
   font-weight: 400 700;
+  font-style: normal;
   font-display: swap;
 }
 
