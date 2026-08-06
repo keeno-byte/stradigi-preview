@@ -120,9 +120,16 @@ system names carry the voice or fight it.
 
 `[PENDING CRAWL]` — every headline, subhead, body paragraph and CTA from the live
 site, captured exactly, page by page. **This section is the raw material for the
-rebuild's copy** and the thing Phase 4's fact cross-check runs against.
+rebuild's copy.**
 
-Until this section is filled, no page copy should be written.
+**This section is a head start, not the authority.** The authority is
+`references/client-existing/` — the Phase 1 `wget` mirror plus screenshots, which
+is also what Phase 4's fact cross-check runs against, because it captures logo,
+colour, type and layout that a text pull cannot.
+
+So: if this section is still empty when you start, that does **not** block you.
+Do the Phase 1 snapshot and work from it, and fill this section in from what you
+captured. What is *not* allowed is writing page copy from neither source.
 
 ## 10. Open questions for Keeno / Jason
 
