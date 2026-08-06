@@ -158,3 +158,31 @@ blues down to one deliberate blue plus one accent. A 563KB Thrive-built
 homepage down to a small, self-hosted font set and no page-builder bloat.
 Logo stays as-is (transparent PNG wordmark, no vector source available) -
 placed, not redrawn.
+
+### Imagery (added 2026-08-06, `VISUAL_GENERATION_SOP.md`)
+
+The client has zero usable photography (source-of-truth §9) and no
+photo of Jason exists, so the initial build shipped with abstract SVG
+marks only. Added real generated imagery via Pollinations.ai (free
+tier, no client budget spent) for the hero background texture and the
+four "Who we help" vertical cards - all of it is on-brand
+mood/environment imagery (a house roofline, an empty wellness room,
+tools on a workbench, an empty office desk), never a claim about a
+specific real person or client. This does **not** touch the one
+unconditional rule: Jason's own photo stays a labeled placeholder,
+never a generated likeness, per `VISUAL_GENERATION_SOP.md` §1 - that
+rule doesn't bend for "no budget," it's a copyright/right-of-publicity
+question, not a cost question. Two prompts were discarded before
+landing on clean versions: one baked a fake logo-like glyph into an
+open central negative space, one baked garbled fake text onto a tool
+handle - both are the exact failure modes `VISUAL_GENERATION_SOP.md`
+§2 documents, fixed the same way (avoid centered convergent
+compositions; simplify the composition rather than trust "no text" to
+work alone).
+
+**`MOTION_INTENSITY` is unchanged, deliberately.** Adding real imagery
+is a graphics enhancement, not a motion one - it does not itself
+justify raising the dial past the trust-first reasoning in the Design
+Read above. If more motion is wanted later, it needs the same explicit
+confirm-before-override step this session insisted on for a different
+project's WebGL hero, not a quiet default.
