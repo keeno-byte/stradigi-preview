@@ -32,12 +32,14 @@
   position: absolute;
   inset: 0;
   opacity: 0;
+  filter: blur(3px);
   pointer-events: none;
-  transition: opacity 0.25s linear;
+  transition: opacity 0.4s var(--ease), filter 0.4s var(--ease);
 }
 
 .ss-scene.is-active {
   opacity: 1;
+  filter: blur(0);
   pointer-events: auto;
 }
 
