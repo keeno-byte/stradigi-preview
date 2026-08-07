@@ -28,12 +28,33 @@ visual world is new.
 | Dial | Value | Why |
 |---|---|---|
 | `DESIGN_VARIANCE` | **6** | Enough asymmetry to feel designed, not templated (Awwwards-anchored: Kasia Siwosz's split/offset rhythm, Catalyze AI's angled card stack) — but well short of Awwwards-chaos (9-10), because the buyer is a roofer deciding whether to trust this company with their bookkeeping and lead flow, not a design-forward SaaS buyer. |
-| `MOTION_INTENSITY` | **4** | Fluid CSS transitions and light `whileInView` scroll-reveals only (Section 5.C pattern). No scroll-hijacking, no parallax, no GSAP pin/scrub. This audience is often on a phone in a truck between jobs — motion has to feel premium, never slow the page down or get in the way of finding the phone number. |
+| `MOTION_INTENSITY` | ~~4~~ **8, hero only (see override below)** | Original reasoning, kept for the record: fluid CSS transitions and light `whileInView` scroll-reveals only (Section 5.C pattern). No scroll-hijacking, no parallax, no GSAP pin/scrub. This audience is often on a phone in a truck between jobs — motion has to feel premium, never slow the page down or get in the way of finding the phone number. |
 | `VISUAL_DENSITY` | **4** | Daily-app range. There is real content to carry (six systems, three pricing tiers, FAQ, testimonials) so this isn't art-gallery-empty, but every reference (both Awwwards picks) uses generous whitespace over packed cards. |
 
-Baseline would have been 8/6/4; both VARIANCE and MOTION are pulled down
-from baseline specifically because of the trust-first small-business
-audience, per the Taste Skill's own override table (Section 0.A.6 and 1.A).
+Baseline would have been 8/6/4; VARIANCE stays pulled down from baseline
+for the trust-first small-business audience, per the Taste Skill's own
+override table (Section 0.A.6 and 1.A). MOTION_INTENSITY's original pull-down
+reasoning is preserved above but no longer governs the hero — see the
+override note immediately below.
+
+### Motion override (2026-08-07, Keeno, explicit)
+
+The hero section now runs a pinned, scroll-scrubbed 3-scene video journey
+("One Mentor → Six Systems → Unlimited Growth") — the exact GSAP pin/scrub
+pattern the `MOTION_INTENSITY: 4` row above was written to rule out.
+Keeno instructed this directly, after being told the conflict existed, so
+this is a deliberate override, not an oversight — recorded here so a
+future session doesn't read the row above and "correct" the hero back to
+static per stale guidance (this repo's own STALE-CLAIM-001 discipline).
+
+What's **not** overridden: the original audience reasoning (mobile
+trade-owner, one hand on a phone) is still real, so `prefers-reduced-motion`
+gets a genuine static fallback — no pin, no scrub, no autoplay video, just
+the poster frame and copy stacked in reading order
+(`css/scroll-scrub.css`). The override is "this hero may use scroll-hijack
+motion," not "accessibility no longer matters here." Rest-of-page
+`VISUAL_DENSITY`/`DESIGN_VARIANCE` dials and the whileInView-only reveal
+pattern elsewhere on the page are unchanged.
 
 ### What each Awwwards reference contributes (not literal, structural)
 

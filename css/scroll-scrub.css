@@ -1,0 +1,212 @@
+/* Scroll-scrub hero journey — added 2026-08-07, Keeno's explicit override
+ * of DESIGN.md's original MOTION_INTENSITY:4 no-scroll-hijack rule. See
+ * DESIGN.md's "Motion override" note for the full reasoning trail.
+ *
+ * Three real, already-gated video clips (built for the stradigi-motion-test
+ * sandbox, reused here) tell "One Mentor -> Six Systems -> Unlimited
+ * Growth" as one pinned scroll journey before the page hands off into the
+ * existing light-mode content below. Reduced-motion visitors get a static
+ * stacked fallback with no pin/scrub — that's a real accessibility
+ * requirement, not part of what's being overridden.
+ */
+
+.scroll-scrub {
+  position: relative;
+  background: var(--blue-900, #0b2a55);
+  padding: 0;
+}
+
+.ss-track {
+  position: relative;
+  height: 300vh;
+}
+
+.ss-pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.ss-scene {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s linear;
+}
+
+.ss-scene.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.ss-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: var(--blue-900, #0b2a55);
+}
+
+.ss-scene::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 18, 32, 0.55) 0%,
+    rgba(11, 18, 32, 0.15) 35%,
+    rgba(11, 18, 32, 0.35) 75%,
+    rgba(11, 18, 32, 0.85) 100%
+  );
+}
+
+.ss-copy {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem 1.25rem 3.5rem;
+  max-width: 620px;
+  color: #fafaf8;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
+}
+
+.ss-scene.is-active .ss-copy {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ss-kicker {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #8fb6ec;
+  margin-bottom: 0.6rem;
+}
+
+.ss-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 4.5vw, 2.6rem);
+  line-height: 1.15;
+  color: #fafaf8;
+  margin: 0 0 0.75rem;
+}
+
+.ss-body {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #c6d3e8;
+  max-width: 46ch;
+}
+
+.ss-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.ss-tags span {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: var(--radius-pill);
+  padding: 0.3rem 0.85rem;
+  font-size: 0.78rem;
+  color: #dbe6f7;
+}
+
+.ss-cta {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.ss-cta-secondary {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.ss-progress {
+  position: absolute;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 3;
+  display: flex;
+  gap: 0.4rem;
+}
+
+.ss-progress span {
+  width: 22px;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.28);
+  transition: background 0.3s ease;
+}
+
+.ss-progress span.is-active {
+  background: #fafaf8;
+}
+
+@media (min-width: 640px) {
+  .ss-copy {
+    padding: 2.5rem 3rem 4.5rem;
+  }
+}
+
+/* No-JS / JS-failed: show the first scene as a plain static hero, nothing
+ * pinned, nothing hidden. */
+.ss-track {
+  height: 100vh;
+}
+.js .ss-track {
+  height: 300vh;
+}
+.ss-scene:first-child {
+  opacity: 1;
+  pointer-events: auto;
+}
+.js .ss-scene:first-child:not(.is-active) {
+  opacity: 0;
+  pointer-events: none;
+}
+.js .ss-scene.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Reduced motion: static stack, no pin, no scrub, no autoplay video —
+ * this is the real accessibility floor and isn't part of the override. */
+@media (prefers-reduced-motion: reduce) {
+  .ss-track,
+  .js .ss-track {
+    height: auto;
+  }
+  .ss-pin {
+    position: static;
+    height: auto;
+  }
+  .ss-scene,
+  .js .ss-scene {
+    position: relative;
+    opacity: 1;
+    pointer-events: auto;
+    height: 72vh;
+    min-height: 480px;
+  }
+  .ss-copy,
+  .js .ss-scene .ss-copy {
+    opacity: 1;
+    transform: none;
+  }
+  .ss-progress {
+    display: none;
+  }
+}
