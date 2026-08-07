@@ -8,6 +8,8 @@
 <meta name="description" content="Stradigi helps small business owners in Canonsburg, Washington County, and Pittsburgh simplify, automate, and grow with confidence. Real mentorship, real systems." />
 <link rel="stylesheet" href="css/base.css" />
 <link rel="stylesheet" href="css/scroll-scrub.css" />
+<link rel="stylesheet" href="css/interactive.css" />
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
 <style>
   /* Winning system - navy+green, card-led, process over stats (Phase 3 pick) */
 
@@ -492,6 +494,22 @@
       </div>
     </section>
 
+    <section class="mark3d-band" aria-label="The Stradigi mark, interactive">
+      <div class="container mark3d-grid">
+        <div class="mark3d-copy">
+          <p class="eyebrow" style="color:#8fb6ec;">The mark</p>
+          <h2>One Standard. Six Systems. Unlimited Growth.</h2>
+          <p>The same mark that opened this page, now in your hands.</p>
+          <p class="mark3d-hint" aria-hidden="true">Drag to spin</p>
+        </div>
+        <div class="mark3d-stage">
+          <div id="mark3d" class="mark3d" data-glb="assets/3d/stradigi-mark.glb">
+            <img class="mark3d-fallback" src="assets/3d/mark-fallback.jpg" alt="The Stradigi S mark as a dimensional sculpture" />
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="contact" style="background:var(--paper-dim);">
       <div class="container">
         <div class="split-cta reveal">
@@ -552,5 +570,7 @@
 
   <script src="js/main.js"></script>
   <script src="js/scroll-scrub.js"></script>
+  <script src="js/interactive.js"></script>
+  <script src="js/mark-3d.js"></script>
 </body>
 </html>
