@@ -47,14 +47,23 @@ this is a deliberate override, not an oversight — recorded here so a
 future session doesn't read the row above and "correct" the hero back to
 static per stale guidance (this repo's own STALE-CLAIM-001 discipline).
 
+**Widened to page-wide, 2026-08-07 (Keeno, explicit):** "the whole page
+needs to have that type of animation movement." The override now covers
+cinematic scroll-scrub sections anywhere on the landing page, not just
+the hero — first applied to the manifesto ("From chaos to system"
+footage). The technical standard for all such sections is the website
+motion source material (yt-IR1tzLU-r_4, see
+`~/.claude/projects/-Users-keenoarrington/memory/reference_website_motion_source_material.md`):
+JPEG frame-sequence scrubbing on canvas, never `video.currentTime`
+seeking.
+
 What's **not** overridden: the original audience reasoning (mobile
 trade-owner, one hand on a phone) is still real, so `prefers-reduced-motion`
-gets a genuine static fallback — no pin, no scrub, no autoplay video, just
-the poster frame and copy stacked in reading order
-(`css/scroll-scrub.css`). The override is "this hero may use scroll-hijack
-motion," not "accessibility no longer matters here." Rest-of-page
-`VISUAL_DENSITY`/`DESIGN_VARIANCE` dials and the whileInView-only reveal
-pattern elsewhere on the page are unchanged.
+gets a genuine static fallback — no pin, no scrub, just the poster frame
+and copy stacked in reading order (`css/scroll-scrub.css`). The override
+is "this page may use scroll-hijack motion," not "accessibility no longer
+matters here." Rest-of-page `VISUAL_DENSITY`/`DESIGN_VARIANCE` dials are
+unchanged.
 
 ### What each Awwwards reference contributes (not literal, structural)
 
