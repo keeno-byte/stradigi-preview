@@ -1,15 +1,17 @@
-/* Scroll-scrub hero controller — pins the journey section, maps scroll
- * progress to video.currentTime per scene, no library dependency (no
- * bundler in this repo). Skips entirely under prefers-reduced-motion;
- * css/scroll-scrub.css already renders the static poster fallback for
- * that case.
+/* Scroll-scrub hero controller — canvas frame-sequence engine.
  *
- * Progress is lerped (not snapped) toward the raw scroll-derived target -
- * 2026-08-07, per Keeno's "floaty and cinematic" preference after the
- * first version felt stuttery. Raw scroll -> video.currentTime seeks are
- * expensive (keyframe locate + decode), so snapping straight to a fast
- * scroll's target queued up seeks faster than they could resolve. LERP_FACTOR
- * is the one tunable: lower = more lag/floatier, higher = tighter/snappier. */
+ * v2, 2026-08-07: rewritten from video.currentTime seeking to JPEG
+ * frame-sequence swapping per the website motion source material
+ * (yt-IR1tzLU-r_4) and the SOP's Technique B addendum. Seeking a
+ * compressed video costs a keyframe-locate + decode on every scroll
+ * tick; swapping pre-decoded frames on a canvas costs neither, which is
+ * the root-cause fix for scroll jank rather than the earlier lerp-only
+ * mitigation (the lerp survives here as easing, not as the fix).
+ *
+ * Skips entirely under prefers-reduced-motion; css/scroll-scrub.css
+ * renders the static poster fallback for that case. No-JS visitors get
+ * scene 1's poster via the same CSS. LERP_FACTOR is the one feel
+ * tunable: lower = floatier, higher = tighter. */
 (function () {
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var section = document.querySelector(".scroll-scrub");
@@ -21,26 +23,91 @@
   if (!track || !scenes.length) return;
 
   var mobileQuery = window.matchMedia("(max-width: 767px)");
+  var FRAME_COUNT = 60;
+  var LERP_FACTOR = 0.09;
+  var SNAP_EPSILON = 0.0006;
 
-  function syncVideoSources() {
-    var isMobile = mobileQuery.matches;
-    scenes.forEach(function (scene) {
-      var video = scene.querySelector(".ss-video");
-      if (!video) return;
-      var src = isMobile ? video.getAttribute("data-src-mobile") : video.getAttribute("data-src-desktop");
-      if (src && video.getAttribute("src") !== src) {
-        video.setAttribute("src", src);
-      }
-    });
+  function frameUrl(base, index) {
+    var n = String(index + 1);
+    while (n.length < 3) n = "0" + n;
+    return base + "/f_" + n + ".jpg";
   }
 
-  syncVideoSources();
+  var sceneStates = scenes.map(function (scene) {
+    var canvas = scene.querySelector(".ss-canvas");
+    return {
+      el: scene,
+      canvas: canvas,
+      ctx: canvas ? canvas.getContext("2d") : null,
+      frames: [],
+      loaded: 0,
+      loadStarted: false,
+      drawnIndex: -1,
+      base: null,
+    };
+  });
+
+  function activeBase(state) {
+    var attr = mobileQuery.matches ? "data-frames-mobile" : "data-frames-desktop";
+    return state.canvas ? state.canvas.getAttribute(attr) : null;
+  }
+
+  function loadScene(state) {
+    var base = activeBase(state);
+    if (!base || (state.loadStarted && state.base === base)) return;
+    state.loadStarted = true;
+    state.base = base;
+    state.frames = new Array(FRAME_COUNT);
+    state.loaded = 0;
+    state.drawnIndex = -1;
+    for (var i = 0; i < FRAME_COUNT; i++) {
+      (function (idx) {
+        var img = new Image();
+        img.decoding = "async";
+        img.onload = function () {
+          state.loaded++;
+          // First frame in: paint immediately so the canvas is never blank.
+          if (idx === 0 && state.drawnIndex === -1) drawFrame(state, 0);
+        };
+        img.src = frameUrl(base, idx);
+        state.frames[idx] = img;
+      })(i);
+    }
+  }
+
+  function sizeCanvas(state) {
+    var canvas = state.canvas;
+    if (!canvas) return;
+    var rect = canvas.getBoundingClientRect();
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var w = Math.round(rect.width * dpr);
+    var h = Math.round(rect.height * dpr);
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w;
+      canvas.height = h;
+      state.drawnIndex = -1;
+    }
+  }
+
+  function drawFrame(state, index) {
+    var ctx = state.ctx;
+    var img = state.frames[index];
+    if (!ctx || !img || !img.complete || !img.naturalWidth) return;
+    if (state.drawnIndex === index) return;
+    sizeCanvas(state);
+    var cw = state.canvas.width;
+    var ch = state.canvas.height;
+    // cover-fit: fill the canvas, crop the overflow, keep center
+    var scale = Math.max(cw / img.naturalWidth, ch / img.naturalHeight);
+    var dw = img.naturalWidth * scale;
+    var dh = img.naturalHeight * scale;
+    ctx.drawImage(img, (cw - dw) / 2, (ch - dh) / 2, dw, dh);
+    state.drawnIndex = index;
+  }
 
   var activeIndex = -1;
   var currentProgress = 0;
   var rafId = null;
-  var LERP_FACTOR = 0.065;
-  var SNAP_EPSILON = 0.0008;
 
   function setActiveScene(index) {
     if (index === activeIndex) return;
@@ -51,15 +118,9 @@
     dots.forEach(function (dot, i) {
       dot.classList.toggle("is-active", i === index);
     });
-  }
-
-  function scrubVideo(scene, localProgress) {
-    var video = scene.querySelector(".ss-video");
-    if (!video || !video.duration || isNaN(video.duration) || !isFinite(video.duration)) return;
-    var target = localProgress * video.duration;
-    if (Math.abs(video.currentTime - target) > 0.03) {
-      video.currentTime = target;
-    }
+    // Active scene's neighbors get preloaded so transitions never wait.
+    if (sceneStates[index]) loadScene(sceneStates[index]);
+    if (sceneStates[index + 1]) loadScene(sceneStates[index + 1]);
   }
 
   function applyProgress(progress) {
@@ -67,7 +128,11 @@
     var index = Math.min(Math.floor(scenePos), scenes.length - 1);
     var localProgress = Math.min(Math.max(scenePos - index, 0), 1);
     setActiveScene(index);
-    scrubVideo(scenes[index], localProgress);
+    var state = sceneStates[index];
+    if (state) {
+      var frame = Math.min(Math.round(localProgress * (FRAME_COUNT - 1)), FRAME_COUNT - 1);
+      drawFrame(state, frame);
+    }
   }
 
   function computeTargetProgress() {
@@ -103,10 +168,23 @@
     }
   }
 
+  function reloadForViewport() {
+    sceneStates.forEach(function (state) {
+      var base = activeBase(state);
+      if (state.loadStarted && state.base !== base) {
+        state.loadStarted = false;
+        loadScene(state);
+      }
+    });
+  }
+
   setActiveScene(0);
+  loadScene(sceneStates[0]);
+  if (sceneStates[1]) loadScene(sceneStates[1]);
   window.addEventListener("scroll", ensureLoop, { passive: true });
   window.addEventListener("resize", function () {
-    syncVideoSources();
+    reloadForViewport();
+    sceneStates.forEach(function (s) { s.drawnIndex = -1; });
     ensureLoop();
   });
   ensureLoop();
