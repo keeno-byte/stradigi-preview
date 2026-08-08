@@ -42,11 +42,15 @@ window.ScrollTrigger = ScrollTrigger;
 
 if (!prefersReduced) {
   var lenis = new Lenis({
-    duration: 1.05,
-    // Slightly steeper than default so long scroll-driven sections
-    // settle on their trigger points instead of coasting past.
-    easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); },
-    touchMultiplier: 1.6,
+    // lerp, not duration: duration-based easing restarts a fixed-length
+    // ease on every wheel event, which on a long continuous scroll reads
+    // as repeated catch-up rather than one flowing movement. lerp is
+    // frame-rate independent and continuous - smoother through exactly
+    // the long pinned sections this page is built on.
+    lerp: 0.075,
+    wheelMultiplier: 0.9,
+    touchMultiplier: 1.5,
+    syncTouch: true,
   });
   lenis.on("scroll", ScrollTrigger.update);
   window.lenis = lenis;

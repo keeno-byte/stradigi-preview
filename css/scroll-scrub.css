@@ -1,14 +1,14 @@
-/* Scroll-scrub hero journey — added 2026-08-07, Keeno's explicit override
- * of DESIGN.md's original MOTION_INTENSITY:4 no-scroll-hijack rule. See
- * DESIGN.md's "Motion override" note for the full reasoning trail.
+/* Scroll-scrub sections — v3, 2026-08-07.
  *
- * Three real, already-gated video clips (built for the stradigi-motion-test
- * sandbox, reused here) tell "One Mentor -> Six Systems -> Unlimited
- * Growth" as one pinned scroll journey before the page hands off into the
- * existing light-mode content below. Reduced-motion visitors get a static
- * stacked fallback with no pin/scrub — that's a real accessibility
- * requirement, not part of what's being overridden.
- */
+ * Structural change from v2: there are no .ss-scene wrappers any more.
+ * Each section is ONE canvas playing one continuous frame sequence,
+ * with chapter copy stacked on top and crossfaded by scroll progress
+ * (js/scroll-scrub.js). The old per-scene opacity switch is what
+ * produced the visible pulse when scrolling fast; removing scenes
+ * removes the pulse at the source rather than easing it.
+ *
+ * Reduced motion still gets a genuine static fallback: no pin, no
+ * scrub, poster frame plus copy in reading order. */
 
 .scroll-scrub {
   position: relative;
@@ -21,26 +21,20 @@
   height: 300vh;
 }
 
+/* Single-chapter sections (the manifesto) need far less scroll than
+ * the 3-chapter hero. At 220vh it demanded 2.2 screen-heights to play
+ * a 5s clip, which read as being dragged too far down before the next
+ * section arrived (Keeno, 2026-08-07). 150vh keeps the pin long enough
+ * to land the story and releases promptly. */
+.scroll-scrub--single .ss-track {
+  height: 150vh;
+}
+
 .ss-pin {
   position: sticky;
   top: 0;
   height: 100vh;
   overflow: hidden;
-}
-
-.ss-scene {
-  position: absolute;
-  inset: 0;
-  opacity: 0;
-  filter: blur(3px);
-  pointer-events: none;
-  transition: opacity 0.4s var(--ease), filter 0.4s var(--ease);
-}
-
-.ss-scene.is-active {
-  opacity: 1;
-  filter: blur(0);
-  pointer-events: auto;
 }
 
 .ss-poster,
@@ -56,10 +50,11 @@
   background: var(--blue-900, #0b2a55);
 }
 
-.ss-scene::after {
-  content: "";
+.ss-scrim {
   position: absolute;
   inset: 0;
+  z-index: 1;
+  pointer-events: none;
   background: linear-gradient(
     180deg,
     rgba(11, 18, 32, 0.55) 0%,
@@ -69,10 +64,27 @@
   );
 }
 
+.scroll-scrub--single .ss-scrim {
+  background: linear-gradient(
+    90deg,
+    rgba(11, 18, 32, 0.8) 0%,
+    rgba(11, 18, 32, 0.45) 45%,
+    rgba(11, 18, 32, 0.05) 75%
+  );
+}
+
+@media (max-width: 767px) {
+  .scroll-scrub--single .ss-scrim {
+    background: rgba(11, 18, 32, 0.55);
+  }
+}
+
+/* Chapters stack; JS owns opacity/translate so they cross-dissolve on
+ * scroll position instead of switching. */
 .ss-copy {
-  position: relative;
+  position: absolute;
+  inset: auto 0 0 0;
   z-index: 2;
-  height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -80,17 +92,17 @@
   max-width: 620px;
   color: #fafaf8;
   opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
+  transition: opacity 0.12s linear;
+  will-change: opacity, transform;
 }
 
-.ss-scene.is-active .ss-copy {
-  opacity: 1;
-  transform: translateY(0);
+.ss-copy--center {
+  inset: 0 auto 0 0;
+  justify-content: center;
+  padding-bottom: 2rem;
 }
 
 .ss-kicker {
-  font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -107,8 +119,6 @@
 }
 
 .ss-body {
-  font-size: 1rem;
-  line-height: 1.6;
   color: #c6d3e8;
   max-width: 46ch;
 }
@@ -124,40 +134,7 @@
   border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: var(--radius-pill);
   padding: 0.3rem 0.85rem;
-  font-size: 0.78rem;
   color: #dbe6f7;
-}
-
-/* Single-scene scrub sections (e.g. the manifesto): shorter pin, no dots,
- * copy vertically centered against the footage's empty left third. The
- * default scrim fades to near-transparent mid-frame, exactly where
- * centered copy sits, so this variant carries a left-weighted scrim on
- * desktop and a flat darkening on mobile (where footage fills the width). */
-.scroll-scrub--single .ss-scene::after {
-  background: linear-gradient(
-    90deg,
-    rgba(11, 18, 32, 0.8) 0%,
-    rgba(11, 18, 32, 0.45) 45%,
-    rgba(11, 18, 32, 0.05) 75%
-  );
-}
-@media (max-width: 767px) {
-  .scroll-scrub--single .ss-scene::after {
-    background: rgba(11, 18, 32, 0.55);
-  }
-}
-.scroll-scrub--single .ss-track,
-.js .scroll-scrub--single .ss-track {
-  height: 100vh;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .js .scroll-scrub--single .ss-track {
-    height: 220vh;
-  }
-}
-.ss-copy--center {
-  justify-content: center;
-  padding-bottom: 2rem;
 }
 
 .ss-cta {
@@ -199,53 +176,42 @@
   }
 }
 
-/* No-JS / JS-failed: show the first scene as a plain static hero, nothing
- * pinned, nothing hidden. */
+/* No-JS: first chapter visible, nothing pinned. */
 .ss-track {
   height: 100vh;
 }
 .js .ss-track {
   height: 300vh;
 }
-.ss-scene:first-child {
-  opacity: 1;
-  pointer-events: auto;
+.js .scroll-scrub--single .ss-track {
+  height: 150vh;
 }
-.js .ss-scene:first-child:not(.is-active) {
-  opacity: 0;
-  pointer-events: none;
-}
-.js .ss-scene.is-active {
+html:not(.js) .ss-copy {
+  position: relative;
   opacity: 1;
-  pointer-events: auto;
 }
 
-/* Reduced motion: static stack, no pin, no scrub — poster frames only.
- * This is the real accessibility floor and isn't part of the override. */
+/* Reduced motion: static stack, poster only, copy in reading order. */
 @media (prefers-reduced-motion: reduce) {
-  .ss-canvas {
-    display: none;
-  }
   .ss-track,
-  .js .ss-track {
+  .js .ss-track,
+  .js .scroll-scrub--single .ss-track {
     height: auto;
   }
   .ss-pin {
     position: static;
     height: auto;
+    min-height: 70vh;
   }
-  .ss-scene,
-  .js .ss-scene {
+  .ss-canvas {
+    display: none;
+  }
+  .ss-copy {
     position: relative;
-    opacity: 1;
-    pointer-events: auto;
-    height: 72vh;
-    min-height: 480px;
-  }
-  .ss-copy,
-  .js .ss-scene .ss-copy {
-    opacity: 1;
-    transform: none;
+    inset: auto;
+    opacity: 1 !important;
+    transform: none !important;
+    padding-top: 3rem;
   }
   .ss-progress {
     display: none;

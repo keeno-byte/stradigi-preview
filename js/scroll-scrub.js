@@ -1,21 +1,31 @@
-/* Scroll-scrub controller — canvas frame-sequence engine.
+/* Scroll-scrub — one continuous canvas sequence per section.
  *
- * v2, 2026-08-07: rewritten from video.currentTime seeking to JPEG
- * frame-sequence swapping per the website motion source material
- * (yt-IR1tzLU-r_4) and the SOP's Technique B addendum. Seeking a
- * compressed video costs a keyframe-locate + decode on every scroll
- * tick; swapping pre-decoded frames on a canvas costs neither, which is
- * the root-cause fix for scroll jank rather than the earlier lerp-only
- * mitigation (the lerp survives here as easing, not as the fix).
+ * v3, 2026-08-07. Two architectural changes over v2, both fixing
+ * artefacts Keeno saw rather than theory:
  *
- * v2.1: generalized to any number of .scroll-scrub sections on a page
- * (hero journey + manifesto), each with its own scenes and progress.
- * Per-canvas frame count via data-frame-count (default 60).
+ * 1. NO SCENE SWITCHING. The hero was three .ss-scene blocks with a
+ *    CSS opacity crossfade between them, and scrolling fast caught
+ *    that switch as a visible pulse. But the three "scenes" were only
+ *    ever consecutive slices of ONE continuous take, split so the copy
+ *    could change. So the film is now a single 180-frame sequence on a
+ *    single canvas, and only the CHAPTER COPY crossfades at progress
+ *    thresholds. There is no visual switch left to pulse.
  *
- * Skips entirely under prefers-reduced-motion; css/scroll-scrub.css
- * renders the static poster fallback for that case. No-JS visitors get
- * each scene's poster via the same CSS. LERP_FACTOR is the one feel
- * tunable: lower = floatier, higher = tighter. */
+ * 2. FULLY DECODED BEFORE SCRUB. v2 drew the nearest already-loaded
+ *    frame while the rest streamed in, so pulling fast held a stale
+ *    frame and then snapped forward - the "weird refresh." Now every
+ *    frame of a section is fetched AND decode()'d before that section
+ *    will scrub at all; until then it holds frame 0, which is a stable
+ *    picture rather than a jumping one. Preloading starts on idle
+ *    right after load, not on approach, so it is almost always ready
+ *    before the visitor arrives.
+ *
+ * Frame blending (draw frame N, blend N+1 over it by the fractional
+ * part) carries over from v2 - that is what turns 12fps stills into
+ * continuous motion instead of stepping.
+ *
+ * Reduced motion: the whole module bails and css/scroll-scrub.css
+ * shows the poster. No-JS: same. */
 (function () {
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduceMotion) return;
@@ -24,70 +34,69 @@
   if (!sections.length) return;
 
   var mobileQuery = window.matchMedia("(max-width: 767px)");
-  // Lenis (js/motion-core.js) now supplies scroll momentum, so this
-  // only needs light residual smoothing; the old 0.07 compounded with
-  // Lenis into visible lag.
-  var LERP_FACTOR = 0.2;
-  var SNAP_EPSILON = 0.0006;
+  // Light residual smoothing only: Lenis (js/motion-core.js) supplies
+  // the scroll momentum, and stacking a heavy lerp on top reads as lag.
+  var LERP = 0.22;
+  var SNAP = 0.0004;
 
-  function frameUrl(base, index) {
-    var n = String(index + 1);
-    while (n.length < 3) n = "0" + n;
-    return base + "/f_" + n + ".jpg";
+  function pad(n) {
+    var s = String(n);
+    while (s.length < 3) s = "0" + s;
+    return s;
   }
 
   function initSection(section) {
     var track = section.querySelector(".ss-track");
-    var scenes = Array.prototype.slice.call(section.querySelectorAll(".ss-scene"));
+    var canvas = section.querySelector(".ss-canvas");
+    if (!track || !canvas) return null;
+
+    var ctx = canvas.getContext("2d");
+    var count = parseInt(canvas.getAttribute("data-frame-count"), 10) || 60;
+    var chapters = Array.prototype.slice.call(section.querySelectorAll(".ss-copy[data-from]"));
     var dots = Array.prototype.slice.call(section.querySelectorAll(".ss-progress span"));
-    if (!track || !scenes.length) return null;
 
-    var sceneStates = scenes.map(function (scene) {
-      var canvas = scene.querySelector(".ss-canvas");
-      return {
-        el: scene,
-        canvas: canvas,
-        ctx: canvas ? canvas.getContext("2d") : null,
-        frameCount: canvas ? (parseInt(canvas.getAttribute("data-frame-count"), 10) || 60) : 60,
-        frames: [],
-        loaded: 0,
-        loadStarted: false,
-        drawnIndex: -1,
-        base: null,
-      };
-    });
+    var frames = new Array(count);
+    var ready = false;
+    var base = null;
+    var drawn = null;
+    var current = 0;
+    var rafId = null;
 
-    function activeBase(state) {
-      var attr = mobileQuery.matches ? "data-frames-mobile" : "data-frames-desktop";
-      return state.canvas ? state.canvas.getAttribute(attr) : null;
+    function activeBase() {
+      return canvas.getAttribute(mobileQuery.matches ? "data-frames-mobile" : "data-frames-desktop");
     }
 
-    function loadScene(state) {
-      if (!state) return;
-      var base = activeBase(state);
-      if (!base || (state.loadStarted && state.base === base)) return;
-      state.loadStarted = true;
-      state.base = base;
-      state.frames = new Array(state.frameCount);
-      state.loaded = 0;
-      state.drawnIndex = -1;
-      for (var i = 0; i < state.frameCount; i++) {
+    function load() {
+      var want = activeBase();
+      if (!want || base === want) return;
+      base = want;
+      ready = false;
+      drawn = null;
+      var pending = new Array(count);
+      for (var i = 0; i < count; i++) {
         (function (idx) {
           var img = new Image();
           img.decoding = "async";
-          img.onload = function () {
-            state.loaded++;
-            if (idx === 0 && state.drawnIndex === -1) drawBlended(state, 0);
-          };
-          img.src = frameUrl(base, idx);
-          state.frames[idx] = img;
+          img.src = base + "/f_" + pad(idx + 1) + ".jpg";
+          frames[idx] = img;
+          pending[idx] = (img.decode ? img.decode() : Promise.resolve())
+            .catch(function () { /* a single bad frame must not block the set */ });
         })(i);
       }
+      // Paint frame 0 the moment it exists so the canvas is never blank.
+      if (frames[0].decode) {
+        frames[0].decode().then(function () { if (!ready) paint(0); }).catch(function () {});
+      } else {
+        frames[0].onload = function () { if (!ready) paint(0); };
+      }
+      Promise.all(pending).then(function () {
+        if (base !== want) return; // viewport changed mid-flight
+        ready = true;
+        wake();
+      });
     }
 
-    function sizeCanvas(state) {
-      var canvas = state.canvas;
-      if (!canvas) return;
+    function sizeCanvas() {
       var rect = canvas.getBoundingClientRect();
       var dpr = Math.min(window.devicePixelRatio || 1, 2);
       var w = Math.round(rect.width * dpr);
@@ -95,147 +104,116 @@
       if (canvas.width !== w || canvas.height !== h) {
         canvas.width = w;
         canvas.height = h;
-        state.drawnIndex = -1;
+        drawn = null;
       }
     }
 
-    function frameReady(state, index) {
-      var img = state.frames[index];
-      return img && img.complete && img.naturalWidth ? img : null;
-    }
-
-    // Nearest loaded frame at or below the target, so loading gaps hold
-    // the last good frame instead of jumping forward and back (the
-    // "pulse" seen 2026-08-07).
-    function nearestLoadedBelow(state, index) {
-      for (var i = index; i >= 0; i--) {
-        if (frameReady(state, i)) return i;
-      }
-      return -1;
-    }
-
-    function drawCover(state, img, alpha) {
-      var ctx = state.ctx;
-      var cw = state.canvas.width;
-      var ch = state.canvas.height;
+    function cover(img, alpha) {
+      var cw = canvas.width, ch = canvas.height;
       var scale = Math.max(cw / img.naturalWidth, ch / img.naturalHeight);
-      var dw = img.naturalWidth * scale;
-      var dh = img.naturalHeight * scale;
+      var dw = img.naturalWidth * scale, dh = img.naturalHeight * scale;
       ctx.globalAlpha = alpha;
       ctx.drawImage(img, (cw - dw) / 2, (ch - dh) / 2, dw, dh);
       ctx.globalAlpha = 1;
     }
 
-    // Continuous scrub: draw the frame below the fractional position,
-    // then blend the next frame on top by the fractional part. Turns
-    // 12fps extracted stills into smooth apparent motion instead of
-    // visible stepping.
-    function drawBlended(state, framePos) {
-      if (!state.ctx) return;
-      var lower = Math.floor(framePos);
-      var frac = framePos - lower;
-      var loadedLower = nearestLoadedBelow(state, lower);
-      if (loadedLower === -1) return;
-      var imgA = state.frames[loadedLower];
-      var imgB = loadedLower === lower ? frameReady(state, lower + 1) : null;
-      var key = loadedLower + (imgB ? frac.toFixed(3) : "");
-      if (state.drawnIndex === key) return;
-      sizeCanvas(state);
-      drawCover(state, imgA, 1);
-      if (imgB && frac > 0.001) drawCover(state, imgB, frac);
-      state.drawnIndex = key;
+    function usable(i) {
+      var img = frames[i];
+      return img && img.complete && img.naturalWidth ? img : null;
     }
 
-    var activeIndex = -1;
-    var currentProgress = 0;
-    var rafId = null;
+    function paint(pos) {
+      var lower = Math.max(0, Math.min(Math.floor(pos), count - 1));
+      var frac = pos - lower;
+      var a = usable(lower);
+      if (!a) return;
+      var b = frac > 0.001 ? usable(lower + 1) : null;
+      var key = lower + (b ? "-" + frac.toFixed(3) : "");
+      if (drawn === key) return;
+      sizeCanvas();
+      cover(a, 1);
+      if (b) cover(b, frac);
+      drawn = key;
+    }
 
-    function setActiveScene(index) {
-      if (index === activeIndex) return;
-      activeIndex = index;
-      scenes.forEach(function (scene, i) {
-        scene.classList.toggle("is-active", i === index);
+    // Chapter handoff. NOT a 50/50 cross-dissolve: two different
+    // headlines at half opacity in the same spot render as illegible
+    // overlapping mush (seen 2026-08-07 at the boundary). Instead the
+    // outgoing chapter clears BEFORE the incoming one arrives, leaving
+    // a short beat of pure image between them - which is how film
+    // actually handles a chapter change - and each moves vertically so
+    // the handoff reads as motion rather than a blink.
+    function updateChapters(p) {
+      var band = 0.05;
+      chapters.forEach(function (el, i) {
+        var from = parseFloat(el.getAttribute("data-from"));
+        var to = parseFloat(el.getAttribute("data-to"));
+        // Windows are strictly sequential: a chapter rises AFTER its
+        // own `from` (not before it, which was the bug - that overlapped
+        // the previous chapter's exit) and clears after its `to`.
+        var o;
+        if (p < from) {
+          o = 0;
+        } else if (from > 0 && p < from + band) {
+          o = (p - from) / band;               // rising in
+        } else if (to < 1 && p > to + band) {
+          o = 0;
+        } else if (to < 1 && p > to) {
+          o = 1 - (p - to) / band;             // clearing out
+        } else {
+          o = 1;
+        }
+        o = Math.max(0, Math.min(1, o));
+        el.style.opacity = o;
+        el.style.pointerEvents = o > 0.6 ? "auto" : "none";
+        // Outgoing lifts away, incoming rises into place.
+        var dir = (to < 1 && p > to) ? -1 : 1;
+        el.style.transform = "translateY(" + (dir * (1 - o) * 26).toFixed(1) + "px)";
+        if (dots[i]) dots[i].classList.toggle("is-active", o > 0.6);
       });
-      dots.forEach(function (dot, i) {
-        dot.classList.toggle("is-active", i === index);
-      });
-      loadScene(sceneStates[index]);
-      loadScene(sceneStates[index + 1]);
     }
 
-    function applyProgress(progress) {
-      var scenePos = progress * scenes.length;
-      var index = Math.min(Math.floor(scenePos), scenes.length - 1);
-      var localProgress = Math.min(Math.max(scenePos - index, 0), 1);
-      setActiveScene(index);
-      var state = sceneStates[index];
-      if (state) {
-        var last = state.frameCount - 1;
-        drawBlended(state, Math.min(localProgress * last, last));
-      }
-    }
-
-    function computeTargetProgress() {
+    function target() {
       var rect = track.getBoundingClientRect();
       var scrollable = track.offsetHeight - window.innerHeight;
-      if (scrollable <= 0 || rect.bottom < 0 || rect.top > window.innerHeight) {
-        return null;
-      }
+      if (scrollable <= 0) return null;
+      if (rect.bottom < -200 || rect.top > window.innerHeight + 200) return null;
       return Math.min(Math.max(-rect.top / scrollable, 0), 1);
     }
 
     function loop() {
-      var target = computeTargetProgress();
-      if (target === null) {
-        rafId = null;
-        return;
-      }
-      var delta = target - currentProgress;
-      if (Math.abs(delta) < SNAP_EPSILON) {
-        currentProgress = target;
-        applyProgress(currentProgress);
-        rafId = null;
-        return;
-      }
-      currentProgress += delta * LERP_FACTOR;
-      applyProgress(currentProgress);
-      rafId = requestAnimationFrame(loop);
+      var t = target();
+      if (t === null) { rafId = null; return; }
+      var delta = t - current;
+      var settled = Math.abs(delta) < SNAP;
+      current = settled ? t : current + delta * LERP;
+      updateChapters(current);
+      // Hold frame 0 until the whole set is decoded: a stable picture
+      // beats one that jumps forward when stragglers arrive.
+      paint(ready ? current * (count - 1) : 0);
+      rafId = settled ? null : requestAnimationFrame(loop);
     }
 
-    function ensureLoop() {
-      if (rafId === null) {
-        rafId = requestAnimationFrame(loop);
-      }
+    function wake() {
+      if (rafId === null) rafId = requestAnimationFrame(loop);
     }
 
-    function reloadForViewport() {
-      sceneStates.forEach(function (state) {
-        var base = activeBase(state);
-        if (state.loadStarted && state.base !== base) {
-          state.loadStarted = false;
-          loadScene(state);
-        }
-        state.drawnIndex = -1;
-      });
-    }
+    load();
+    updateChapters(0);
+    wake();
 
-    setActiveScene(0);
-    loadScene(sceneStates[0]);
-    loadScene(sceneStates[1]);
-    ensureLoop();
-
-    return { ensureLoop: ensureLoop, reloadForViewport: reloadForViewport };
+    return {
+      wake: wake,
+      reload: function () { load(); drawn = null; wake(); },
+    };
   }
 
   var controllers = sections.map(initSection).filter(Boolean);
 
   window.addEventListener("scroll", function () {
-    controllers.forEach(function (c) { c.ensureLoop(); });
+    controllers.forEach(function (c) { c.wake(); });
   }, { passive: true });
   window.addEventListener("resize", function () {
-    controllers.forEach(function (c) {
-      c.reloadForViewport();
-      c.ensureLoop();
-    });
+    controllers.forEach(function (c) { c.reload(); });
   });
 })();
