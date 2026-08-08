@@ -1,0 +1,239 @@
+/* Scroll choreography + readability pass — 2026-08-07.
+ *
+ * Two jobs:
+ * 1. Element-level motion primitives (see js/choreography.js) that move
+ *    content THROUGH the horizontal space rather than fading it in
+ *    place - the thing the reference site does and this build was
+ *    missing.
+ * 2. Type sizes raised for an older readership (Keeno: "older people
+ *    will be looking at this site, the font is too small in the
+ *    subsections"). Nothing below 1rem/16px anywhere in body copy;
+ *    supporting text lands at 1.05rem. */
+
+/* ---------- Readability: type floor for an older audience -------- */
+body {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.section-head p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.cell p,
+.vertical-card p,
+.step p,
+.price-card p.desc,
+.post-card p,
+.addon-card p,
+.split-panel p,
+.mark3d-copy > p,
+.bio-body p,
+.ss-body {
+  font-size: 1.08rem;
+  line-height: 1.62;
+}
+
+.price-card li,
+.quote-card cite,
+.site-footer,
+.site-footer a,
+.footer-bottom,
+.post-card time,
+.spotlight-quote cite {
+  font-size: 1.02rem;
+}
+
+.cell h3,
+.vertical-card h3,
+.post-card h3,
+.addon-card h3 {
+  font-size: 1.18rem;
+}
+
+.eyebrow,
+.ss-kicker,
+.mark3d-hint {
+  font-size: 0.86rem;
+}
+
+.ss-tags span,
+.tags span {
+  font-size: 0.9rem;
+}
+
+/* Inline utility overrides used across pages for small print */
+.fine-print,
+[style*="font-size:0.95rem"],
+[style*="font-size:0.9rem"],
+[style*="font-size:0.85rem"] {
+  font-size: 1.02rem !important;
+  line-height: 1.6;
+}
+
+/* ---------- Motion primitives ------------------------------------ */
+/* Content is visible by default; only .cx-ready (set by JS when motion
+ * is allowed) opts into the hidden-then-revealed state. */
+.cx-ready .cx-left,
+.cx-ready .cx-right,
+.cx-ready .cx-up {
+  opacity: 0;
+  transition: opacity 0.85s var(--ease), transform 0.95s var(--ease);
+  will-change: transform, opacity;
+}
+
+.cx-ready .cx-left {
+  transform: translate3d(-70px, 0, 0);
+}
+
+.cx-ready .cx-right {
+  transform: translate3d(70px, 0, 0);
+}
+
+.cx-ready .cx-up {
+  transform: translate3d(0, 44px, 0);
+}
+
+.cx-ready .cx-left.cx-in,
+.cx-ready .cx-right.cx-in,
+.cx-ready .cx-up.cx-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Staggered children: each subsequent child arrives a beat later. */
+.cx-ready .cx-stagger > * {
+  opacity: 0;
+  transform: translate3d(0, 38px, 0);
+  transition: opacity 0.8s var(--ease), transform 0.9s var(--ease);
+}
+
+.cx-ready .cx-stagger.cx-in > * {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.cx-ready .cx-stagger.cx-in > *:nth-child(1) { transition-delay: 0ms; }
+.cx-ready .cx-stagger.cx-in > *:nth-child(2) { transition-delay: 90ms; }
+.cx-ready .cx-stagger.cx-in > *:nth-child(3) { transition-delay: 180ms; }
+.cx-ready .cx-stagger.cx-in > *:nth-child(4) { transition-delay: 270ms; }
+.cx-ready .cx-stagger.cx-in > *:nth-child(5) { transition-delay: 360ms; }
+.cx-ready .cx-stagger.cx-in > *:nth-child(6) { transition-delay: 450ms; }
+
+/* Word-mask headline reveal. The mask is inline-block (NOT block - a
+ * block mask puts one word per line, the freight-motion-site bug), and
+ * the space between words lives outside the mask so it can't be
+ * trimmed. */
+.cx-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  /* Pad the mask below the baseline or overflow:hidden shears the
+   * descenders off y/p/g/j; the negative margin keeps line rhythm. */
+  padding-bottom: 0.18em;
+  margin-bottom: -0.18em;
+}
+
+.cx-word-inner {
+  display: inline-block;
+  transform: translate3d(0, 100%, 0);
+  transition: transform 0.9s var(--ease);
+}
+
+.cx-ready .cx-words.cx-in .cx-word-inner {
+  transform: translate3d(0, 0, 0);
+}
+
+.cx-static .cx-word-inner {
+  transform: none;
+}
+
+/* Continuous scroll-linked drift host: transform is written by JS each
+ * frame, so no transition here (that would fight the rAF loop). */
+[data-drift],
+[data-drift-y] {
+  will-change: transform;
+}
+
+/* ---------- Cross-frame band: an object that carries content ------ */
+/* The reference's signature move - a large object travelling across
+ * the viewport, content riding with it. */
+.cx-band {
+  position: relative;
+  overflow: hidden;
+  background: var(--paper-dim);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.cx-band-art {
+  position: absolute;
+  top: 50%;
+  right: -6%;
+  width: min(46%, 520px);
+  transform: translateY(-50%);
+  opacity: 0.5;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.cx-band-art img {
+  width: 100%;
+  height: auto;
+  filter: grayscale(1) sepia(0.55) hue-rotate(182deg) saturate(2.4) brightness(0.9);
+  /* Feather every edge: without this the frame reads as a pasted
+   * rectangle because the source still has a dark-but-not-black
+   * ground, so screen blending alone leaves a visible box. */
+  -webkit-mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 38%, transparent 78%);
+          mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 38%, transparent 78%);
+}
+
+.cx-band .container {
+  position: relative;
+  z-index: 2;
+}
+
+.cx-band h2 {
+  font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+  max-width: 20ch;
+}
+
+.cx-band p {
+  margin-top: 1rem;
+  color: var(--ink-soft);
+  max-width: 46ch;
+  font-size: 1.12rem;
+}
+
+@media (max-width: 767px) {
+  .cx-band-art {
+    width: 70%;
+    right: -18%;
+    opacity: 0.32;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cx-band-art {
+    display: none;
+  }
+}
+
+/* Narrow viewports: full 70px side-travel pushes past the edge and
+ * creates horizontal overflow (caught by the all-pages capture pass,
+ * mobile index). Shorter travel + a clip on the scroll container.
+ * overflow-x: clip, not hidden - hidden on an ancestor breaks the
+ * hero's position: sticky pin. */
+main {
+  overflow-x: clip;
+}
+
+@media (max-width: 767px) {
+  .cx-ready .cx-left {
+    transform: translate3d(-28px, 0, 0);
+  }
+  .cx-ready .cx-right {
+    transform: translate3d(28px, 0, 0);
+  }
+}

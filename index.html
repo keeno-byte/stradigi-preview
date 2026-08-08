@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="css/base.css" />
 <link rel="stylesheet" href="css/scroll-scrub.css" />
 <link rel="stylesheet" href="css/interactive.css" />
+<link rel="stylesheet" href="css/choreography.css" />
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
 <style>
   /* Winning system - navy+green, card-led, process over stats (Phase 3 pick) */
@@ -311,7 +312,7 @@
         <div class="ss-pin">
           <div class="ss-scene is-active" data-scene="0">
             <img class="ss-poster" src="assets/frames/manifesto-poster.jpg" alt="" />
-            <canvas class="ss-canvas" data-frames-desktop="assets/frames/manifesto" data-frames-mobile="assets/frames/manifesto-mobile" data-frame-count="120" aria-hidden="true"></canvas>
+            <canvas class="ss-canvas" data-frames-desktop="assets/frames/manifesto" data-frames-mobile="assets/frames/manifesto-mobile" data-frame-count="60" aria-hidden="true"></canvas>
             <div class="ss-copy ss-copy--center">
               <p class="ss-kicker">From chaos to system</p>
               <h2 class="ss-title">You started your business for freedom, not to become your own employee.</h2>
@@ -325,33 +326,33 @@
     <section>
       <div class="container">
         <div class="section-head">
-          <h2>Who we help</h2>
+          <h2 class="cx-words">Who we help</h2>
           <p>Built for local entrepreneurs who are serious about growth but overwhelmed by the day to day.</p>
         </div>
-        <div class="vertical-grid reveal">
+        <div class="vertical-grid cx-stagger">
           <div class="vertical-card">
-            <img src="assets/img/vertical-home-services.jpg" alt="Exterior of a home with a newly shingled roof" loading="lazy" width="900" height="675" />
+            <img data-drift="0.06" data-drift-y="0.05" src="assets/img/vertical-home-services.jpg" alt="Exterior of a home with a newly shingled roof" loading="lazy" width="900" height="675" />
             <div class="body">
               <h3>Home service companies</h3>
               <p>Roofing, remodeling, landscaping, HVAC.</p>
             </div>
           </div>
           <div class="vertical-card">
-            <img src="assets/img/vertical-wellness.jpg" alt="A calm, empty wellness treatment room" loading="lazy" width="900" height="675" />
+            <img data-drift="-0.06" data-drift-y="0.07" src="assets/img/vertical-wellness.jpg" alt="A calm, empty wellness treatment room" loading="lazy" width="900" height="675" />
             <div class="body">
               <h3>Health &amp; wellness professionals</h3>
               <p>Chiropractors, therapists, studios.</p>
             </div>
           </div>
           <div class="vertical-card">
-            <img src="assets/img/vertical-trades.jpg" alt="Hand tools laid out on a workshop bench" loading="lazy" width="900" height="675" />
+            <img data-drift="0.05" data-drift-y="0.08" src="assets/img/vertical-trades.jpg" alt="Hand tools laid out on a workshop bench" loading="lazy" width="900" height="675" />
             <div class="body">
               <h3>Trades and contractors</h3>
               <p>The people who do the work.</p>
             </div>
           </div>
           <div class="vertical-card">
-            <img src="assets/img/vertical-professional.jpg" alt="A modern, empty small-business office desk" loading="lazy" width="900" height="675" />
+            <img data-drift="-0.05" data-drift-y="0.05" src="assets/img/vertical-professional.jpg" alt="A modern, empty small-business office desk" loading="lazy" width="900" height="675" />
             <div class="body">
               <h3>Professional service firms</h3>
               <p>Law, finance, real estate, marketing.</p>
@@ -364,10 +365,10 @@
     <section>
       <div class="container">
         <div class="section-head">
-          <h2>How it works</h2>
+          <h2 class="cx-words">How it works</h2>
           <p>No pressure, no long-term contracts. Just a clear path from conversation to results.</p>
         </div>
-        <div class="steps reveal">
+        <div class="steps cx-stagger">
           <div class="step">
             <span class="num">Step 1</span>
             <h3>Free mentoring session</h3>
@@ -390,10 +391,10 @@
     <section id="systems" style="background:var(--paper-dim);">
       <div class="container">
         <div class="section-head">
-          <h2>The Stradigi Success System™</h2>
+          <h2 class="cx-words">The Stradigi Success System™</h2>
           <p>Growth Mentorship™ is where every partnership begins. The other five get implemented once mentoring finds the gap.</p>
         </div>
-        <div class="bento reveal">
+        <div class="bento cx-stagger">
           <a class="cell cell-lg" href="systems/growth-mentorship.html">
             <div>
               <h3>Growth Mentorship™</h3>
@@ -425,16 +426,17 @@
       </div>
     </section>
 
-    <section id="about">
+    <section id="about" class="cx-band">
+      <div class="cx-band-art" data-drift="-0.42" data-drift-y="0.06">
+        <img src="assets/frames/scene-03/f_048.jpg" alt="" loading="lazy" />
+      </div>
       <div class="container">
-        <div class="section-head">
-          <h2>Built by an entrepreneur who's been there</h2>
+        <div class="section-head cx-left">
+          <p class="eyebrow">Built by an operator</p>
+          <h2 class="cx-words">Built by an entrepreneur who's been there</h2>
         </div>
-        <p style="max-width:62ch; font-size:1.1rem; color:var(--ink-soft);">I started Stradigi because I know exactly what it feels like to be trapped in your own business, too busy keeping it alive to actually make it grow. I've built, scaled, and sold companies, and now my focus is helping local small business owners find the same freedom, structure, and clarity that changed my path. Stradigi is more than consulting. It's mentorship and systems that actually work in the real world.</p>
-        <div class="photo-placeholder" style="margin-top:1.5rem; max-width:420px;">
-          Placeholder — real photo of Jason Tapolci to be supplied. Not fabricated. See open questions.
-        </div>
-        <p style="margin-top:1.5rem;"><a class="btn btn-secondary" href="about.html">More about Jason →</a></p>
+        <p class="cx-left">I started Stradigi because I know exactly what it feels like to be trapped in your own business, too busy keeping it alive to actually make it grow. I've built, scaled, and sold companies, and now my focus is helping local small business owners find the same freedom, structure, and clarity that changed my path. Stradigi is more than consulting. It's mentorship and systems that actually work in the real world.</p>
+        <p class="cx-left" style="margin-top:1.75rem;"><a class="btn btn-secondary" href="about.html">More about Jason →</a></p>
       </div>
     </section>
 
@@ -442,7 +444,7 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Trusted by real local businesses</p>
-          <h2>Real local businesses. Real results.</h2>
+          <h2 class="cx-words">Real local businesses. Real results.</h2>
         </div>
         <blockquote class="spotlight-quote reveal">
           <p>&ldquo;Jason helped us double our enrollment and finally structure the business so I could focus on teaching again.&rdquo;</p>
@@ -451,7 +453,7 @@
             Noah McCracken, Excel Martial Arts
           </cite>
         </blockquote>
-        <div class="testimonial-row reveal">
+        <div class="testimonial-row cx-stagger">
           <div class="quote-card">
             <span class="avatar-chip" style="background:var(--green-600);" aria-hidden="true">MR</span>
             <blockquote>"With Stradigi's systems, I run my chiropractic practice more efficiently than ever."</blockquote>
@@ -469,10 +471,10 @@
     <section id="pricing">
       <div class="container">
         <div class="section-head">
-          <h2>Simple, flexible plans</h2>
+          <h2 class="cx-words">Simple, flexible plans</h2>
           <p>No long-term contracts. Adjust or cancel anytime.</p>
         </div>
-        <div class="pricing-row reveal">
+        <div class="pricing-row cx-stagger">
           <div class="price-card">
             <h3>Core</h3>
             <p class="amount"><s>$197</s>$97 <small>/mo</small></p>
@@ -496,13 +498,13 @@
 
     <section class="mark3d-band" aria-label="The Stradigi mark, interactive">
       <div class="container mark3d-grid">
-        <div class="mark3d-copy">
+        <div class="mark3d-copy cx-left">
           <p class="eyebrow" style="color:#8fb6ec;">The mark</p>
           <h2>One Standard. Six Systems. Unlimited Growth.</h2>
           <p>The same mark that opened this page, now in your hands.</p>
           <p class="mark3d-hint" aria-hidden="true">Drag to spin</p>
         </div>
-        <div class="mark3d-stage">
+        <div class="mark3d-stage cx-right">
           <div id="mark3d" class="mark3d" data-glb="assets/3d/stradigi-mark.glb">
             <img class="mark3d-fallback" src="assets/3d/mark-fallback.jpg" alt="The Stradigi S mark as a dimensional sculpture" />
           </div>
@@ -512,7 +514,7 @@
 
     <section id="contact" style="background:var(--paper-dim);">
       <div class="container">
-        <div class="split-cta reveal">
+        <div class="split-cta cx-stagger">
           <div class="split-panel green">
             <h3>New to Stradigi?</h3>
             <p>Start with a free mentoring session. No pressure, no sales pitch, just a conversation about your business.</p>
@@ -572,5 +574,6 @@
   <script src="js/scroll-scrub.js"></script>
   <script src="js/interactive.js"></script>
   <script src="js/mark-3d.js"></script>
+  <script src="js/choreography.js"></script>
 </body>
 </html>
