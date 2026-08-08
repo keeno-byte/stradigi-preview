@@ -73,58 +73,14 @@ body {
 }
 
 /* ---------- Motion primitives ------------------------------------ */
-/* Content is visible by default; only .cx-ready (set by JS when motion
- * is allowed) opts into the hidden-then-revealed state. */
-.cx-ready .cx-left,
-.cx-ready .cx-right,
-.cx-ready .cx-up {
-  opacity: 0;
-  transition: opacity 0.85s var(--ease), transform 0.95s var(--ease);
-  will-change: transform, opacity;
-}
+/* Animation is owned entirely by js/motion-core.js (GSAP ScrollTrigger),
+ * which writes inline styles. Deliberately NO hidden-state CSS here:
+ * class-based opacity:0 would fight GSAP's tweens and, worse, would
+ * strand content permanently if the module ever failed to load. With
+ * animation opt-in at the JS layer, no-JS and reduced-motion visitors
+ * simply see everything, already visible. */
 
-.cx-ready .cx-left {
-  transform: translate3d(-70px, 0, 0);
-}
-
-.cx-ready .cx-right {
-  transform: translate3d(70px, 0, 0);
-}
-
-.cx-ready .cx-up {
-  transform: translate3d(0, 44px, 0);
-}
-
-.cx-ready .cx-left.cx-in,
-.cx-ready .cx-right.cx-in,
-.cx-ready .cx-up.cx-in {
-  opacity: 1;
-  transform: translate3d(0, 0, 0);
-}
-
-/* Staggered children: each subsequent child arrives a beat later. */
-.cx-ready .cx-stagger > * {
-  opacity: 0;
-  transform: translate3d(0, 38px, 0);
-  transition: opacity 0.8s var(--ease), transform 0.9s var(--ease);
-}
-
-.cx-ready .cx-stagger.cx-in > * {
-  opacity: 1;
-  transform: translate3d(0, 0, 0);
-}
-
-.cx-ready .cx-stagger.cx-in > *:nth-child(1) { transition-delay: 0ms; }
-.cx-ready .cx-stagger.cx-in > *:nth-child(2) { transition-delay: 90ms; }
-.cx-ready .cx-stagger.cx-in > *:nth-child(3) { transition-delay: 180ms; }
-.cx-ready .cx-stagger.cx-in > *:nth-child(4) { transition-delay: 270ms; }
-.cx-ready .cx-stagger.cx-in > *:nth-child(5) { transition-delay: 360ms; }
-.cx-ready .cx-stagger.cx-in > *:nth-child(6) { transition-delay: 450ms; }
-
-/* Word-mask headline reveal. The mask is inline-block (NOT block - a
- * block mask puts one word per line, the freight-motion-site bug), and
- * the space between words lives outside the mask so it can't be
- * trimmed. */
+/* Word-mask structure (the animation targets .cx-word-inner). */
 .cx-word {
   display: inline-block;
   overflow: hidden;
@@ -137,20 +93,8 @@ body {
 
 .cx-word-inner {
   display: inline-block;
-  transform: translate3d(0, 100%, 0);
-  transition: transform 0.9s var(--ease);
 }
 
-.cx-ready .cx-words.cx-in .cx-word-inner {
-  transform: translate3d(0, 0, 0);
-}
-
-.cx-static .cx-word-inner {
-  transform: none;
-}
-
-/* Continuous scroll-linked drift host: transform is written by JS each
- * frame, so no transition here (that would fight the rAF loop). */
 [data-drift],
 [data-drift-y] {
   will-change: transform;

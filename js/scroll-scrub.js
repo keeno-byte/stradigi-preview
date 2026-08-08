@@ -24,7 +24,10 @@
   if (!sections.length) return;
 
   var mobileQuery = window.matchMedia("(max-width: 767px)");
-  var LERP_FACTOR = 0.07;
+  // Lenis (js/motion-core.js) now supplies scroll momentum, so this
+  // only needs light residual smoothing; the old 0.07 compounded with
+  // Lenis into visible lag.
+  var LERP_FACTOR = 0.2;
   var SNAP_EPSILON = 0.0006;
 
   function frameUrl(base, index) {
