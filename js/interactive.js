@@ -68,7 +68,7 @@
   }
 
   /* --- 2. Systems card spotlight ----------------------------------- */
-  var cells = Array.prototype.slice.call(document.querySelectorAll(".bento .cell"));
+  var cells = Array.prototype.slice.call(document.querySelectorAll(".bento .cell, .price-card, .post-card, .quote-card, .vertical-card, .addon-card, .split-panel"));
   cells.forEach(function (cell) {
     cell.classList.add("spotlight");
     cell.addEventListener("mousemove", function (e) {

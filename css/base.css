@@ -123,7 +123,9 @@ p {
 }
 
 .btn-primary {
-  background: var(--blue-500);
+  /* Solid fills keep the deep brand blue: the dark-ground accent
+   * (#4e8ce8) only reaches ~3.4:1 against a white label. */
+  background: var(--blue-solid, #1d5fbf);
   color: #ffffff;
   box-shadow: var(--shadow-sm);
 }
@@ -164,6 +166,9 @@ p {
   height: 28px;
   width: auto;
   aspect-ratio: 718 / 347;
+  /* Dark-first world: the wordmark's near-black letters need the same
+   * invert treatment the footer always used. */
+  filter: brightness(0) invert(1);
 }
 
 .site-footer img.nav-logo,
@@ -387,4 +392,14 @@ section {
 
 .testimonial-row .quote-card .avatar-chip {
   margin-bottom: 0.9rem;
+}
+
+
+/* Navy duotone imagery - one photographic color world site-wide.
+ * grayscale first so the tint shifts every pixel uniformly (no
+ * skin-tone hue-split; the lesson from the 2026-08-07 storyboards). */
+.duotone,
+.vertical-card img,
+.post-card img {
+  filter: grayscale(1) sepia(0.55) hue-rotate(182deg) saturate(2.1) brightness(0.72) contrast(1.08);
 }

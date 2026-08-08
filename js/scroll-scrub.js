@@ -24,7 +24,7 @@
   if (!sections.length) return;
 
   var mobileQuery = window.matchMedia("(max-width: 767px)");
-  var LERP_FACTOR = 0.09;
+  var LERP_FACTOR = 0.07;
   var SNAP_EPSILON = 0.0006;
 
   function frameUrl(base, index) {
@@ -74,7 +74,7 @@
           img.decoding = "async";
           img.onload = function () {
             state.loaded++;
-            if (idx === 0 && state.drawnIndex === -1) drawFrame(state, 0);
+            if (idx === 0 && state.drawnIndex === -1) drawBlended(state, 0);
           };
           img.src = frameUrl(base, idx);
           state.frames[idx] = img;
@@ -96,19 +96,51 @@
       }
     }
 
-    function drawFrame(state, index) {
-      var ctx = state.ctx;
+    function frameReady(state, index) {
       var img = state.frames[index];
-      if (!ctx || !img || !img.complete || !img.naturalWidth) return;
-      if (state.drawnIndex === index) return;
-      sizeCanvas(state);
+      return img && img.complete && img.naturalWidth ? img : null;
+    }
+
+    // Nearest loaded frame at or below the target, so loading gaps hold
+    // the last good frame instead of jumping forward and back (the
+    // "pulse" seen 2026-08-07).
+    function nearestLoadedBelow(state, index) {
+      for (var i = index; i >= 0; i--) {
+        if (frameReady(state, i)) return i;
+      }
+      return -1;
+    }
+
+    function drawCover(state, img, alpha) {
+      var ctx = state.ctx;
       var cw = state.canvas.width;
       var ch = state.canvas.height;
       var scale = Math.max(cw / img.naturalWidth, ch / img.naturalHeight);
       var dw = img.naturalWidth * scale;
       var dh = img.naturalHeight * scale;
+      ctx.globalAlpha = alpha;
       ctx.drawImage(img, (cw - dw) / 2, (ch - dh) / 2, dw, dh);
-      state.drawnIndex = index;
+      ctx.globalAlpha = 1;
+    }
+
+    // Continuous scrub: draw the frame below the fractional position,
+    // then blend the next frame on top by the fractional part. Turns
+    // 12fps extracted stills into smooth apparent motion instead of
+    // visible stepping.
+    function drawBlended(state, framePos) {
+      if (!state.ctx) return;
+      var lower = Math.floor(framePos);
+      var frac = framePos - lower;
+      var loadedLower = nearestLoadedBelow(state, lower);
+      if (loadedLower === -1) return;
+      var imgA = state.frames[loadedLower];
+      var imgB = loadedLower === lower ? frameReady(state, lower + 1) : null;
+      var key = loadedLower + (imgB ? frac.toFixed(3) : "");
+      if (state.drawnIndex === key) return;
+      sizeCanvas(state);
+      drawCover(state, imgA, 1);
+      if (imgB && frac > 0.001) drawCover(state, imgB, frac);
+      state.drawnIndex = key;
     }
 
     var activeIndex = -1;
@@ -136,7 +168,7 @@
       var state = sceneStates[index];
       if (state) {
         var last = state.frameCount - 1;
-        drawFrame(state, Math.min(Math.round(localProgress * last), last));
+        drawBlended(state, Math.min(localProgress * last, last));
       }
     }
 

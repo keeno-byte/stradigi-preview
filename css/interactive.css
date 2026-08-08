@@ -8,13 +8,13 @@
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .bento .cell.spotlight {
+  .spotlight {
     position: relative;
     overflow: hidden;
     transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
   }
 
-  .bento .cell.spotlight::after {
+  .spotlight::after {
     content: "";
     position: absolute;
     inset: 0;
@@ -28,8 +28,8 @@
     );
   }
 
-  .bento .cell.spotlight:hover::after,
-  .bento .cell.spotlight.spot-on::after {
+  .spotlight:hover::after,
+  .spotlight.spot-on::after {
     opacity: 1;
   }
 
@@ -41,7 +41,8 @@
 
   /* The navy featured cell needs a brighter spotlight to read on its
    * dark surface. */
-  .bento .cell.cell-lg.spotlight::after {
+  .cell-lg.spotlight::after,
+  .split-panel.spotlight::after {
     background: radial-gradient(
       260px circle at var(--spot-x, 50%) var(--spot-y, 50%),
       rgba(143, 182, 236, 0.2),

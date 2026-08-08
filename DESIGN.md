@@ -65,6 +65,24 @@ is "this page may use scroll-hijack motion," not "accessibility no longer
 matters here." Rest-of-page `VISUAL_DENSITY`/`DESIGN_VARIANCE` dials are
 unchanged.
 
+### Dark-world override (2026-08-07, Keeno, explicit)
+
+The site is now dark-first everywhere: "add the hero's look and feel to
+the whole website... every page should have the feel of our above and
+below the fold." `css/tokens.css` flips the default `:root` values to
+the dark cinematic palette; the original light values survive only
+under an unused `[data-theme="light"]` escape hatch, and
+`prefers-color-scheme` switching was removed on purpose - one committed
+world, not a preference. This supersedes the original light-first
+trust reasoning below the same way the motion override supersedes the
+motion dial: Keeno heard the trade-off and chose. Do not "correct" the
+site back to light per stale guidance. Companion pieces shipped with
+the flip: solid CTAs use `--blue-solid` (#1d5fbf) because the
+dark-ground accent blue fails 4.5:1 under a white label; the header
+wordmark uses the footer's invert treatment; photography runs through
+one navy-duotone filter grammar; the card spotlight interaction is
+site-wide.
+
 ### What each Awwwards reference contributes (not literal, structural)
 
 - **Kasia Siwosz — Coaching for Leaders** (monochrome `#191917`/`#FFFFFF`,
