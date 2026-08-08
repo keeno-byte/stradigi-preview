@@ -398,8 +398,18 @@ section {
 /* Navy duotone imagery - one photographic color world site-wide.
  * grayscale first so the tint shifts every pixel uniformly (no
  * skin-tone hue-split; the lesson from the 2026-08-07 storyboards). */
-.duotone,
+/* Photography sits in the dark world without being tinted into it.
+ * The earlier full navy duotone (grayscale -> hue-rotate) made these
+ * read gloomy - wrong for "who we help", which should feel like
+ * businesses worth wanting. Now: real color kept, just a touch richer
+ * and slightly lifted so it holds up on a dark ground. */
 .vertical-card img,
 .post-card img {
+  filter: saturate(1.06) contrast(1.04) brightness(1.02);
+}
+
+/* The navy duotone survives as an opt-in class for decorative art
+ * (the cx-band sculpture), where tinting IS the intent. */
+.duotone {
   filter: grayscale(1) sepia(0.55) hue-rotate(182deg) saturate(2.1) brightness(0.72) contrast(1.08);
 }

@@ -181,3 +181,75 @@ main {
     transform: translate3d(28px, 0, 0);
   }
 }
+
+/* ---------- Who-we-help cards: individual entrances ---------------- */
+/* Each card gets its own arrival (js/motion-core.js drives it) plus a
+ * slow image push-in while it's on screen, so the grid reads as four
+ * separate moments rather than one block fading up. */
+.vertical-card {
+  overflow: hidden;
+}
+
+.vertical-card .card-media {
+  overflow: hidden;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.vertical-card .card-media img {
+  transition: transform 0.7s var(--ease);
+  will-change: transform;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .vertical-card:hover .card-media img {
+    transform: scale(1.06);
+  }
+}
+
+/* ---------- Load-in: set the scene ------------------------------- */
+/* A short curtain over the first paint so the hero arrives composed
+ * instead of assembling in front of the visitor. Removed by
+ * js/motion-core.js once fonts and the first frame are ready; it also
+ * self-clears on a timeout so a stalled asset can never trap the page
+ * behind it. */
+.page-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--paper);
+  display: grid;
+  place-items: center;
+  transition: opacity 0.6s var(--ease), visibility 0.6s var(--ease);
+}
+
+.page-veil__mark {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid rgba(143, 182, 236, 0.25);
+  border-top-color: #8fb6ec;
+  animation: veil-spin 0.9s linear infinite;
+}
+
+@keyframes veil-spin {
+  to { transform: rotate(360deg); }
+}
+
+html.veil-done .page-veil {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* No-JS must never sit behind a curtain that only JS removes. */
+html:not(.js) .page-veil {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-veil,
+  .page-veil__mark {
+    display: none;
+    animation: none;
+  }
+}

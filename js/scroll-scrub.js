@@ -1,43 +1,39 @@
-/* Scroll-scrub — one continuous canvas sequence per section.
+/* Scroll-scrub — GSAP ScrollTrigger pinned canvas sequence.
  *
- * v3, 2026-08-07. Two architectural changes over v2, both fixing
- * artefacts Keeno saw rather than theory:
+ * v4, 2026-08-07. Fixes the "screen resets on the second scroll and
+ * snaps / bounces" that survived v3, and the cause was structural, not
+ * a tuning value: the page was running TWO competing scroll systems.
+ * The pin was CSS `position: sticky` while the frame position came
+ * from this file's own rAF loop, which bailed out when the section
+ * left view and left its progress value stale - so coming back in, it
+ * lerped from a stale number and that catch-up read as a snap. Layer
+ * Lenis momentum on top of a CSS sticky element and fast scroll makes
+ * it bounce at the pin boundary too.
  *
- * 1. NO SCENE SWITCHING. The hero was three .ss-scene blocks with a
- *    CSS opacity crossfade between them, and scrolling fast caught
- *    that switch as a visible pulse. But the three "scenes" were only
- *    ever consecutive slices of ONE continuous take, split so the copy
- *    could change. So the film is now a single 180-frame sequence on a
- *    single canvas, and only the CHAPTER COPY crossfades at progress
- *    thresholds. There is no visual switch left to pulse.
+ * ScrollTrigger was already loaded on the page and does all of this
+ * properly: a real pin-spacer (so the layout never jumps when the pin
+ * engages or releases), `anticipatePin` for fast entry, and scrub that
+ * is inherently symmetric - the same scroll offset always produces the
+ * same frame whether you arrived scrolling down or up, because
+ * progress is derived from position rather than accumulated.
  *
- * 2. FULLY DECODED BEFORE SCRUB. v2 drew the nearest already-loaded
- *    frame while the rest streamed in, so pulling fast held a stale
- *    frame and then snapped forward - the "weird refresh." Now every
- *    frame of a section is fetched AND decode()'d before that section
- *    will scrub at all; until then it holds frame 0, which is a stable
- *    picture rather than a jumping one. Preloading starts on idle
- *    right after load, not on approach, so it is almost always ready
- *    before the visitor arrives.
+ * So this module now owns no scroll math at all. ScrollTrigger reports
+ * progress; this just paints. One clock, one source of truth.
  *
- * Frame blending (draw frame N, blend N+1 over it by the fractional
- * part) carries over from v2 - that is what turns 12fps stills into
- * continuous motion instead of stepping.
- *
- * Reduced motion: the whole module bails and css/scroll-scrub.css
- * shows the poster. No-JS: same. */
-(function () {
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduceMotion) return;
+ * Frame blending (draw frame N, blend N+1 by the fractional part)
+ * carries over - it is what turns 12fps stills into continuous motion.
+ * Every frame is decoded before the section will scrub, so a fast pull
+ * can never catch a half-loaded set. */
+import { gsap } from "../assets/vendor/gsap-index.js";
+import { ScrollTrigger } from "../assets/vendor/ScrollTrigger.js";
 
-  var sections = Array.prototype.slice.call(document.querySelectorAll(".scroll-scrub"));
-  if (!sections.length) return;
+gsap.registerPlugin(ScrollTrigger);
 
+var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var sections = Array.prototype.slice.call(document.querySelectorAll(".scroll-scrub"));
+
+if (!reduceMotion && sections.length) {
   var mobileQuery = window.matchMedia("(max-width: 767px)");
-  // Light residual smoothing only: Lenis (js/motion-core.js) supplies
-  // the scroll momentum, and stacking a heavy lerp on top reads as lag.
-  var LERP = 0.22;
-  var SNAP = 0.0004;
 
   function pad(n) {
     var s = String(n);
@@ -45,13 +41,18 @@
     return s;
   }
 
-  function initSection(section) {
-    var track = section.querySelector(".ss-track");
+  sections.forEach(function (section) {
+    var pin = section.querySelector(".ss-pin");
     var canvas = section.querySelector(".ss-canvas");
-    if (!track || !canvas) return null;
+    if (!pin || !canvas) return;
 
     var ctx = canvas.getContext("2d");
     var count = parseInt(canvas.getAttribute("data-frame-count"), 10) || 60;
+    // Scroll distance the pinned section consumes. Enough that the film
+    // reads as continuous motion, not so much that it drags: ~10px of
+    // scroll per frame is the sweet spot found by testing both extremes
+    // (220vh dragged, 150vh finished in one flick).
+    var travel = parseInt(canvas.getAttribute("data-travel"), 10) || count * 10;
     var chapters = Array.prototype.slice.call(section.querySelectorAll(".ss-copy[data-from]"));
     var dots = Array.prototype.slice.call(section.querySelectorAll(".ss-progress span"));
 
@@ -59,8 +60,7 @@
     var ready = false;
     var base = null;
     var drawn = null;
-    var current = 0;
-    var rafId = null;
+    var lastProgress = 0;
 
     function activeBase() {
       return canvas.getAttribute(mobileQuery.matches ? "data-frames-mobile" : "data-frames-desktop");
@@ -72,27 +72,23 @@
       base = want;
       ready = false;
       drawn = null;
-      var pending = new Array(count);
+      var pending = [];
       for (var i = 0; i < count; i++) {
         (function (idx) {
           var img = new Image();
           img.decoding = "async";
           img.src = base + "/f_" + pad(idx + 1) + ".jpg";
           frames[idx] = img;
-          pending[idx] = (img.decode ? img.decode() : Promise.resolve())
-            .catch(function () { /* a single bad frame must not block the set */ });
+          pending.push((img.decode ? img.decode() : Promise.resolve()).catch(function () {}));
         })(i);
       }
-      // Paint frame 0 the moment it exists so the canvas is never blank.
-      if (frames[0].decode) {
-        frames[0].decode().then(function () { if (!ready) paint(0); }).catch(function () {});
-      } else {
-        frames[0].onload = function () { if (!ready) paint(0); };
-      }
+      (frames[0].decode ? frames[0].decode() : Promise.resolve())
+        .then(function () { if (!ready) paint(0); })
+        .catch(function () {});
       Promise.all(pending).then(function () {
-        if (base !== want) return; // viewport changed mid-flight
+        if (base !== want) return;
         ready = true;
-        wake();
+        paint(lastProgress * (count - 1));
       });
     }
 
@@ -136,84 +132,59 @@
       drawn = key;
     }
 
-    // Chapter handoff. NOT a 50/50 cross-dissolve: two different
-    // headlines at half opacity in the same spot render as illegible
-    // overlapping mush (seen 2026-08-07 at the boundary). Instead the
-    // outgoing chapter clears BEFORE the incoming one arrives, leaving
-    // a short beat of pure image between them - which is how film
-    // actually handles a chapter change - and each moves vertically so
-    // the handoff reads as motion rather than a blink.
+    // Chapters hand off sequentially with a short beat of pure image
+    // between them. Not a 50/50 dissolve - two headlines at half
+    // opacity in the same spot render as illegible mush.
     function updateChapters(p) {
       var band = 0.05;
       chapters.forEach(function (el, i) {
         var from = parseFloat(el.getAttribute("data-from"));
         var to = parseFloat(el.getAttribute("data-to"));
-        // Windows are strictly sequential: a chapter rises AFTER its
-        // own `from` (not before it, which was the bug - that overlapped
-        // the previous chapter's exit) and clears after its `to`.
         var o;
-        if (p < from) {
-          o = 0;
-        } else if (from > 0 && p < from + band) {
-          o = (p - from) / band;               // rising in
-        } else if (to < 1 && p > to + band) {
-          o = 0;
-        } else if (to < 1 && p > to) {
-          o = 1 - (p - to) / band;             // clearing out
-        } else {
-          o = 1;
-        }
+        if (p < from) o = 0;
+        else if (from > 0 && p < from + band) o = (p - from) / band;
+        else if (to < 1 && p > to + band) o = 0;
+        else if (to < 1 && p > to) o = 1 - (p - to) / band;
+        else o = 1;
         o = Math.max(0, Math.min(1, o));
         el.style.opacity = o;
         el.style.pointerEvents = o > 0.6 ? "auto" : "none";
-        // Outgoing lifts away, incoming rises into place.
         var dir = (to < 1 && p > to) ? -1 : 1;
         el.style.transform = "translateY(" + (dir * (1 - o) * 26).toFixed(1) + "px)";
         if (dots[i]) dots[i].classList.toggle("is-active", o > 0.6);
       });
     }
 
-    function target() {
-      var rect = track.getBoundingClientRect();
-      var scrollable = track.offsetHeight - window.innerHeight;
-      if (scrollable <= 0) return null;
-      if (rect.bottom < -200 || rect.top > window.innerHeight + 200) return null;
-      return Math.min(Math.max(-rect.top / scrollable, 0), 1);
-    }
-
-    function loop() {
-      var t = target();
-      if (t === null) { rafId = null; return; }
-      var delta = t - current;
-      var settled = Math.abs(delta) < SNAP;
-      current = settled ? t : current + delta * LERP;
-      updateChapters(current);
-      // Hold frame 0 until the whole set is decoded: a stable picture
-      // beats one that jumps forward when stragglers arrive.
-      paint(ready ? current * (count - 1) : 0);
-      rafId = settled ? null : requestAnimationFrame(loop);
-    }
-
-    function wake() {
-      if (rafId === null) rafId = requestAnimationFrame(loop);
-    }
-
     load();
     updateChapters(0);
-    wake();
 
-    return {
-      wake: wake,
-      reload: function () { load(); drawn = null; wake(); },
-    };
-  }
-
-  var controllers = sections.map(initSection).filter(Boolean);
-
-  window.addEventListener("scroll", function () {
-    controllers.forEach(function (c) { c.wake(); });
-  }, { passive: true });
-  window.addEventListener("resize", function () {
-    controllers.forEach(function (c) { c.reload(); });
+    ScrollTrigger.create({
+      trigger: section,
+      start: "top top",
+      end: "+=" + travel,
+      pin: pin,
+      pinSpacing: true,
+      // Smooths the pin engaging when someone arrives at speed, which
+      // is exactly when the old sticky pin used to jump.
+      anticipatePin: 1,
+      scrub: true,
+      invalidateOnRefresh: true,
+      onUpdate: function (self) {
+        lastProgress = self.progress;
+        updateChapters(self.progress);
+        // Until every frame is decoded, hold frame 0: a stable picture
+        // beats one that jumps forward as stragglers arrive.
+        paint(ready ? self.progress * (count - 1) : 0);
+      },
+      onRefresh: function () {
+        load();
+        drawn = null;
+        paint(ready ? lastProgress * (count - 1) : 0);
+      },
+    });
   });
-})();
+
+  window.addEventListener("resize", function () {
+    ScrollTrigger.refresh();
+  });
+}

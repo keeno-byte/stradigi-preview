@@ -16,23 +16,18 @@
   padding: 0;
 }
 
+/* ScrollTrigger creates the scroll room via its pin-spacer, so the
+ * track no longer fakes it with a tall height. Keeping a manual height
+ * here would double the scroll distance. */
 .ss-track {
   position: relative;
-  height: 300vh;
 }
 
-/* Single-chapter sections (the manifesto) need far less scroll than
- * the 3-chapter hero. At 220vh it demanded 2.2 screen-heights to play
- * a 5s clip, which read as being dragged too far down before the next
- * section arrived (Keeno, 2026-08-07). 150vh keeps the pin long enough
- * to land the story and releases promptly. */
-.scroll-scrub--single .ss-track {
-  height: 150vh;
-}
+/* Scroll distance per section is now set in JS via data-travel
+ * (~10px of scroll per frame), not by track height. */
 
 .ss-pin {
-  position: sticky;
-  top: 0;
+  position: relative;
   height: 100vh;
   overflow: hidden;
 }
@@ -177,15 +172,6 @@
 }
 
 /* No-JS: first chapter visible, nothing pinned. */
-.ss-track {
-  height: 100vh;
-}
-.js .ss-track {
-  height: 300vh;
-}
-.js .scroll-scrub--single .ss-track {
-  height: 150vh;
-}
 html:not(.js) .ss-copy {
   position: relative;
   opacity: 1;
@@ -193,11 +179,6 @@ html:not(.js) .ss-copy {
 
 /* Reduced motion: static stack, poster only, copy in reading order. */
 @media (prefers-reduced-motion: reduce) {
-  .ss-track,
-  .js .ss-track,
-  .js .scroll-scrub--single .ss-track {
-    height: auto;
-  }
   .ss-pin {
     position: static;
     height: auto;

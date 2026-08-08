@@ -126,5 +126,57 @@ if (!prefersReduced) {
       });
   });
 
+  // Who-we-help cards: each arrives as its own moment - alternating
+  // side, a slight scale-up and a whisper of rotation - so the grid
+  // reads as four distinct businesses rather than one block fading up.
+  gsap.utils.toArray(".vertical-card").forEach(function (card, i) {
+    var fromLeft = i % 2 === 0;
+    gsap.fromTo(card,
+      { x: fromLeft ? -54 : 54, y: 30, scale: 0.94, rotate: fromLeft ? -1.2 : 1.2, autoAlpha: 0 },
+      {
+        x: 0, y: 0, scale: 1, rotate: 0, autoAlpha: 1,
+        ease: "power3.out", duration: 0.9,
+        scrollTrigger: { trigger: card, start: "top 86%", toggleActions: "play none none reverse" },
+      });
+    // Slow push-in on the photo while the card is on screen: motion
+    // that continues after arrival, not a one-shot entrance.
+    var img = card.querySelector(".card-media img");
+    if (img) {
+      gsap.fromTo(img, { scale: 1.14 }, {
+        scale: 1, ease: "none",
+        scrollTrigger: { trigger: card, start: "top bottom", end: "bottom top", scrub: 1.2 },
+      });
+    }
+  });
+
   ScrollTrigger.refresh();
 }
+
+/* ---------------- load-in: set the scene -------------------------- */
+/* Short curtain so the hero arrives composed rather than assembling in
+ * front of the visitor. Cleared on window load, on fonts ready, or on
+ * a hard timeout - whichever lands first. The timeout matters: a
+ * curtain that only a successful load can lift will trap the page
+ * behind it if any single asset stalls. */
+(function () {
+  var veil = document.querySelector(".page-veil");
+  if (!veil) return;
+  var lifted = false;
+  function lift() {
+    if (lifted) return;
+    lifted = true;
+    document.documentElement.classList.add("veil-done");
+    if (window.ScrollTrigger) ScrollTrigger.refresh();
+    if (!prefersReduced && window.gsap) {
+      gsap.from(".site-header", { y: -18, autoAlpha: 0, duration: 0.7, ease: "power3.out" });
+      gsap.from("#journey .ss-copy[data-from='0']", {
+        y: 26, autoAlpha: 0, duration: 0.9, delay: 0.12, ease: "power3.out",
+        clearProps: "transform,opacity",
+      });
+    }
+  }
+  if (document.readyState === "complete") setTimeout(lift, 260);
+  else window.addEventListener("load", function () { setTimeout(lift, 260); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { setTimeout(lift, 420); });
+  setTimeout(lift, 2600); // hard ceiling
+})();
