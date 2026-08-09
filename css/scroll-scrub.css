@@ -69,20 +69,53 @@
 }
 
 @media (max-width: 767px) {
+  /* Show the WHOLE composition, not a crop of its busiest quarter.
+   *
+   * The stills are 768x432 landscape. `cover` in a ~393x852 portrait viewport
+   * scales them 2x and shows about a quarter of the width — and because the
+   * objects cluster in the right two-thirds (the art is composed for text-left,
+   * art-right on desktop), that quarter is the densest part of the pile. It
+   * reads as clutter because it IS clutter: a random dense patch with no
+   * composition left in it.
+   *
+   * `contain` shows the frame whole. There is no letterbox seam to design
+   * around because the still's own ground is the same dark navy as the section,
+   * and pinning it to the upper area leaves the lower half as clean ground for
+   * the copy — which is the other half of the problem. */
+  .scroll-scrub--single .ss-layer {
+    object-fit: contain;
+    object-position: 50% 18%;
+  }
+
+  /* The frame has to stay VISIBLE. `--single` is the chaos crossfade, and a
+   * flat 0.84 overlay here (my own change, 2026-08-09) buried the animation
+   * this section exists for — the two stills were still dissolving, you just
+   * could not see them. Legibility was bought by deleting the content.
+   *
+   * So the scrim follows the copy instead of covering the picture: light over
+   * the frame, dense only in the band the text occupies. */
   .scroll-scrub--single .ss-scrim {
-    /* 0.55 -> 0.84. At 375px the frame fills the viewport behind the copy
-     * rather than sitting to one side, so the copy has no clear ground to fall
-     * back on. Measured against the brightest frame: 0.55 leaves --ink-soft at
-     * 5.62:1, 0.84 puts it at 9.88:1 and white at 15:1.
-     *
-     * This also softens the worst moment in the sequence. Chapter copy fades in
-     * by scroll progress, so mid-transition it is BOTH partially transparent
-     * and over a moving frame — the state that reads as unreadable even though
-     * it resolves. A darker ground cannot speed the fade, but it means
-     * half-faded text is still landing on something it can be seen against. */
-    background: rgba(11, 18, 32, 0.84);
+    background: linear-gradient(
+      180deg,
+      rgba(11, 18, 32, 0.30) 0%,
+      rgba(11, 18, 32, 0.38) 22%,
+      rgba(11, 18, 32, 0.86) 42%,
+      rgba(11, 18, 32, 0.86) 72%,
+      rgba(11, 18, 32, 0.34) 92%,
+      rgba(11, 18, 32, 0.26) 100%
+    );
+  }
+
+  /* Push the copy into the lower half, under the frame rather than across it.
+   * The art occupies the top ~45% once contained; stacking them instead of
+   * overlapping is what stops the section reading as cluttered. */
+  .scroll-scrub--single .ss-copy,
+  .scroll-scrub--single .container {
+    justify-content: flex-end;
+    padding-bottom: 12vh;
   }
 }
+
 
 /* Chapters stack; JS owns opacity/translate so they cross-dissolve on
  * scroll position instead of switching. */
