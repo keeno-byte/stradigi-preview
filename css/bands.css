@@ -1,0 +1,350 @@
+/* 3D motion bands (js/motion-bands.js): plane crossing + crane build. */
+
+.band3d {
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(120% 90% at 50% 110%, rgba(29, 95, 191, 0.14), transparent 60%),
+    var(--paper-dim);
+}
+
+.band3d--plane {
+  height: clamp(300px, 42vh, 460px);
+  padding: 0;
+}
+
+.band3d-stage {
+  position: absolute;
+  inset: 0;
+}
+
+.band3d-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Ghost wordmark behind the vehicle - oversized, outlined, quiet. */
+.band3d-ghost {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  user-select: none;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(4rem, 14vw, 12rem);
+  letter-spacing: 0.04em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(143, 182, 236, 0.22);
+  text-transform: uppercase;
+}
+
+/* Crane band: pinned scrub scene + the six system names lighting up. */
+.band3d--crane {
+  border: 0;
+  padding: 0;
+}
+
+.band3d--crane .band3d-pin {
+  position: relative;
+  min-height: 100svh;
+  display: grid;
+  align-content: center;
+  overflow: hidden;
+}
+
+.band3d--crane .band3d-stage {
+  position: absolute;
+  inset: 0;
+}
+
+.crane-copy {
+  position: relative;
+  z-index: 2;
+  padding-top: 3.5rem;
+}
+
+.crane-copy .section-head {
+  margin-bottom: 0;
+}
+
+.crane-systems {
+  position: relative;
+  z-index: 2;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+  max-width: 340px;
+}
+
+.crane-systems li {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.02rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+  background: color-mix(in srgb, var(--paper) 72%, transparent);
+  opacity: 0.45;
+  transform: translateX(-6px);
+  transition: opacity 0.35s var(--ease), transform 0.35s var(--ease),
+    border-color 0.35s var(--ease), color 0.35s var(--ease);
+}
+
+.crane-systems li.is-placed {
+  opacity: 1;
+  transform: translateX(0);
+  color: var(--ink);
+  border-color: var(--blue-500);
+}
+
+.crane-systems li.is-placed::after {
+  content: "✓";
+  float: right;
+  color: var(--green-600);
+  font-weight: 800;
+}
+
+.crane-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: 1.5rem;
+  align-items: end;
+  padding-bottom: 3rem;
+}
+
+@media (min-width: 900px) {
+  .crane-grid {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+}
+
+/* On phones the copy owns the top of the pin and the 3D scene plays in
+ * the bottom half - full-bleed backdrop put the carried block straight
+ * through the headline (caught in the mobile capture pass). */
+@media (max-width: 640px) {
+  .band3d--plane { height: 240px; }
+  .band3d-ghost { font-size: 3.2rem; }
+  .crane-systems { max-width: none; }
+  .band3d--crane .band3d-stage { top: 52%; }
+  .band3d--crane .band3d-pin { align-content: start; }
+  .crane-copy { padding-top: 5.5rem; }
+}
+
+/* No WebGL: bands collapse to quiet strips; the crane's labels remain. */
+html.no-webgl .band3d--plane { height: 160px; }
+html.no-webgl .band3d--crane .band3d-pin { min-height: 0; padding: 4rem 0; }
+html.no-webgl .crane-systems li { opacity: 1; transform: none; color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  .crane-systems li { transition: none; }
+}
+
+/* Map band (contact): dotted service area with real-place pins. */
+.band3d--map {
+  height: clamp(340px, 46vh, 500px);
+}
+
+.map-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  pointer-events: none;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--paper) 78%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  padding: 0.3rem 0.8rem;
+  white-space: nowrap;
+}
+
+.map-label--hq {
+  color: var(--green-600);
+  border-color: var(--green-600);
+}
+
+/* Route band (about): the journey, drawn by scroll. */
+.route-band {
+  position: relative;
+  overflow: hidden;
+  padding: 3.5rem 0 2.5rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(120% 90% at 50% 110%, rgba(29, 95, 191, 0.14), transparent 60%),
+    var(--paper-dim);
+}
+
+.route-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.route-path {
+  stroke: var(--blue-500);
+  stroke-width: 2.5;
+  stroke-dasharray: 8 7;
+  fill: none;
+}
+
+.route-nodes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.route-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
+  opacity: 0;
+  transition: opacity 0.4s var(--ease), transform 0.4s var(--ease);
+}
+
+.route-node.is-lit {
+  opacity: 1;
+}
+
+.route-node .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--blue-500);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--blue-500) 25%, transparent);
+}
+
+.route-node.is-final .dot {
+  background: var(--green-600);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--green-600) 25%, transparent);
+}
+
+.route-node .tag {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(0.85rem, 1.6vw, 1.05rem);
+  color: var(--ink);
+  background: color-mix(in srgb, var(--paper) 80%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  padding: 0.25rem 0.75rem;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-node { opacity: 1; transition: none; }
+}
+
+/* Odometer digits (js/odometer.js): the price rolls up to its real value. */
+.odo {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.odo-digit {
+  display: inline-block;
+  overflow: hidden;
+  height: 1em;
+  line-height: 1;
+}
+
+.odo-strip {
+  display: flex;
+  flex-direction: column;
+  transform: translateY(0);
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.odo-strip span {
+  display: block;
+  height: 1em;
+  line-height: 1;
+}
+
+.odo-char {
+  display: inline-block;
+}
+
+/* Relay chips: leg progress + the handoff to the next page. */
+.relay-chip {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: border-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+
+a.relay-chip:hover {
+  border-color: var(--blue-500);
+  color: var(--ink);
+}
+
+.relay-dots {
+  display: inline-flex;
+  gap: 0.28rem;
+}
+
+.relay-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--line);
+  transition: background 0.3s var(--ease);
+}
+
+.relay-dot.is-done {
+  background: var(--green-600);
+}
+
+.relay-next {
+  color: var(--blue-500);
+}
+
+/* The block riding the About route line. */
+.route-rider {
+  opacity: 0;
+  transition: opacity 0.3s var(--ease);
+}
+
+.route-rider rect {
+  fill: var(--blue-500);
+}
+
+.route-rider .route-rider-band {
+  fill: var(--green-600);
+}
+
+@media (max-width: 640px) {
+  .relay-chip { font-size: 0.74rem; padding: 0.32rem 0.7rem; }
+  /* The crane band's copy owns the top on phones; drop the chip low. */
+  .band3d--crane .relay-chip { top: auto; bottom: 0.9rem; }
+}

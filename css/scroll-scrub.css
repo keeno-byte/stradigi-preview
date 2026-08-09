@@ -1,0 +1,221 @@
+/* Scroll-scrub sections — v3, 2026-08-07.
+ *
+ * Structural change from v2: there are no .ss-scene wrappers any more.
+ * Each section is ONE canvas playing one continuous frame sequence,
+ * with chapter copy stacked on top and crossfaded by scroll progress
+ * (js/scroll-scrub.js). The old per-scene opacity switch is what
+ * produced the visible pulse when scrolling fast; removing scenes
+ * removes the pulse at the source rather than easing it.
+ *
+ * Reduced motion still gets a genuine static fallback: no pin, no
+ * scrub, poster frame plus copy in reading order. */
+
+.scroll-scrub {
+  position: relative;
+  background: var(--blue-900, #0b2a55);
+  padding: 0;
+}
+
+/* ScrollTrigger creates the scroll room via its pin-spacer, so the
+ * track no longer fakes it with a tall height. Keeping a manual height
+ * here would double the scroll distance. */
+.ss-track {
+  position: relative;
+}
+
+/* Scroll distance per section is now set in JS via data-travel
+ * (~10px of scroll per frame), not by track height. */
+
+.ss-pin {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.ss-poster,
+.ss-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ss-poster {
+  object-fit: cover;
+  background: var(--blue-900, #0b2a55);
+}
+
+.ss-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 18, 32, 0.55) 0%,
+    rgba(11, 18, 32, 0.15) 35%,
+    rgba(11, 18, 32, 0.35) 75%,
+    rgba(11, 18, 32, 0.85) 100%
+  );
+}
+
+.scroll-scrub--single .ss-scrim {
+  background: linear-gradient(
+    90deg,
+    rgba(11, 18, 32, 0.8) 0%,
+    rgba(11, 18, 32, 0.45) 45%,
+    rgba(11, 18, 32, 0.05) 75%
+  );
+}
+
+@media (max-width: 767px) {
+  .scroll-scrub--single .ss-scrim {
+    background: rgba(11, 18, 32, 0.55);
+  }
+}
+
+/* Chapters stack; JS owns opacity/translate so they cross-dissolve on
+ * scroll position instead of switching. */
+.ss-copy {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem 1.25rem 3.5rem;
+  max-width: 620px;
+  color: #fafaf8;
+  opacity: 0;
+  transition: opacity 0.12s linear;
+  will-change: opacity, transform;
+}
+
+.ss-copy--center {
+  inset: 0 auto 0 0;
+  justify-content: center;
+  padding-bottom: 2rem;
+}
+
+.ss-kicker {
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #8fb6ec;
+  margin-bottom: 0.6rem;
+}
+
+.ss-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 4.5vw, 2.6rem);
+  line-height: 1.15;
+  color: #fafaf8;
+  margin: 0 0 0.75rem;
+}
+
+.ss-body {
+  color: #c6d3e8;
+  max-width: 46ch;
+}
+
+.ss-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.ss-tags span {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: var(--radius-pill);
+  padding: 0.3rem 0.85rem;
+  color: #dbe6f7;
+}
+
+.ss-cta {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.ss-cta-secondary {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.ss-progress {
+  position: absolute;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 3;
+  display: flex;
+  gap: 0.4rem;
+}
+
+.ss-progress span {
+  width: 22px;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.28);
+  transition: background 0.3s ease;
+}
+
+.ss-progress span.is-active {
+  background: #fafaf8;
+}
+
+@media (min-width: 640px) {
+  .ss-copy {
+    padding: 2.5rem 3rem 4.5rem;
+  }
+}
+
+/* No-JS: first chapter visible, nothing pinned. */
+html:not(.js) .ss-copy {
+  position: relative;
+  opacity: 1;
+}
+
+/* Reduced motion: static stack, poster only, copy in reading order. */
+@media (prefers-reduced-motion: reduce) {
+  .ss-pin {
+    position: static;
+    height: auto;
+    min-height: 70vh;
+  }
+  .ss-canvas {
+    display: none;
+  }
+  .ss-copy {
+    position: relative;
+    inset: auto;
+    opacity: 1 !important;
+    transform: none !important;
+    padding-top: 3rem;
+  }
+  .ss-progress {
+    display: none;
+  }
+}
+
+/* Crossfade mode (ss-xfade): two stills instead of a frame sequence. */
+.ss-xfade .ss-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  will-change: opacity, transform;
+}
+
+.ss-xfade .ss-layer--b {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Reduced motion: show the completed system, skip the dissolve. */
+  .ss-xfade .ss-layer--b {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js");</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Stradigi — One Standard. Six Systems. Unlimited Growth.</title>
+<meta name="description" content="Stradigi helps small business owners in Canonsburg, Washington County, and Pittsburgh simplify, automate, and grow with confidence. Real mentorship, real systems." />
+<link rel="stylesheet" href="css/base.css?v=20260808b" />
+<link rel="stylesheet" href="css/scroll-scrub.css?v=20260808b" />
+<link rel="stylesheet" href="css/interactive.css" />
+<link rel="stylesheet" href="css/choreography.css?v=20260808b" />
+<link rel="stylesheet" href="css/bands.css?v=20260808g" />
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
+<style>
+  /* Winning system - navy+green, card-led, process over stats (Phase 3 pick) */
+
+  .manifesto {
+    background: var(--blue-900);
+    color: #fff;
+  }
+  .manifesto h2 {
+    font-size: clamp(1.75rem, 4.5vw, 3rem);
+    max-width: 20ch;
+    line-height: 1.15;
+  }
+  .manifesto p {
+    margin-top: 1.5rem;
+    color: #c6cad4;
+    max-width: 46ch;
+    font-size: 1.05rem;
+  }
+
+  .vertical-grid {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 640px) {
+    .vertical-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .vertical-card {
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: var(--paper);
+  }
+  .vertical-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+  }
+  .vertical-card .body {
+    padding: 1.25rem 1.5rem 1.5rem;
+  }
+  .vertical-card h3 {
+    font-size: 1.05rem;
+  }
+  .vertical-card p {
+    margin-top: 0.4rem;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+  }
+
+  .steps {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 768px) {
+    .steps {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .step {
+    border-top: 3px solid var(--blue-500);
+    padding-top: 1.1rem;
+  }
+  .step .num {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    color: var(--blue-500);
+    font-weight: 700;
+  }
+  .step h3 {
+    margin-top: 0.5rem;
+    font-size: 1.15rem;
+  }
+  .step p {
+    margin-top: 0.5rem;
+    color: var(--ink-soft);
+  }
+
+  .bento {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 768px) {
+    .bento {
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: auto auto;
+    }
+    .bento .cell-lg {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+    .bento .cell-wide {
+      grid-column: span 2;
+    }
+  }
+  .cell {
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .cell.cell-lg {
+    background: var(--blue-900);
+    color: #fff;
+    justify-content: space-between;
+  }
+  .cell.cell-lg h3 { color: #fff; font-size: 1.4rem; }
+  .cell.cell-lg p { color: #c6d3e8; }
+  .cell.cell-accent {
+    background: var(--green-100);
+  }
+  .cell.cell-accent h3 { color: var(--green-600); }
+  .cell.plain {
+    background: var(--paper-dim);
+    border: 1px solid var(--line);
+  }
+  .cell h3 { font-size: 1.05rem; }
+  .cell p { color: var(--ink-soft); font-size: 0.95rem; }
+  .cell:hover { box-shadow: var(--shadow-md); }
+
+  .split-cta {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 768px) {
+    .split-cta {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .split-panel {
+    border-radius: var(--radius);
+    padding: 2.25rem;
+    color: #fff;
+  }
+  .split-panel.blue { background: var(--blue-700); }
+  .split-panel.green { background: var(--green-600); }
+  .split-panel h3 { color: #fff; font-size: 1.4rem; }
+  .split-panel p { margin-top: 0.6rem; color: rgba(255,255,255,0.85); }
+  /* Fixed dark ink, not var(--ink): these buttons sit on a white fill
+     regardless of theme, and the dark-first flip made var(--ink) white. */
+  .split-panel .btn { margin-top: 1.25rem; background: #fff; color: #0b1220; }
+
+  .testimonial-row {
+    display: flex;
+    gap: 1.25rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.5rem;
+    margin: 0 -1.25rem;
+    padding-inline: 1.25rem;
+  }
+  .testimonial-row .quote-card {
+    scroll-snap-align: start;
+    flex: 0 0 82%;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    background: var(--paper);
+  }
+  @media (min-width: 768px) {
+    .testimonial-row .quote-card { flex: 0 0 32%; }
+  }
+  .quote-card blockquote {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    line-height: 1.35;
+  }
+  .quote-card cite {
+    display: block;
+    margin-top: 1rem;
+    font-style: normal;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+
+  .pricing-row {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 768px) {
+    .pricing-row { grid-template-columns: repeat(3, 1fr); }
+  }
+  .price-card {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    background: var(--paper);
+  }
+  .price-card h3 { font-size: 1.1rem; }
+  .price-card .amount {
+    margin-top: 0.75rem;
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+  }
+  .price-card .amount s { color: var(--ink-soft); font-size: 1rem; margin-right: 0.4rem; }
+  .price-card .amount small { font-size: 0.9rem; color: var(--ink-soft); font-family: var(--font-body); }
+  .price-card p.desc { margin-top: 0.75rem; color: var(--ink-soft); font-size: 0.95rem; }
+
+  .photo-placeholder {
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+    padding: 2rem;
+    text-align: center;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+
+  .spotlight-pair {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+  }
+  @media (min-width: 900px) {
+    .spotlight-pair { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  }
+  .spotlight-photo { margin: 0; }
+  .spotlight-photo img {
+    width: 100%;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* Operator band: real photo of Jason, split layout */
+  .operator-grid {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+    padding-block: 1rem;
+  }
+  @media (min-width: 900px) {
+    .operator-grid {
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 4rem;
+    }
+  }
+  .operator-photo {
+    margin: 0;
+    position: relative;
+  }
+  .operator-photo img {
+    width: 100%;
+    max-width: 460px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--line);
+  }
+  .operator-photo figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    font-weight: 600;
+  }
+  .operator-copy p:not(.eyebrow) {
+    margin-top: 1.25rem;
+    color: var(--ink-soft);
+    max-width: 56ch;
+    font-size: 1.12rem;
+  }
+</style>
+</head>
+<body>
+  <!-- Load-in: their own line (home-new H1), not a spinner. -->
+  <div class="page-veil" aria-hidden="true">
+    <div class="page-veil__inner">
+      <img class="page-veil__logo" src="assets/logo/stradigi-logo.png" alt="" width="718" height="347" />
+      <p class="page-veil__line"><span>Work on your business.</span> <span>Not in your business.</span></p>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="nav-logo" href="index.html" aria-label="Stradigi home">
+        <img src="assets/logo/stradigi-logo.png" alt="Stradigi" />
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="systems/index.html">Systems</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="blog/index.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="contact.html">Book a free session</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu container" id="mobile-menu">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="systems/index.html">Systems</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn-primary" style="margin-top:0.75rem;" href="contact.html">Book a free session</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="scroll-scrub" id="journey" aria-label="Stradigi: One Standard, Six Systems, Unlimited Growth">
+      <div class="ss-track">
+        <div class="ss-pin">
+          <img class="ss-poster" src="assets/frames/hero/f_001.jpg" alt="" />
+          <canvas class="ss-canvas"
+                  data-frames-desktop="assets/frames/hero"
+                  data-frames-mobile="assets/frames/hero-mobile"
+                  data-frame-count="180" data-travel="1900" aria-hidden="true"></canvas>
+          <div class="ss-scrim"></div>
+          <div class="ss-copy" data-from="0" data-to="0.29">
+            <p class="ss-kicker">One standard</p>
+            <h2 class="ss-title">One standard, not a stack of software.</h2>
+            <p class="ss-body">The Stradigi Success System&trade; connects growth mentorship, automation, and four more real systems, so nothing falls through the cracks.</p>
+          </div>
+          <div class="ss-copy" data-from="0.36" data-to="0.63">
+            <p class="ss-kicker">Six systems</p>
+            <h2 class="ss-title">Growth Mentorship. Smart Automation. Authority Builder.</h2>
+            <p class="ss-body">Business Engine, Financial Clarity, and Productivity Powerhouse complete the set, each one a real, trademarked system, not a feature list.</p>
+            <div class="ss-tags">
+              <span>Growth Mentorship&trade;</span>
+              <span>Smart Automation&trade;</span>
+              <span>Authority Builder&trade;</span>
+            </div>
+          </div>
+          <div class="ss-copy" data-from="0.70" data-to="1">
+            <p class="ss-kicker">Unlimited growth</p>
+            <h2 class="ss-title">One Standard. Six Systems. Unlimited Growth.</h2>
+            <p class="ss-body">Simplify, automate, and grow with confidence. Real-world mentorship for local business owners in Canonsburg, Washington County, and Pittsburgh.</p>
+            <div class="ss-cta">
+              <a class="btn btn-primary" href="contact.html">Book a free session</a>
+              <a class="btn btn-secondary ss-cta-secondary" href="systems/index.html">See the six systems</a>
+            </div>
+          </div>
+          <div class="ss-progress" aria-hidden="true">
+            <span class="is-active"></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two stills, one dissolve: chaos, then the web. Keeno's call after
+         two rounds of frame-sequence smoothing still showed a mid-scrub
+         seam - a single opacity blend between two frames of the same
+         camera segment cannot seam. -->
+    <section class="scroll-scrub scroll-scrub--single ss-xfade" data-travel="620" aria-label="From chaos to system">
+      <div class="ss-track">
+        <div class="ss-pin">
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/img/chaos-before-m.jpg" />
+            <img class="ss-layer ss-layer--a" src="assets/img/chaos-before.jpg" alt="" width="1536" height="864" />
+          </picture>
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/img/chaos-after-m.jpg" />
+            <img class="ss-layer ss-layer--b" src="assets/img/chaos-after.jpg" alt="" width="1536" height="864" />
+          </picture>
+          <div class="ss-scrim"></div>
+            <div class="ss-copy ss-copy--center" data-from="0" data-to="1">
+              <p class="ss-kicker">From chaos to system</p>
+              <h2 class="ss-title">You started your business for freedom, not to become your own employee.</h2>
+              <p class="ss-body">Running a business without structure or support burns out even the best entrepreneurs. That's where Stradigi steps in.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="cx-words">Who we help</h2>
+          <p>Built for local entrepreneurs who are serious about growth but overwhelmed by the day to day.</p>
+        </div>
+        <div class="vertical-grid">
+          <div class="vertical-card">
+            <div class="card-media"><img data-drift="0.06" data-drift-y="0.05" src="assets/img/vertical-home-services.jpg" alt="Exterior of a home with a newly shingled roof" loading="lazy" width="900" height="675" /></div>
+            <div class="body">
+              <h3>Home service companies</h3>
+              <p>Roofing, remodeling, landscaping, HVAC.</p>
+            </div>
+          </div>
+          <div class="vertical-card">
+            <div class="card-media"><img data-drift="-0.06" data-drift-y="0.07" src="assets/img/vertical-wellness.jpg" alt="A calm, empty wellness treatment room" loading="lazy" width="900" height="675" /></div>
+            <div class="body">
+              <h3>Health &amp; wellness professionals</h3>
+              <p>Chiropractors, therapists, studios.</p>
+            </div>
+          </div>
+          <div class="vertical-card">
+            <div class="card-media"><img data-drift="0.05" data-drift-y="0.08" src="assets/img/vertical-trades.jpg" alt="Hand tools laid out on a workshop bench" loading="lazy" width="900" height="675" /></div>
+            <div class="body">
+              <h3>Trades and contractors</h3>
+              <p>The people who do the work.</p>
+            </div>
+          </div>
+          <div class="vertical-card">
+            <div class="card-media"><img data-drift="-0.05" data-drift-y="0.05" src="assets/img/vertical-professional.jpg" alt="A modern, empty small-business office desk" loading="lazy" width="900" height="675" /></div>
+            <div class="body">
+              <h3>Professional service firms</h3>
+              <p>Law, finance, real estate, marketing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="cx-words">How it works</h2>
+          <p>No pressure, no long-term contracts. Just a clear path from conversation to results.</p>
+        </div>
+        <div class="steps cx-stagger">
+          <div class="step">
+            <span class="num">Step 1</span>
+            <h3>Free mentoring session</h3>
+            <p>2 to 3 sessions, completely free, to understand where you are and where you want to go.</p>
+          </div>
+          <div class="step">
+            <span class="num">Step 2</span>
+            <h3>We map your systems</h3>
+            <p>Together we identify which of the six systems will move your business forward first.</p>
+          </div>
+          <div class="step">
+            <span class="num">Step 3</span>
+            <h3>Systems go live</h3>
+            <p>Mentorship, structure, and automation working together, with ongoing support along the way.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band3d band3d--plane" data-scene="plane" aria-hidden="true">
+      <span class="band3d-ghost">Stradigi</span>
+      <div class="band3d-stage"></div>
+    </section>
+
+    <section class="band3d band3d--crane" data-scene="crane" aria-label="The six systems, installed one by one">
+      <div class="band3d-pin">
+        <div class="band3d-stage" aria-hidden="true"></div>
+        <div class="container crane-grid">
+          <div class="crane-copy">
+            <div class="section-head">
+              <p class="eyebrow">Watch it come together</p>
+              <h2>We don't hand you software. We install systems.</h2>
+              <p>Keep scrolling: six systems, placed one at a time, the same way we build them into your business.</p>
+            </div>
+          </div>
+          <ul class="crane-systems">
+            <li>Growth Mentorship™</li>
+            <li>Smart Automation™</li>
+            <li>Authority Builder™</li>
+            <li>Business Engine™</li>
+            <li>Financial Clarity System™</li>
+            <li>Productivity Powerhouse™</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="systems" style="background:var(--paper-dim);">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="cx-words">The Stradigi Success System™</h2>
+          <p>Growth Mentorship™ is where every partnership begins. The other five get implemented once mentoring finds the gap.</p>
+        </div>
+        <div class="bento cx-stagger">
+          <a class="cell cell-lg" href="systems/growth-mentorship.html">
+            <div>
+              <h3>Growth Mentorship™</h3>
+              <p>Real-world guidance and accountability to grow strategically. Two to three free mentoring sessions, then a personalized growth roadmap.</p>
+            </div>
+            <span class="btn btn-secondary" style="align-self:flex-start;">Start here →</span>
+          </a>
+          <a class="cell cell-accent" href="systems/smart-automation.html">
+            <h3>Smart Automation™</h3>
+            <p>AI-powered tools that save hours every week.</p>
+          </a>
+          <a class="cell plain" href="systems/authority-builder.html">
+            <h3>Authority Builder™</h3>
+            <p>Local visibility, reviews, and reputation.</p>
+          </a>
+          <a class="cell plain" href="systems/business-engine.html">
+            <h3>Business Engine™</h3>
+            <p>All-in-one automation and CRM.</p>
+          </a>
+          <a class="cell cell-accent" href="systems/financial-clarity-system.html">
+            <h3>Financial Clarity System™</h3>
+            <p>Bookkeeping and financial insight, made simple.</p>
+          </a>
+          <a class="cell plain cell-wide" href="systems/productivity-powerhouse.html">
+            <h3>Productivity Powerhouse™</h3>
+            <p>Organize and optimize your tech stack, from Google Workspace to WordPress.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="cx-band operator-band">
+      <div class="container operator-grid">
+        <figure class="operator-photo cx-left">
+          <!-- Real photo from the client's own published media library
+               (stradigi.io wp-content), not generated - per
+               VISUAL_GENERATION_SOP no-fabricated-likeness rule. -->
+          <img src="assets/img/jason-operator.jpg" alt="Jason Tapolci, founder of Stradigi, standing in front of his framed Inc. 5000 award" width="1400" height="1400" loading="lazy" />
+          <figcaption>Jason Tapolci, Founder</figcaption>
+        </figure>
+        <div class="operator-copy cx-right">
+          <p class="eyebrow">Built by an operator</p>
+          <h2 class="cx-words">Built by an entrepreneur who's been there</h2>
+          <p>I started Stradigi because I know exactly what it feels like to be trapped in your own business, too busy keeping it alive to actually make it grow. I've built, scaled, and sold companies, and now my focus is helping local small business owners find the same freedom, structure, and clarity that changed my path. Stradigi is more than consulting. It's mentorship and systems that actually work in the real world.</p>
+          <p style="margin-top:1.75rem;"><a class="btn btn-secondary" href="about.html">More about Jason →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-spotlight" style="background:var(--paper-dim);">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Trusted by real local businesses</p>
+          <h2 class="cx-words">Real local businesses. Real results.</h2>
+        </div>
+        <div class="spotlight-pair">
+          <figure class="spotlight-photo cx-left">
+            <!-- Real photo from the client's own site: Jason mentoring
+                 Noah McCracken at Excel Martial Arts. -->
+            <img src="assets/img/jason-excel-mentoring.jpg" alt="Jason Tapolci mentoring Noah McCracken at Excel Martial Arts" loading="lazy" width="1600" height="1067" />
+          </figure>
+          <blockquote class="spotlight-quote cx-right">
+            <p>&ldquo;Jason helped us double our enrollment and finally structure the business so I could focus on teaching again.&rdquo;</p>
+            <cite>
+              <span class="avatar-chip" style="background:var(--blue-500);" aria-hidden="true">NM</span>
+              Noah McCracken, Excel Martial Arts
+            </cite>
+          </blockquote>
+        </div>
+        <div class="testimonial-row cx-stagger">
+          <div class="quote-card">
+            <span class="avatar-chip" style="background:var(--green-600);" aria-hidden="true">MR</span>
+            <blockquote>"With Stradigi's systems, I run my chiropractic practice more efficiently than ever."</blockquote>
+            <cite>Dr. Marcus Robinson, Robinson Chiropractic</cite>
+          </div>
+          <div class="quote-card">
+            <span class="avatar-chip" style="background:var(--blue-700);" aria-hidden="true">LA</span>
+            <blockquote>"Jason showed us how to track our jobs, manage cash flow, and plan for growth."</blockquote>
+            <cite>Linda Ahrens, Smart Contractors Inc.</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="cx-words">Simple, flexible plans</h2>
+          <p>No long-term contracts. Adjust or cancel anytime.</p>
+        </div>
+        <div class="pricing-row cx-stagger">
+          <div class="price-card">
+            <h3>Core</h3>
+            <p class="amount"><s>$197</s><span class="odo">$97</span> <small>/mo</small></p>
+            <p class="desc">CRM, contact management, unified messaging, calendar, scheduling, task management, reports.</p>
+          </div>
+          <div class="price-card">
+            <h3>Plus</h3>
+            <p class="amount"><s>$394</s><span class="odo">$297</span> <small>/mo</small></p>
+            <p class="desc">Core, plus marketing, social media manager, email campaigns, reputation manager, automation.</p>
+          </div>
+          <div class="price-card">
+            <h3>Pro</h3>
+            <p class="amount"><s>$528</s><span class="odo">$397</span> <small>/mo</small></p>
+            <p class="desc">Plus, plus sites, funnels, websites, stores.</p>
+          </div>
+        </div>
+        <p style="margin-top:1.5rem; color:var(--ink-soft); font-size:0.95rem;">AI-Voice Agent and AI-Chat Agent add-ons available at $97/mo each, usage rates may apply. Done-for-you services (mentoring, marketing, bookkeeping, IT) are quoted per business, call for pricing.</p>
+        <p style="margin-top:1.5rem;"><a class="btn btn-secondary" href="pricing.html">Full pricing details →</a></p>
+      </div>
+    </section>
+
+    <section class="mark3d-band" aria-label="The Stradigi mark, interactive">
+      <div class="container mark3d-grid">
+        <div class="mark3d-copy cx-left">
+          <p class="eyebrow" style="color:#8fb6ec;">The mark</p>
+          <h2>One Standard. Six Systems. Unlimited Growth.</h2>
+          <p>The same mark that opened this page, now in your hands.</p>
+          <p class="mark3d-hint" aria-hidden="true">Drag to spin</p>
+        </div>
+        <div class="mark3d-stage cx-right">
+          <div id="mark3d" class="mark3d" data-glb="assets/3d/stradigi-mark.glb">
+            <img class="mark3d-fallback" src="assets/3d/mark-fallback.jpg" alt="The Stradigi S mark as a dimensional sculpture" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="background:var(--paper-dim);">
+      <div class="container">
+        <div class="split-cta cx-stagger">
+          <div class="split-panel green">
+            <h3>New to Stradigi?</h3>
+            <p>Start with a free mentoring session. No pressure, no sales pitch, just a conversation about your business.</p>
+            <a class="btn" href="contact.html">Book a free session</a>
+          </div>
+          <div class="split-panel blue">
+            <h3>Already know what you need?</h3>
+            <p>Look at the six systems and pricing above, then reach out to get started.</p>
+            <a class="btn" href="tel:7242097020">Call 724-209-7020</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/logo/stradigi-logo.png" alt="Stradigi" style="height:26px; filter:brightness(0) invert(1);" />
+        <p style="margin-top:1rem; color:#c6d3e8; font-size:0.95rem; max-width:34ch;">Helping small business owners across Canonsburg, Washington County, and Pittsburgh simplify growth, automate operations, and work on their business instead of in it.</p>
+      </div>
+      <div>
+        <h4>Systems</h4>
+        <ul>
+          <li><a href="systems/growth-mentorship.html">Growth Mentorship™</a></li>
+          <li><a href="systems/smart-automation.html">Smart Automation™</a></li>
+          <li><a href="systems/authority-builder.html">Authority Builder™</a></li>
+          <li><a href="systems/business-engine.html">Business Engine™</a></li>
+          <li><a href="systems/financial-clarity-system.html">Financial Clarity System™</a></li>
+          <li><a href="systems/productivity-powerhouse.html">Productivity Powerhouse™</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>2400 Ansys Dr, Suite 102<br />Canonsburg, PA 15317</li>
+          <li><a href="tel:7242097020">724-209-7020</a></li>
+          <li>Mon–Sun, 9am–5pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      © 2026 Stradigi, LLC. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/odometer.js?v=20260808g"></script>
+  <script type="module" src="js/scroll-scrub.js?v=20260808c"></script>
+  <script src="js/interactive.js"></script>
+  <script src="js/mark-3d.js"></script>
+  <script src="js/choreography.js"></script>
+  <script type="module" src="js/motion-core.js?v=20260808e"></script>
+  <script type="module" src="js/motion-bands.js?v=20260808h"></script>
+</body>
+</html>

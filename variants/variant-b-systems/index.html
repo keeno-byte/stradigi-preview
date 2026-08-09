@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js");</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Stradigi — One Mentor. Six Systems.</title>
+<meta name="description" content="One mentor. Six systems. Stradigi helps small business owners in Canonsburg, Washington County, and Pittsburgh simplify, automate, and grow with confidence." />
+<link rel="stylesheet" href="../../css/base.css" />
+<style>
+  /* Variant B - systemized: navy+green, card-led, process over stats */
+  .hero {
+    background: var(--blue-900);
+    color: #fff;
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+  .hero .eyebrow { color: #8fb6ec; }
+  .hero-grid {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+  }
+  @media (min-width: 1024px) {
+    .hero-grid {
+      grid-template-columns: 1fr 0.85fr;
+      gap: 3rem;
+    }
+  }
+  .hero h1 {
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    max-width: 16ch;
+    color: #fff;
+  }
+  .hero p.lede {
+    margin-top: 1.1rem;
+    font-size: 1.1rem;
+    color: #c6d3e8;
+    max-width: 42ch;
+  }
+  .hero-cta {
+    margin-top: 1.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .hero .btn-secondary {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+
+  .panel-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+  }
+  .panel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+  }
+  .panel-tile {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-sm);
+    padding: 0.9rem 0.6rem;
+    text-align: center;
+  }
+  .panel-tile svg { margin-inline: auto; color: #8fb6ec; }
+  .panel-tile span {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #dbe6f7;
+  }
+
+  .steps {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 768px) {
+    .steps {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .step {
+    border-top: 3px solid var(--blue-500);
+    padding-top: 1.1rem;
+  }
+  .step .num {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    color: var(--blue-500);
+    font-weight: 700;
+  }
+  .step h3 {
+    margin-top: 0.5rem;
+    font-size: 1.15rem;
+  }
+  .step p {
+    margin-top: 0.5rem;
+    color: var(--ink-soft);
+  }
+
+  .bento {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 768px) {
+    .bento {
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: auto auto;
+    }
+    .bento .cell-lg {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+  }
+  .cell {
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .cell.cell-lg {
+    background: var(--blue-900);
+    color: #fff;
+    justify-content: space-between;
+  }
+  .cell.cell-lg h3 { color: #fff; font-size: 1.4rem; }
+  .cell.cell-lg p { color: #c6d3e8; }
+  .cell.cell-accent {
+    background: var(--green-100);
+  }
+  .cell.cell-accent h3 { color: var(--green-600); }
+  .cell.plain {
+    background: var(--paper-dim);
+    border: 1px solid var(--line);
+  }
+  .cell h3 { font-size: 1.05rem; }
+  .cell p { color: var(--ink-soft); font-size: 0.95rem; }
+
+  .split-cta {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 768px) {
+    .split-cta {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .split-panel {
+    border-radius: var(--radius);
+    padding: 2.25rem;
+    color: #fff;
+  }
+  .split-panel.blue { background: var(--blue-700); }
+  .split-panel.green { background: var(--green-600); }
+  .split-panel h3 { color: #fff; font-size: 1.4rem; }
+  .split-panel p { margin-top: 0.6rem; color: rgba(255,255,255,0.85); }
+  .split-panel .btn { margin-top: 1.25rem; background: #fff; color: var(--ink); }
+
+  .testimonial-row {
+    display: flex;
+    gap: 1.25rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.5rem;
+    margin: 0 -1.25rem;
+    padding-inline: 1.25rem;
+  }
+  .testimonial-row .quote-card {
+    scroll-snap-align: start;
+    flex: 0 0 82%;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    background: var(--paper);
+  }
+  @media (min-width: 768px) {
+    .testimonial-row .quote-card { flex: 0 0 32%; }
+  }
+  .quote-card blockquote {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    line-height: 1.35;
+  }
+  .quote-card cite {
+    display: block;
+    margin-top: 1rem;
+    font-style: normal;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+
+  .pricing-row {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 768px) {
+    .pricing-row { grid-template-columns: repeat(3, 1fr); }
+  }
+  .price-card {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    background: var(--paper);
+  }
+  .price-card h3 { font-size: 1.1rem; }
+  .price-card .amount {
+    margin-top: 0.75rem;
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+  }
+  .price-card .amount s { color: var(--ink-soft); font-size: 1rem; margin-right: 0.4rem; }
+  .price-card .amount small { font-size: 0.9rem; color: var(--ink-soft); font-family: var(--font-body); }
+  .price-card p.desc { margin-top: 0.75rem; color: var(--ink-soft); font-size: 0.95rem; }
+
+  .photo-placeholder {
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+    padding: 2rem;
+    text-align: center;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="nav-logo" href="index.html" aria-label="Stradigi home">
+        <img src="../../assets/logo/stradigi-logo.png" alt="Stradigi" />
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#systems">Systems</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="#contact">Book a free session</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu container" id="mobile-menu">
+      <a href="#systems">Systems</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary" style="margin-top:0.75rem;" href="#contact">Book a free session</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">One mentor. Six systems.</p>
+          <h1 style="margin-top:0.75rem;">Simplify, automate, and grow with confidence.</h1>
+          <p class="lede">Real-world mentorship and proven systems for local business owners in Canonsburg, Washington County, and Pittsburgh.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact">Book a free session</a>
+            <a class="btn btn-secondary" href="#systems">See the six systems</a>
+          </div>
+        </div>
+        <div class="panel-card">
+          <p style="font-size:0.85rem; color:#8fb6ec; font-weight:700; margin-bottom:0.85rem;">The Stradigi Success System™</p>
+          <div class="panel-grid">
+            <div class="panel-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19h16M7 19V9m5 10V5m5 14v-7" stroke-linecap="round"/></svg><span>GROWTH</span></div>
+            <div class="panel-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 3 4 14h7l-1 7 9-11h-7z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>AUTOMATION</span></div>
+            <div class="panel-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2" stroke-linecap="round"/></svg><span>AUTHORITY</span></div>
+            <div class="panel-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5" stroke-linecap="round"/></svg><span>ENGINE</span></div>
+            <div class="panel-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10m6 10V4m6 16v-7" stroke-linecap="round"/></svg><span>FINANCE</span></div>
+            <div class="panel-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span>PRODUCT</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>How it works</h2>
+          <p>No pressure, no long-term contracts. Just a clear path from conversation to results.</p>
+        </div>
+        <div class="steps reveal">
+          <div class="step">
+            <span class="num">Step 1</span>
+            <h3>Free mentoring session</h3>
+            <p>2 to 3 sessions, completely free, to understand where you are and where you want to go.</p>
+          </div>
+          <div class="step">
+            <span class="num">Step 2</span>
+            <h3>We map your systems</h3>
+            <p>Together we identify which of the six systems will move your business forward first.</p>
+          </div>
+          <div class="step">
+            <span class="num">Step 3</span>
+            <h3>Systems go live</h3>
+            <p>Mentorship, structure, and automation working together, with ongoing support along the way.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="systems" style="background:var(--paper-dim);">
+      <div class="container">
+        <div class="section-head">
+          <h2>The Stradigi Success System™</h2>
+          <p>Growth Mentorship™ is where every partnership begins. The other five get implemented once mentoring finds the gap.</p>
+        </div>
+        <div class="bento reveal">
+          <div class="cell cell-lg">
+            <div>
+              <h3>Growth Mentorship™</h3>
+              <p>Real-world guidance and accountability to grow strategically. Two to three free mentoring sessions, then a personalized growth roadmap.</p>
+            </div>
+            <a class="btn btn-secondary" style="align-self:flex-start;" href="#contact">Start here →</a>
+          </div>
+          <div class="cell cell-accent">
+            <h3>Smart Automation™</h3>
+            <p>AI-powered tools that save hours every week.</p>
+          </div>
+          <div class="cell plain">
+            <h3>Authority Builder™</h3>
+            <p>Local visibility, reviews, and reputation.</p>
+          </div>
+          <div class="cell plain">
+            <h3>Business Engine™</h3>
+            <p>All-in-one automation and CRM.</p>
+          </div>
+          <div class="cell cell-accent">
+            <h3>Financial Clarity System™</h3>
+            <p>Bookkeeping and financial insight, made simple.</p>
+          </div>
+          <div class="cell plain" style="grid-column: span 2;">
+            <h3>Productivity Powerhouse™</h3>
+            <p>Organize and optimize your tech stack, from Google Workspace to WordPress.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built by an entrepreneur who's been there</h2>
+        </div>
+        <p style="max-width:62ch; font-size:1.1rem; color:var(--ink-soft);">I started Stradigi because I know exactly what it feels like to be trapped in your own business, too busy keeping it alive to actually make it grow. I've built, scaled, and sold companies, and now my focus is helping local small business owners find the same freedom, structure, and clarity that changed my path. Stradigi is more than consulting. It's mentorship and systems that actually work in the real world.</p>
+        <div class="photo-placeholder" style="margin-top:1.5rem; max-width:420px;">
+          Placeholder — real photo of Jason Tapolci to be supplied. Not fabricated. See open questions.
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--paper-dim);">
+      <div class="container">
+        <div class="section-head">
+          <h2>Real local businesses. Real results.</h2>
+        </div>
+        <div class="testimonial-row reveal">
+          <div class="quote-card">
+            <blockquote>"Jason helped us double our enrollment and finally structure the business so I could focus on teaching again."</blockquote>
+            <cite>Noah McCracken, Excel Martial Arts</cite>
+          </div>
+          <div class="quote-card">
+            <blockquote>"With Stradigi's systems, I run my chiropractic practice more efficiently than ever."</blockquote>
+            <cite>Dr. Marcus Robinson, Robinson Chiropractic</cite>
+          </div>
+          <div class="quote-card">
+            <blockquote>"Jason showed us how to track our jobs, manage cash flow, and plan for growth."</blockquote>
+            <cite>Linda Ahrens, Smart Contractors Inc.</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <h2>Simple, flexible plans</h2>
+          <p>No long-term contracts. Adjust or cancel anytime.</p>
+        </div>
+        <div class="pricing-row reveal">
+          <div class="price-card">
+            <h3>Core</h3>
+            <p class="amount"><s>$197</s>$97 <small>/mo</small></p>
+            <p class="desc">CRM, contact management, unified messaging, calendar, scheduling, task management, reports.</p>
+          </div>
+          <div class="price-card">
+            <h3>Plus</h3>
+            <p class="amount"><s>$394</s>$297 <small>/mo</small></p>
+            <p class="desc">Core, plus marketing, social media manager, email campaigns, reputation manager, automation.</p>
+          </div>
+          <div class="price-card">
+            <h3>Pro</h3>
+            <p class="amount"><s>$528</s>$397 <small>/mo</small></p>
+            <p class="desc">Plus, plus sites, funnels, websites, stores.</p>
+          </div>
+        </div>
+        <p style="margin-top:1.5rem; color:var(--ink-soft); font-size:0.95rem;">AI-Voice Agent and AI-Chat Agent add-ons available at $97/mo each, usage rates may apply. Done-for-you services (mentoring, marketing, bookkeeping, IT) are quoted per business, call for pricing.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="background:var(--paper-dim);">
+      <div class="container">
+        <div class="split-cta reveal">
+          <div class="split-panel green">
+            <h3>New to Stradigi?</h3>
+            <p>Start with a free mentoring session. No pressure, no sales pitch, just a conversation about your business.</p>
+            <a class="btn" href="#">Book a free session</a>
+          </div>
+          <div class="split-panel blue">
+            <h3>Already know what you need?</h3>
+            <p>Look at the six systems and pricing above, then reach out to get started.</p>
+            <a class="btn" href="tel:7242097020">Call 724-209-7020</a>
+          </div>
+        </div>
+        <!-- Booking/lead form must route through Stradigi's existing GoHighLevel
+             instance so leads keep landing in the same place they do today
+             (PRODUCT.md - Operating Context). The real GHL embed/calendar ID
+             is not in our source material - see open questions. -->
+        <div class="photo-placeholder" style="margin-top:1.5rem;">
+          Placeholder — real GoHighLevel calendar/form embed goes here once Jason
+          provides the booking link or embed code.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="../../assets/logo/stradigi-logo.png" alt="Stradigi" style="height:26px; filter:brightness(0) invert(1);" />
+        <p style="margin-top:1rem; color:#c6d3e8; font-size:0.95rem; max-width:34ch;">Helping small business owners across Canonsburg, Washington County, and Pittsburgh simplify growth, automate operations, and work on their business instead of in it.</p>
+      </div>
+      <div>
+        <h4>Systems</h4>
+        <ul>
+          <li><a href="#systems">Growth Mentorship™</a></li>
+          <li><a href="#systems">Smart Automation™</a></li>
+          <li><a href="#systems">Authority Builder™</a></li>
+          <li><a href="#systems">Business Engine™</a></li>
+          <li><a href="#systems">Financial Clarity System™</a></li>
+          <li><a href="#systems">Productivity Powerhouse™</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>2400 Ansys Dr, Suite 102<br />Canonsburg, PA 15317</li>
+          <li><a href="tel:7242097020">724-209-7020</a></li>
+          <li>Mon–Sun, 9am–5pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      © 2026 Stradigi, LLC. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

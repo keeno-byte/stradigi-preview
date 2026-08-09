@@ -1,0 +1,63 @@
+/* Design tokens - see DESIGN.md for rationale.
+ *
+ * 2026-08-07: dark-first flip, Keeno's explicit call ("add the hero's
+ * look and feel to the whole website"). The dark cinematic world from
+ * the hero/manifesto is now the site's one committed theme, not a
+ * per-section override or an OS-preference variant. The old light
+ * values survive under [data-theme="light"] as an escape hatch only;
+ * nothing sets that attribute today. prefers-color-scheme switching
+ * removed on purpose - one world, deliberately. */
+
+:root {
+  /* Neutrals - dark cinematic ground, light type */
+  --ink: #f2f3f1;
+  --ink-soft: #b7bdc9;
+  --paper: #0a0e16;
+  --paper-dim: #10151f;
+  --line: #232b3a;
+
+  /* Brand blue - one, deliberate (dark-ground tuning) */
+  --blue-900: #0b2a55;
+  --blue-700: #123e7a;
+  --blue-500: #4e8ce8;
+  --blue-100: #16233b;
+
+  /* Accent - single green, growth/results signals only */
+  --green-600: #3fbe73;
+  --green-100: #10261a;
+
+  /* Deep brand blue for solid CTA fills (white label passes 4.5:1
+   * here; the lighter dark-ground accent above does not) */
+  --blue-solid: #1d5fbf;
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-pill: 999px;
+
+  --font-display: "Sora", system-ui, -apple-system, sans-serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, sans-serif;
+
+  --container: 1200px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="light"] {
+  --ink: #0b1220;
+  --ink-soft: #414a5c;
+  --paper: #fafaf8;
+  --paper-dim: #f1f2f0;
+  --line: #e2e4e0;
+
+  --blue-500: #1d5fbf;
+  --blue-100: #e4ecfa;
+  --green-600: #147a3d;
+  --green-100: #dff3e6;
+
+  --shadow-sm: 0 1px 2px rgba(11, 18, 32, 0.06);
+  --shadow-md: 0 8px 24px rgba(11, 18, 32, 0.08);
+  --shadow-lg: 0 20px 48px rgba(11, 18, 32, 0.12);
+}

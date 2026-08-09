@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js");</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Smart Automation™ — Stradigi</title>
+<meta name="description" content="Save time and grow faster with AI-powered automation. One of the six systems in the Stradigi Success System™." />
+<link rel="stylesheet" href="../css/base.css?v=20260808b" />
+<link rel="stylesheet" href="../css/interactive.css" />
+<link rel="stylesheet" href="../css/choreography.css?v=20260808b" />
+<style>
+  .sys-hero {
+    background: var(--blue-900);
+    color: #fff;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  .sys-hero .icon-badge {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius);
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.16);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8fb6ec;
+    margin-bottom: 1.25rem;
+  }
+  .sys-hero h1 { color: #fff; font-size: clamp(2rem, 4.5vw, 3rem); max-width: 20ch; }
+  .sys-hero p.lede { margin-top: 1rem; color: #c6d3e8; font-size: 1.1rem; max-width: 46ch; }
+  .deliverables {
+    display: grid;
+    gap: 1rem;
+  }
+  @media (min-width: 768px) {
+    .deliverables { grid-template-columns: 1fr 1fr; }
+  }
+  .deliverable-item {
+    display: flex;
+    gap: 0.85rem;
+    align-items: flex-start;
+    padding: 1.1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--paper);
+  }
+  .deliverable-item .check {
+    flex: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--green-100);
+    color: var(--green-600);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+  }
+  .other-systems ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.75rem;
+  }
+  @media (min-width: 768px) {
+    .other-systems ul { grid-template-columns: repeat(3, 1fr); }
+  }
+  .other-systems a {
+    display: block;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .other-systems a:hover { border-color: var(--blue-500); }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="nav-logo" href="../index.html" aria-label="Stradigi home">
+        <img src="../assets/logo/stradigi-logo.png" alt="Stradigi" />
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="index.html">Systems</a>
+        <a href="../pricing.html">Pricing</a>
+        <a href="../about.html">About</a>
+        <a href="../blog/index.html">Blog</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="../contact.html">Book a free session</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu container" id="mobile-menu">
+      <a href="../index.html">Home</a>
+      <a href="index.html">Systems</a>
+      <a href="../pricing.html">Pricing</a>
+      <a href="../about.html">About</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../contact.html">Contact</a>
+      <a class="btn btn-primary" style="margin-top:0.75rem;" href="../contact.html">Book a free session</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="sys-hero">
+      <div class="container">
+        <div class="icon-badge">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 3 4 14h7l-1 7 9-11h-7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="eyebrow" style="color:#8fb6ec;">One of the six systems</p>
+        <h1 class="cx-words" style="margin-top:0.5rem;">Smart Automation™</h1>
+        <p class="lede">Save time and grow faster with AI-powered automation.</p>
+        <div class="hero-cta" style="margin-top:1.75rem; display:flex; gap:1rem; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="../contact.html">Book a free session</a>
+          <a class="btn btn-secondary" style="color:#fff; border-color:rgba(255,255,255,0.35);" href="index.html">See all six systems</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="cx-words">What's included</h2>
+        </div>
+        <div class="deliverables reveal">
+          <div class="deliverable-item">
+            <span class="check">✓</span>
+            <p>Chat &amp; voice automation</p>
+          </div>
+          <div class="deliverable-item">
+            <span class="check">✓</span>
+            <p>Social media automation</p>
+          </div>
+          <div class="deliverable-item">
+            <span class="check">✓</span>
+            <p>Appointment scheduling with auto reminders</p>
+          </div>
+          <div class="deliverable-item">
+            <span class="check">✓</span>
+            <p>Lead follow-up sequences</p>
+          </div>
+          <div class="deliverable-item">
+            <span class="check">✓</span>
+            <p>Reputation automation (review requests and response management)</p>
+          </div>
+          <div class="deliverable-item">
+            <span class="check">✓</span>
+            <p>CRM integration</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--paper-dim);" class="other-systems">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="cx-words">The other systems</h2>
+          <p>Growth Mentorship™ is where every partnership begins. The rest get implemented once mentoring finds the gap.</p>
+        </div>
+        <ul>
+          <li><a href="growth-mentorship.html">Growth Mentorship™</a></li>
+          <li><a href="authority-builder.html">Authority Builder™</a></li>
+          <li><a href="business-engine.html">Business Engine™</a></li>
+          <li><a href="financial-clarity-system.html">Financial Clarity System™</a></li>
+          <li><a href="productivity-powerhouse.html">Productivity Powerhouse™</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="../assets/logo/stradigi-logo.png" alt="Stradigi" style="height:26px; filter:brightness(0) invert(1);" />
+        <p style="margin-top:1rem; color:#c6d3e8; font-size:0.95rem; max-width:34ch;">Helping small business owners across Canonsburg, Washington County, and Pittsburgh simplify growth, automate operations, and work on their business instead of in it.</p>
+      </div>
+      <div>
+        <h4>Systems</h4>
+        <ul>
+          <li><a href="growth-mentorship.html">Growth Mentorship™</a></li>
+          <li><a href="smart-automation.html">Smart Automation™</a></li>
+          <li><a href="authority-builder.html">Authority Builder™</a></li>
+          <li><a href="business-engine.html">Business Engine™</a></li>
+          <li><a href="financial-clarity-system.html">Financial Clarity System™</a></li>
+          <li><a href="productivity-powerhouse.html">Productivity Powerhouse™</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
+          <li><a href="../blog/index.html">Blog</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>2400 Ansys Dr, Suite 102<br />Canonsburg, PA 15317</li>
+          <li><a href="tel:7242097020">724-209-7020</a></li>
+          <li>Mon–Sun, 9am–5pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      © 2026 Stradigi, LLC. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/interactive.js"></script>
+  <script src="../js/choreography.js"></script>
+  <script type="module" src="../js/motion-core.js?v=20260808e"></script>
+</body>
+</html>

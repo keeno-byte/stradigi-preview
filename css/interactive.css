@@ -1,0 +1,135 @@
+/* Interactive layer styles — cursor spotlight on the systems cards and
+ * transitions backing js/interactive.js. All hover-only effects are
+ * gated to fine-pointer devices; reduced-motion drops the lift. */
+
+.ss-canvas,
+.ss-copy {
+  will-change: transform;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .spotlight {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+  }
+
+  .spotlight::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.35s var(--ease);
+    background: radial-gradient(
+      220px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      rgba(29, 95, 191, 0.16),
+      transparent 70%
+    );
+  }
+
+  .spotlight:hover::after,
+  .spotlight.spot-on::after {
+    opacity: 1;
+  }
+
+  /* No translateY lift here on purpose: an element moving under a
+   * stationary cursor makes Chromium's hover hit-test flap
+   * (enter/leave oscillation, caught 2026-08-07 via event tracing).
+   * The base .cell:hover box-shadow already provides depth; the
+   * spotlight is the effect. */
+
+  /* The navy featured cell needs a brighter spotlight to read on its
+   * dark surface. */
+  .cell-lg.spotlight::after,
+  .split-panel.spotlight::after {
+    background: radial-gradient(
+      260px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      rgba(143, 182, 236, 0.2),
+      transparent 70%
+    );
+  }
+}
+
+/* --- 3D mark band (closing brand moment) ------------------------- */
+.mark3d-band {
+  background: var(--blue-900);
+  color: #fff;
+}
+
+.mark3d-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 900px) {
+  .mark3d-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+}
+
+.mark3d-copy h2 {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  color: #fff;
+  margin-top: 0.6rem;
+  max-width: 18ch;
+}
+
+.mark3d-copy > p {
+  margin-top: 1rem;
+  color: #c6d3e8;
+  max-width: 42ch;
+}
+
+.mark3d-copy .mark3d-hint {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8fb6ec;
+}
+
+.mark3d-stage {
+  display: flex;
+  justify-content: center;
+}
+
+.mark3d {
+  position: relative;
+  width: min(100%, 460px);
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 42%, rgba(29, 95, 191, 0.28), transparent 70%),
+    #0b1220;
+}
+
+.mark3d img.mark3d-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mark3d canvas.mark3d-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+  cursor: grab;
+}
+
+.mark3d.is-live img.mark3d-fallback {
+  opacity: 0;
+  transition: opacity 0.5s var(--ease);
+}
+
+.mark3d.is-grabbing canvas.mark3d-canvas {
+  cursor: grabbing;
+}

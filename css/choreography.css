@@ -1,0 +1,283 @@
+/* Scroll choreography + readability pass — 2026-08-07.
+ *
+ * Two jobs:
+ * 1. Element-level motion primitives (see js/choreography.js) that move
+ *    content THROUGH the horizontal space rather than fading it in
+ *    place - the thing the reference site does and this build was
+ *    missing.
+ * 2. Type sizes raised for an older readership (Keeno: "older people
+ *    will be looking at this site, the font is too small in the
+ *    subsections"). Nothing below 1rem/16px anywhere in body copy;
+ *    supporting text lands at 1.05rem. */
+
+/* ---------- Readability: type floor for an older audience -------- */
+body {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.section-head p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.cell p,
+.vertical-card p,
+.step p,
+.price-card p.desc,
+.post-card p,
+.addon-card p,
+.split-panel p,
+.mark3d-copy > p,
+.bio-body p,
+.ss-body {
+  font-size: 1.08rem;
+  line-height: 1.62;
+}
+
+.price-card li,
+.quote-card cite,
+.site-footer,
+.site-footer a,
+.footer-bottom,
+.post-card time,
+.spotlight-quote cite {
+  font-size: 1.02rem;
+}
+
+.cell h3,
+.vertical-card h3,
+.post-card h3,
+.addon-card h3 {
+  font-size: 1.18rem;
+}
+
+.eyebrow,
+.ss-kicker,
+.mark3d-hint {
+  font-size: 0.86rem;
+}
+
+.ss-tags span,
+.tags span {
+  font-size: 0.9rem;
+}
+
+/* Inline utility overrides used across pages for small print */
+.fine-print,
+[style*="font-size:0.95rem"],
+[style*="font-size:0.9rem"],
+[style*="font-size:0.85rem"] {
+  font-size: 1.02rem !important;
+  line-height: 1.6;
+}
+
+/* ---------- Motion primitives ------------------------------------ */
+/* Animation is owned entirely by js/motion-core.js (GSAP ScrollTrigger),
+ * which writes inline styles. Deliberately NO hidden-state CSS here:
+ * class-based opacity:0 would fight GSAP's tweens and, worse, would
+ * strand content permanently if the module ever failed to load. With
+ * animation opt-in at the JS layer, no-JS and reduced-motion visitors
+ * simply see everything, already visible. */
+
+/* Word-mask structure (the animation targets .cx-word-inner). */
+.cx-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  /* Pad the mask below the baseline or overflow:hidden shears the
+   * descenders off y/p/g/j; the negative margin keeps line rhythm. */
+  padding-bottom: 0.18em;
+  margin-bottom: -0.18em;
+}
+
+.cx-word-inner {
+  display: inline-block;
+}
+
+[data-drift],
+[data-drift-y] {
+  will-change: transform;
+}
+
+/* ---------- Cross-frame band: an object that carries content ------ */
+/* The reference's signature move - a large object travelling across
+ * the viewport, content riding with it. */
+.cx-band {
+  position: relative;
+  overflow: hidden;
+  background: var(--paper-dim);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.cx-band-art {
+  position: absolute;
+  top: 50%;
+  right: -6%;
+  width: min(46%, 520px);
+  transform: translateY(-50%);
+  opacity: 0.5;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.cx-band-art img {
+  width: 100%;
+  height: auto;
+  filter: grayscale(1) sepia(0.55) hue-rotate(182deg) saturate(2.4) brightness(0.9);
+  /* Feather every edge: without this the frame reads as a pasted
+   * rectangle because the source still has a dark-but-not-black
+   * ground, so screen blending alone leaves a visible box. */
+  -webkit-mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 38%, transparent 78%);
+          mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 38%, transparent 78%);
+}
+
+.cx-band .container {
+  position: relative;
+  z-index: 2;
+}
+
+.cx-band h2 {
+  font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+  max-width: 20ch;
+}
+
+.cx-band p {
+  margin-top: 1rem;
+  color: var(--ink-soft);
+  max-width: 46ch;
+  font-size: 1.12rem;
+}
+
+@media (max-width: 767px) {
+  .cx-band-art {
+    width: 70%;
+    right: -18%;
+    opacity: 0.32;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cx-band-art {
+    display: none;
+  }
+}
+
+/* Narrow viewports: full 70px side-travel pushes past the edge and
+ * creates horizontal overflow (caught by the all-pages capture pass,
+ * mobile index). Shorter travel + a clip on the scroll container.
+ * overflow-x: clip, not hidden - hidden on an ancestor breaks the
+ * hero's position: sticky pin. */
+main {
+  overflow-x: clip;
+}
+
+@media (max-width: 767px) {
+  .cx-ready .cx-left {
+    transform: translate3d(-28px, 0, 0);
+  }
+  .cx-ready .cx-right {
+    transform: translate3d(28px, 0, 0);
+  }
+}
+
+/* ---------- Who-we-help cards: individual entrances ---------------- */
+/* Each card gets its own arrival (js/motion-core.js drives it) plus a
+ * slow image push-in while it's on screen, so the grid reads as four
+ * separate moments rather than one block fading up. */
+.vertical-card {
+  overflow: hidden;
+}
+
+.vertical-card .card-media {
+  overflow: hidden;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.vertical-card .card-media img {
+  transition: transform 0.7s var(--ease);
+  will-change: transform;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .vertical-card:hover .card-media img {
+    transform: scale(1.06);
+  }
+}
+
+/* ---------- Load-in: set the scene ------------------------------- */
+/* A short curtain over the first paint so the hero arrives composed
+ * instead of assembling in front of the visitor. Removed by
+ * js/motion-core.js once fonts and the first frame are ready; it also
+ * self-clears on a timeout so a stalled asset can never trap the page
+ * behind it. */
+.page-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--paper);
+  display: grid;
+  place-items: center;
+  transition: opacity 0.6s var(--ease), visibility 0.6s var(--ease);
+}
+
+.page-veil__inner {
+  text-align: center;
+  padding-inline: 1.5rem;
+}
+
+.page-veil__logo {
+  height: 40px;
+  width: auto;
+  margin-inline: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0;
+  animation: veil-rise 0.7s var(--ease) 0.05s forwards;
+}
+
+.page-veil__line {
+  margin-top: 1.1rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.15rem, 3vw, 1.6rem);
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.page-veil__line span {
+  display: inline-block;
+  opacity: 0;
+  animation: veil-rise 0.7s var(--ease) forwards;
+}
+
+.page-veil__line span:first-child { animation-delay: 0.22s; }
+
+.page-veil__line span:last-child {
+  color: #8fb6ec;
+  animation-delay: 0.46s;
+}
+
+@keyframes veil-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+html.veil-done .page-veil {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* No-JS must never sit behind a curtain that only JS removes. */
+html:not(.js) .page-veil {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-veil,
+  .page-veil__mark {
+    display: none;
+    animation: none;
+  }
+}

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js");</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Blog — Stradigi</title>
+<meta name="description" content="Local business, AI automation, and growth insights from Stradigi, serving Canonsburg, Washington County, and Pittsburgh." />
+<link rel="stylesheet" href="../css/base.css?v=20260808b" />
+<link rel="stylesheet" href="../css/interactive.css" />
+<link rel="stylesheet" href="../css/choreography.css?v=20260808b" />
+<link rel="stylesheet" href="../css/bands.css?v=20260808g" />
+<style>
+  .page-hero {
+    background: var(--blue-900);
+    color: #fff;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  .page-hero h1 { color: #fff; font-size: clamp(2rem, 4.5vw, 3rem); max-width: 22ch; }
+  .page-hero p { margin-top: 1rem; color: #c6d3e8; font-size: 1.1rem; max-width: 50ch; }
+  .post-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 768px) {
+    .post-grid { grid-template-columns: 1fr 1fr; }
+  }
+  .post-card {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    background: var(--paper);
+    text-decoration: none;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .post-card:hover { box-shadow: var(--shadow-md); }
+  .post-card time { font-size: 0.85rem; color: var(--ink-soft); font-weight: 600; }
+  .post-card h3 { font-size: 1.1rem; margin-top: 0.25rem; }
+  .post-card p { color: var(--ink-soft); font-size: 0.95rem; }
+  .post-card .read { margin-top: auto; font-weight: 700; font-size: 0.9rem; color: var(--blue-500); }
+  .note-band {
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="nav-logo" href="../index.html" aria-label="Stradigi home">
+        <img src="../assets/logo/stradigi-logo.png" alt="Stradigi" />
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="../systems/index.html">Systems</a>
+        <a href="../pricing.html">Pricing</a>
+        <a href="../about.html">About</a>
+        <a href="index.html" aria-current="page">Blog</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="../contact.html">Book a free session</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu container" id="mobile-menu">
+      <a href="../index.html">Home</a>
+      <a href="../systems/index.html">Systems</a>
+      <a href="../pricing.html">Pricing</a>
+      <a href="../about.html">About</a>
+      <a href="index.html">Blog</a>
+      <a href="../contact.html">Contact</a>
+      <a class="btn btn-primary" style="margin-top:0.75rem;" href="../contact.html">Book a free session</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" style="color:#8fb6ec;">Blog</p>
+        <h1 class="cx-words" style="margin-top:0.5rem;">Local business and automation insights.</h1>
+        <p>Serving Canonsburg, Washington County, and Pittsburgh.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="note-band reveal" style="margin-bottom:2rem;">
+          This index shows real, currently-published posts as a working
+          template for the new site's article index and card layout. Which
+          of the 141 existing posts to keep, consolidate, or retire is
+          Jason's call, not ours (source-of-truth §7), so full migration is
+          pending that decision. The "Read on stradigi.io" links below point
+          to the actual live articles, not placeholders.
+        </div>
+        <div class="post-grid cx-stagger">
+          <a class="post-card" href="https://stradigi.io/top-10-benefits-of-an-artificial-intelligence-virtual-assistant-for-canonsburg-pa-businesses/">
+            <time datetime="2026-08-03">August 3, 2026</time>
+            <h3>Top 10 Benefits of an Artificial Intelligence Virtual Assistant for Canonsburg, PA Businesses</h3>
+            <p>If you're looking for ways to save time, improve customer service, and increase revenue, an artificial intelligence virtual assistant could be one of the smartest investments…</p>
+            <span class="read">Read on stradigi.io →</span>
+          </a>
+          <a class="post-card" href="https://stradigi.io/free-ai-assistant-in-canonsburg-pa-how-small-businesses-can-compete-faster-with-ai-agents/">
+            <time datetime="2026-07-20">July 20, 2026</time>
+            <h3>How Small Businesses Can Compete Faster With Free AI Assistant in Canonsburg, PA</h3>
+            <p>Small business owners are being asked to do more with less. Calls go unanswered. Leads sit untouched for hours…</p>
+            <span class="read">Read on stradigi.io →</span>
+          </a>
+          <a class="post-card" href="https://stradigi.io/top-10-ways-ai-virtual-assistant-services-transform-businesses-in-canonsburg-pa/">
+            <time datetime="2026-07-06">July 6, 2026</time>
+            <h3>Top 10 Ways AI Virtual Assistant Services Transform Businesses in Canonsburg, PA</h3>
+            <p>Running a local service business today means balancing customer communication, scheduling, marketing, and operations while trying to grow revenue…</p>
+            <span class="read">Read on stradigi.io →</span>
+          </a>
+          <a class="post-card" href="https://stradigi.io/ai-business-assistant-in-canonsburg-pa-how-local-businesses-gain-a-competitive-edge/">
+            <time datetime="2026-06-15">June 15, 2026</time>
+            <h3>AI Business Assistant in Canonsburg, PA: How Local Businesses Gain a Competitive Edge</h3>
+            <p>Small service businesses in Canonsburg are feeling the squeeze, more competition, rising costs, and customers who expect instant responses…</p>
+            <span class="read">Read on stradigi.io →</span>
+          </a>
+          <a class="post-card" href="https://stradigi.io/top-10-marketing-automation-strategies-for-small-businesses-in-canonsburg-pa-that-drive-real-growth/">
+            <time datetime="2026-06-01">June 1, 2026</time>
+            <h3>Top 10 Marketing Automation Strategies for Small Businesses in Canonsburg, PA That Drive Real Growth</h3>
+            <p>Marketing automation for small businesses is no longer a luxury, it's a necessity for staying competitive in today's fast-moving digital landscape…</p>
+            <span class="read">Read on stradigi.io →</span>
+          </a>
+          <a class="post-card" href="https://stradigi.io/ai-assistant-chatbot-in-canonsburg-pa-how-to-capture-more-leads-automatically/">
+            <time datetime="2026-05-18">May 18, 2026</time>
+            <h3>AI Assistant Chatbot in Canonsburg, PA: How to Capture More Leads Automatically</h3>
+            <p>Local service businesses in Canonsburg, PA are facing a quiet but costly problem, missed conversations…</p>
+            <span class="read">Read on stradigi.io →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="band3d band3d--plane" data-scene="plane" aria-hidden="true">
+      <span class="band3d-ghost">Stradigi</span>
+      <div class="band3d-stage"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="../assets/logo/stradigi-logo.png" alt="Stradigi" style="height:26px; filter:brightness(0) invert(1);" />
+        <p style="margin-top:1rem; color:#c6d3e8; font-size:0.95rem; max-width:34ch;">Helping small business owners across Canonsburg, Washington County, and Pittsburgh simplify growth, automate operations, and work on their business instead of in it.</p>
+      </div>
+      <div>
+        <h4>Systems</h4>
+        <ul>
+          <li><a href="../systems/growth-mentorship.html">Growth Mentorship™</a></li>
+          <li><a href="../systems/smart-automation.html">Smart Automation™</a></li>
+          <li><a href="../systems/authority-builder.html">Authority Builder™</a></li>
+          <li><a href="../systems/business-engine.html">Business Engine™</a></li>
+          <li><a href="../systems/financial-clarity-system.html">Financial Clarity System™</a></li>
+          <li><a href="../systems/productivity-powerhouse.html">Productivity Powerhouse™</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
+          <li><a href="index.html">Blog</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>2400 Ansys Dr, Suite 102<br />Canonsburg, PA 15317</li>
+          <li><a href="tel:7242097020">724-209-7020</a></li>
+          <li>Mon–Sun, 9am–5pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      © 2026 Stradigi, LLC. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/interactive.js"></script>
+  <script src="../js/choreography.js"></script>
+  <script type="module" src="../js/motion-core.js?v=20260808e"></script>
+  <script type="module" src="../js/motion-bands.js?v=20260808h"></script>
+</body>
+</html>
