@@ -527,7 +527,23 @@ function craneScene(host) {
     ScrollTrigger.create({
       trigger: host,
       start: "top top",
-      end: "+=1500",
+      // Pin distance must be a FRACTION OF THE VIEWPORT, never a fixed pixel
+      // count. A flat "+=1500" is ~1.5 screen-heights on a 982px desktop and
+      // **2.25 screen-heights on a 667px iPhone SE** — the phone user is held
+      // in a motionless pinned section for over two full screens of scrolling.
+      // `cinematic-site-playbook.md` §1c already measured that 2.2 screens
+      // "dragged"; this was worse than the case that rule came from, and it
+      // only appeared on small viewports because the constant never changed.
+      //
+      // As a FUNCTION, not a string, so `invalidateOnRefresh` actually
+      // re-evaluates it on rotate/resize. A string is read once at create
+      // time and would keep a portrait value after the device turns.
+      end: function () {
+        var vh = window.innerHeight || 800;
+        // Six labels need room to land one at a time without a strobe, so
+        // don't go below ~1.15 screens; above ~1.5 it starts to drag again.
+        return "+=" + Math.round(vh * (vh < 720 ? 1.25 : 1.5));
+      },
       pin: pinEl,
       pinSpacing: true,
       anticipatePin: 1,
