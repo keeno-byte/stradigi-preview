@@ -435,3 +435,22 @@ section {
 .duotone {
   filter: grayscale(1) sepia(0.55) hue-rotate(182deg) saturate(2.1) brightness(0.72) contrast(1.08);
 }
+
+/* Price cards. The struck original, the live price, and the period.
+ *
+ * Added 2026-08-09 with the missing prices themselves — the cards rendered
+ * "/mo" with no number and a stray </small> that had no opening tag, so the
+ * pricing page was about to reach a client with no prices on it. Values are
+ * from docs/STRADIGI_SOURCE_OF_TRUTH.md §4, marked [VERIFIED 2026-08-06]. */
+.amount-was {
+  color: var(--ink-soft);
+  font-size: 1rem;
+  font-weight: 400;
+  margin-right: 0.35rem;
+}
+.amount-now { font-weight: 700; }
+.amount-per {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  font-weight: 400;
+}
