@@ -182,6 +182,22 @@ body {
   font-size: 1.12rem;
 }
 
+/* Small viewports get a slightly larger, looser body.
+ *
+ * 1.12rem is a comfortable desktop size and a cramped phone one, and this site
+ * is read by business owners rather than designers — the brief has said from
+ * the start that an older readership is looking at it. Archivo's taller
+ * x-height makes the same nominal size read larger, so this is a modest bump
+ * on top of a face that is already doing more work, not a compensation for a
+ * bad one. */
+@media (max-width: 767px) {
+  .cx-band p {
+    font-size: 1.2rem;
+    line-height: 1.62;
+    max-width: 34ch;
+  }
+}
+
 @media (max-width: 767px) {
   .cx-band-art {
     width: 70%;
