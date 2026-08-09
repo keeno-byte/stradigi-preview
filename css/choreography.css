@@ -133,6 +133,38 @@ body {
           mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 38%, transparent 78%);
 }
 
+/* A scrim between the art and the copy.
+ *
+ * WHY. `.cx-band-art` uses mix-blend-mode: screen, which can only LIGHTEN —
+ * so wherever a bright frame lands, the local ground under the text jumps.
+ * Measured on the live build: --ink-soft is 9.79:1 on the plain band ground,
+ * 3.18:1 over a mid highlight and 1.62:1 over a bright one. The same paragraph
+ * is comfortably legible and effectively invisible depending on which pixel it
+ * happens to sit over, which is why it reads as "hard to see" rather than as a
+ * clean fail.
+ *
+ * A darker text colour cannot fix this — the problem is a moving GROUND, not
+ * the ink. The scrim gives the copy one predictable ground and lets the art
+ * keep its brightness everywhere it is not competing with words.
+ *
+ * Angled so it is heaviest on the text side and clears away toward the art,
+ * which keeps the artwork readable as artwork on wide screens where the copy
+ * sits left and the art sits right. */
+.cx-band::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    rgba(6, 10, 18, 0.93) 0%,
+    rgba(6, 10, 18, 0.86) 34%,
+    rgba(6, 10, 18, 0.48) 66%,
+    rgba(6, 10, 18, 0.06) 100%
+  );
+}
+
 .cx-band .container {
   position: relative;
   z-index: 2;
@@ -154,7 +186,20 @@ body {
   .cx-band-art {
     width: 70%;
     right: -18%;
-    opacity: 0.32;
+    /* Was 0.32. At 375px the art spans most of the column instead of sitting
+     * beside it, so every line of copy crosses it — this is the viewport the
+     * legibility complaint came from. */
+    opacity: 0.22;
+  }
+
+  /* Even, not angled. The copy is full-width here, so a gradient that clears
+   * toward the art would leave the ends of every line unprotected. */
+  .cx-band::after {
+    background: linear-gradient(
+      180deg,
+      rgba(6, 10, 18, 0.88) 0%,
+      rgba(6, 10, 18, 0.84) 100%
+    );
   }
 }
 
