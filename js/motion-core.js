@@ -47,7 +47,10 @@ if (!prefersReduced) {
     // as repeated catch-up rather than one flowing movement. lerp is
     // frame-rate independent and continuous - smoother through exactly
     // the long pinned sections this page is built on.
-    lerp: 0.075,
+    // 0.075 read as floaty lag under real hands (Keeno: "scroll behavior
+    // is still just not smooth") - 0.1 keeps the momentum but tracks the
+    // wheel tighter.
+    lerp: 0.1,
     wheelMultiplier: 0.9,
     touchMultiplier: 1.5,
     syncTouch: true,
@@ -162,21 +165,26 @@ if (!prefersReduced) {
   var veil = document.querySelector(".page-veil");
   if (!veil) return;
   var lifted = false;
+  // The veil is a branded beat (their own line), not a spinner: hold it
+  // long enough for the line to land, never past the hard ceiling.
+  var shownAt = performance.now();
+  var MIN_SHOW = prefersReduced ? 0 : 1350;
   function lift() {
     if (lifted) return;
+    var waited = performance.now() - shownAt;
+    if (waited < MIN_SHOW) { setTimeout(lift, MIN_SHOW - waited); return; }
     lifted = true;
     document.documentElement.classList.add("veil-done");
     if (window.ScrollTrigger) ScrollTrigger.refresh();
+    // The hero's opening chapter ("One standard") must already be on
+    // screen when the veil clears - Keeno flagged the logo-only flash.
+    // Only the header gets an entrance; the copy is simply there.
     if (!prefersReduced && window.gsap) {
       gsap.from(".site-header", { y: -18, autoAlpha: 0, duration: 0.7, ease: "power3.out" });
-      gsap.from("#journey .ss-copy[data-from='0']", {
-        y: 26, autoAlpha: 0, duration: 0.9, delay: 0.12, ease: "power3.out",
-        clearProps: "transform,opacity",
-      });
     }
   }
-  if (document.readyState === "complete") setTimeout(lift, 260);
-  else window.addEventListener("load", function () { setTimeout(lift, 260); });
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { setTimeout(lift, 420); });
+  if (document.readyState === "complete") setTimeout(lift, 200);
+  else window.addEventListener("load", function () { setTimeout(lift, 200); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { setTimeout(lift, 350); });
   setTimeout(lift, 2600); // hard ceiling
 })();

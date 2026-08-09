@@ -6,11 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Stradigi — One Standard. Six Systems. Unlimited Growth.</title>
 <meta name="description" content="Stradigi helps small business owners in Canonsburg, Washington County, and Pittsburgh simplify, automate, and grow with confidence. Real mentorship, real systems." />
-<link rel="stylesheet" href="css/base.css" />
-<link rel="stylesheet" href="css/scroll-scrub.css" />
+<link rel="stylesheet" href="css/base.css?v=20260808b" />
+<link rel="stylesheet" href="css/scroll-scrub.css?v=20260808b" />
 <link rel="stylesheet" href="css/interactive.css" />
-<link rel="stylesheet" href="css/choreography.css" />
-<link rel="stylesheet" href="css/bands.css" />
+<link rel="stylesheet" href="css/choreography.css?v=20260808b" />
+<link rel="stylesheet" href="css/bands.css?v=20260808b" />
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
 <style>
   /* Winning system - navy+green, card-led, process over stats (Phase 3 pick) */
@@ -230,6 +230,22 @@
     font-size: 0.9rem;
   }
 
+  .spotlight-pair {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+  }
+  @media (min-width: 900px) {
+    .spotlight-pair { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  }
+  .spotlight-photo { margin: 0; }
+  .spotlight-photo img {
+    width: 100%;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-lg);
+  }
+
   /* Operator band: real photo of Jason, split layout */
   .operator-grid {
     display: grid;
@@ -269,7 +285,13 @@
 </style>
 </head>
 <body>
-  <div class="page-veil" aria-hidden="true"><div class="page-veil__mark"></div></div>
+  <!-- Load-in: their own line (home-new H1), not a spinner. -->
+  <div class="page-veil" aria-hidden="true">
+    <div class="page-veil__inner">
+      <img class="page-veil__logo" src="assets/logo/stradigi-logo.png" alt="" width="718" height="347" />
+      <p class="page-veil__line"><span>Work on your business.</span> <span>Not in your business.</span></p>
+    </div>
+  </div>
   <header class="site-header">
     <div class="container nav">
       <a class="nav-logo" href="index.html" aria-label="Stradigi home">
@@ -340,11 +362,21 @@
       </div>
     </section>
 
-    <section class="scroll-scrub scroll-scrub--single" aria-label="From chaos to system">
+    <!-- Two stills, one dissolve: chaos, then the web. Keeno's call after
+         two rounds of frame-sequence smoothing still showed a mid-scrub
+         seam - a single opacity blend between two frames of the same
+         camera segment cannot seam. -->
+    <section class="scroll-scrub scroll-scrub--single ss-xfade" data-travel="620" aria-label="From chaos to system">
       <div class="ss-track">
         <div class="ss-pin">
-          <img class="ss-poster" src="assets/frames/manifesto-poster.jpg" alt="" />
-          <canvas class="ss-canvas" data-frames-desktop="assets/frames/manifesto" data-frames-mobile="assets/frames/manifesto-mobile" data-frame-count="60" data-travel="760" aria-hidden="true"></canvas>
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/img/chaos-before-m.jpg" />
+            <img class="ss-layer ss-layer--a" src="assets/img/chaos-before.jpg" alt="" width="1536" height="864" />
+          </picture>
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/img/chaos-after-m.jpg" />
+            <img class="ss-layer ss-layer--b" src="assets/img/chaos-after.jpg" alt="" width="1536" height="864" />
+          </picture>
           <div class="ss-scrim"></div>
             <div class="ss-copy ss-copy--center" data-from="0" data-to="1">
               <p class="ss-kicker">From chaos to system</p>
@@ -511,13 +543,20 @@
           <p class="eyebrow">Trusted by real local businesses</p>
           <h2 class="cx-words">Real local businesses. Real results.</h2>
         </div>
-        <blockquote class="spotlight-quote reveal">
-          <p>&ldquo;Jason helped us double our enrollment and finally structure the business so I could focus on teaching again.&rdquo;</p>
-          <cite>
-            <span class="avatar-chip" style="background:var(--blue-500);" aria-hidden="true">NM</span>
-            Noah McCracken, Excel Martial Arts
-          </cite>
-        </blockquote>
+        <div class="spotlight-pair">
+          <figure class="spotlight-photo cx-left">
+            <!-- Real photo from the client's own site: Jason mentoring
+                 Noah McCracken at Excel Martial Arts. -->
+            <img src="assets/img/jason-excel-mentoring.jpg" alt="Jason Tapolci mentoring Noah McCracken at Excel Martial Arts" loading="lazy" width="1600" height="1067" />
+          </figure>
+          <blockquote class="spotlight-quote cx-right">
+            <p>&ldquo;Jason helped us double our enrollment and finally structure the business so I could focus on teaching again.&rdquo;</p>
+            <cite>
+              <span class="avatar-chip" style="background:var(--blue-500);" aria-hidden="true">NM</span>
+              Noah McCracken, Excel Martial Arts
+            </cite>
+          </blockquote>
+        </div>
         <div class="testimonial-row cx-stagger">
           <div class="quote-card">
             <span class="avatar-chip" style="background:var(--green-600);" aria-hidden="true">MR</span>
@@ -636,11 +675,11 @@
   </footer>
 
   <script src="js/main.js"></script>
-  <script type="module" src="js/scroll-scrub.js"></script>
+  <script type="module" src="js/scroll-scrub.js?v=20260808c"></script>
   <script src="js/interactive.js"></script>
   <script src="js/mark-3d.js"></script>
   <script src="js/choreography.js"></script>
-  <script type="module" src="js/motion-core.js"></script>
-  <script type="module" src="js/motion-bands.js"></script>
+  <script type="module" src="js/motion-core.js?v=20260808b"></script>
+  <script type="module" src="js/motion-bands.js?v=20260808b"></script>
 </body>
 </html>

@@ -57,6 +57,10 @@ body {
 img,
 svg {
   max-width: 100%;
+  /* height:auto matters: content images carry width/height attributes
+     for CLS, and any CSS width override without this stretches them to
+     the attribute height (caught live: Jason's photo at 190x1400). */
+  height: auto;
   display: block;
 }
 

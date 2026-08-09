@@ -198,3 +198,24 @@ html:not(.js) .ss-copy {
     display: none;
   }
 }
+
+/* Crossfade mode (ss-xfade): two stills instead of a frame sequence. */
+.ss-xfade .ss-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  will-change: opacity, transform;
+}
+
+.ss-xfade .ss-layer--b {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Reduced motion: show the completed system, skip the dissolve. */
+  .ss-xfade .ss-layer--b {
+    opacity: 1;
+  }
+}

@@ -43,8 +43,49 @@ if (!reduceMotion && sections.length) {
 
   sections.forEach(function (section) {
     var pin = section.querySelector(".ss-pin");
+    if (!pin) return;
+
+    // Crossfade mode: two stills, layer B's opacity bound to scroll.
+    // No frames, no canvas - a dissolve between two frames of the same
+    // camera segment has no seam to show.
+    if (section.classList.contains("ss-xfade")) {
+      var layerB = section.querySelector(".ss-layer--b");
+      var layerA = section.querySelector(".ss-layer--a");
+      var travelX = parseInt(section.getAttribute("data-travel"), 10) || 620;
+      // .ss-copy defaults to opacity:0 (JS-owned in canvas mode). Here
+      // the copy simply rides the whole dissolve, so show it outright.
+      Array.prototype.forEach.call(section.querySelectorAll(".ss-copy"), function (el) {
+        el.style.opacity = 1;
+        el.style.pointerEvents = "auto";
+      });
+      if (layerB) {
+        gsap.set(layerB, { opacity: 0 });
+        ScrollTrigger.create({
+          trigger: section,
+          start: "top top",
+          end: "+=" + travelX,
+          pin: pin,
+          pinSpacing: true,
+          anticipatePin: 1,
+          scrub: true,
+          invalidateOnRefresh: true,
+          onUpdate: function (self) {
+            var p = self.progress;
+            // Ease the dissolve so the web "arrives" rather than ramps
+            // linearly; both layers breathe with a whisper of scale.
+            var e = p * p * (3 - 2 * p);
+            layerB.style.opacity = e;
+            var s = 1.035 - 0.035 * e;
+            if (layerA) layerA.style.transform = "scale(" + s + ")";
+            layerB.style.transform = "scale(" + (1 + 0.02 * (1 - e)) + ")";
+          },
+        });
+      }
+      return;
+    }
+
     var canvas = section.querySelector(".ss-canvas");
-    if (!pin || !canvas) return;
+    if (!canvas) return;
 
     var ctx = canvas.getContext("2d");
     var count = parseInt(canvas.getAttribute("data-frame-count"), 10) || 60;
