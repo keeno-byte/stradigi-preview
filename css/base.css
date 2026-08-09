@@ -13,6 +13,24 @@
   font-style: normal;
   font-display: swap;
 }
+/* Archivo — the body face as of 2026-08-09.
+ *
+ * Chosen from the font-pairing set Keeno sent
+ * (~/super-brain/sources/2026-08-09/ig-Dblrpj-E_Lf/, "Archivo + STIX") for a
+ * measurable reason rather than novelty: Archivo has a high x-height and open
+ * apertures, which is what actually drives legibility at small sizes — the
+ * exact complaint this change answers, on a site whose readership skews older.
+ *
+ * Source Sans 3 is kept below as the fallback so nothing loses its face if the
+ * subset fails to load. */
+@font-face {
+  font-family: "Archivo";
+  src: url("../assets/fonts/archivo-variable.woff2") format("woff2-variations"),
+       url("../assets/fonts/archivo-variable.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
 @font-face {
   font-family: "Source Sans 3";
   src: url("../assets/fonts/source-sans-3-variable.woff2") format("woff2-variations"),

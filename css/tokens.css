@@ -11,7 +11,13 @@
 :root {
   /* Neutrals - dark cinematic ground, light type */
   --ink: #f2f3f1;
-  --ink-soft: #b7bdc9;
+  /* Lifted from #b7bdc9 on 2026-08-09. This is the muted ink used for every
+   * subhead and body paragraph, and it was the specific thing Keeno could not
+   * read on a phone. The scrim fixed the moving-ground problem; this raises the
+   * floor everywhere else — 9.79:1 -> 11.86:1 on the dim ground, and it stays
+   * clearly subordinate to --ink so the hierarchy the design depends on is
+   * intact. */
+  --ink-soft: #ccd2dd;
   --paper: #0a0e16;
   --paper-dim: #10151f;
   --line: #232b3a;
@@ -35,7 +41,7 @@
   --radius-pill: 999px;
 
   --font-display: "Sora", system-ui, -apple-system, sans-serif;
-  --font-body: "Source Sans 3", system-ui, -apple-system, sans-serif;
+  --font-body: "Archivo", "Source Sans 3", system-ui, -apple-system, sans-serif;
 
   --container: 1200px;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
