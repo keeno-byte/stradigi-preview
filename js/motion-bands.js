@@ -472,6 +472,418 @@ function craneScene(host) {
   }, { once: true });
 }
 
+
+/* ----------------------------- conveyor ----------------------------- */
+/* Systems hub: the six blocks ride an automation line through a
+ * scanning arch that flashes as each one passes. */
+
+function conveyorScene(host) {
+  var mount = host.querySelector(".band3d-stage");
+  if (!mount) return;
+
+  var scene = new THREE.Scene();
+  var FRUSTUM = 7;
+  var aspect = mount.clientWidth / mount.clientHeight;
+  var camera = new THREE.OrthographicCamera(
+    (-FRUSTUM * aspect) / 2, (FRUSTUM * aspect) / 2, FRUSTUM / 2, -FRUSTUM / 2, 0.1, 100
+  );
+  camera.position.set(1.6, 1.9, 20);
+  camera.lookAt(0, -0.4, 0);
+
+  var renderer = makeRenderer(mount);
+  scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x141b28, 1.35));
+  var key = new THREE.DirectionalLight(0xffffff, 1.7);
+  key.position.set(5, 8, 9);
+  scene.add(key);
+
+  var half = (FRUSTUM * aspect) / 2;
+  var steel = new THREE.MeshStandardMaterial({ color: "#3a4658", roughness: 0.5, metalness: 0.3 });
+  var beltMat = new THREE.MeshStandardMaterial({ color: "#1b2536", roughness: 0.85 });
+
+  // Belt + rollers
+  var beltW = half * 2.9;
+  var belt = new THREE.Mesh(new THREE.BoxGeometry(beltW, 0.14, 1.5), beltMat);
+  belt.position.y = -1.5;
+  scene.add(belt);
+  var rollers = [];
+  var rollerCount = Math.max(10, Math.floor(beltW / 1.15));
+  for (var i = 0; i < rollerCount; i++) {
+    var rl = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 1.6, 14), steel);
+    rl.rotation.x = Math.PI / 2;
+    rl.position.set(-beltW / 2 + 0.6 + i * (beltW - 1.2) / (rollerCount - 1), -1.78, 0);
+    scene.add(rl);
+    rollers.push(rl);
+    var leg = new THREE.Mesh(new THREE.BoxGeometry(0.1, 1.1, 0.12), steel);
+    leg.position.set(rl.position.x, -2.4, 0.55);
+    scene.add(leg);
+  }
+
+  // Scanner arch at center
+  var archMat = new THREE.MeshStandardMaterial({
+    color: "#4e8ce8", roughness: 0.4, metalness: 0.3,
+    emissive: "#4e8ce8", emissiveIntensity: 0.25,
+  });
+  [-1, 1].forEach(function (s) {
+    var post = new THREE.Mesh(new THREE.BoxGeometry(0.16, 2.5, 0.16), archMat);
+    post.position.set(s * 1.05, -0.25, 0);
+    scene.add(post);
+  });
+  var lintel = new THREE.Mesh(new THREE.BoxGeometry(2.26, 0.16, 0.16), archMat);
+  lintel.position.set(0, 1.0, 0);
+  scene.add(lintel);
+  var beam = new THREE.Mesh(
+    new THREE.BoxGeometry(1.9, 2.1, 0.02),
+    new THREE.MeshBasicMaterial({ color: "#3fbe73", transparent: true, opacity: 0.0 })
+  );
+  beam.position.set(0, -0.15, 0);
+  scene.add(beam);
+
+  // The six blocks, spaced along the run
+  var tints = ["#1d5fbf", "#3fbe73", "#123e7a", "#4e8ce8", "#147a3d", "#0b2a55"];
+  var blocks = tints.map(function (tint, i) {
+    var m = new THREE.MeshStandardMaterial({
+      color: tint, roughness: 0.42, metalness: 0.18,
+      emissive: tint, emissiveIntensity: 0.2,
+    });
+    var b = new THREE.Mesh(new THREE.BoxGeometry(1.15, 0.85, 1.05), m);
+    b.position.y = -0.95;
+    scene.add(b);
+    return b;
+  });
+
+  var SPACING = 2.35;
+  function place(t) {
+    // Whole line slides left as you scroll; wraps so the band never empties.
+    var runW = SPACING * blocks.length + half * 2 + 2;
+    var shift = t * runW * 0.85;
+    var glow = 0;
+    blocks.forEach(function (b, i) {
+      var x = half + 1 + i * SPACING - shift;
+      // wrap
+      var wrapped = ((x + runW / 2) % runW + runW) % runW - runW / 2;
+      b.position.x = wrapped;
+      b.position.y = -0.95 + Math.sin(wrapped * 1.7) * 0.02;
+      var inArch = Math.abs(wrapped) < 0.75;
+      b.material.emissiveIntensity = inArch ? 0.65 : 0.2;
+      if (inArch) glow = Math.max(glow, 1 - Math.abs(wrapped) / 0.75);
+    });
+    beam.material.opacity = glow * 0.22;
+    lintel.material.emissiveIntensity = 0.25 + glow * 0.5;
+    rollers.forEach(function (rl) { rl.rotation.y = -shift / 0.16; });
+  }
+
+  var frame = 0;
+  function render() { frame = requestAnimationFrame(render); renderer.render(scene, camera); }
+  render();
+
+  if (reduced) {
+    place(0.35);
+  } else {
+    var prog = { t: 0 };
+    place(0);
+    gsap.to(prog, {
+      t: 1, ease: "none",
+      scrollTrigger: { trigger: host, start: "top bottom", end: "bottom top", scrub: 0.7 },
+      onUpdate: function () { place(prog.t); },
+    });
+  }
+
+  function onResize() {
+    var a = mount.clientWidth / mount.clientHeight;
+    camera.left = (-FRUSTUM * a) / 2; camera.right = (FRUSTUM * a) / 2;
+    camera.updateProjectionMatrix();
+    renderer.setSize(mount.clientWidth, mount.clientHeight);
+  }
+  window.addEventListener("resize", onResize);
+  window.addEventListener("pagehide", function () {
+    cancelAnimationFrame(frame); disposeScene(scene, renderer);
+  }, { once: true });
+}
+
+/* ------------------------------ truck ------------------------------- */
+/* Pricing: a Stradigi-liveried box truck crossing the band. Delivery,
+ * literally. Same orthographic side-elevation family as the plane. */
+
+function buildTruck() {
+  var g = new THREE.Group();
+  var boxMat = new THREE.MeshStandardMaterial({ color: "#e9ebef", roughness: 0.55, metalness: 0.08 });
+  var cabMat = new THREE.MeshStandardMaterial({ color: "#1d5fbf", roughness: 0.4, metalness: 0.25 });
+  var stripe = new THREE.MeshStandardMaterial({ color: "#3fbe73", roughness: 0.45, metalness: 0.15 });
+  var dark = new THREE.MeshStandardMaterial({ color: "#2a3548", roughness: 0.6, metalness: 0.25 });
+  var rubber = new THREE.MeshStandardMaterial({ color: "#10151f", roughness: 0.92 });
+  var rim = new THREE.MeshStandardMaterial({ color: "#8d95a3", roughness: 0.35, metalness: 0.7 });
+  var glass = new THREE.MeshStandardMaterial({ color: "#1b2330", roughness: 0.2, metalness: 0.55 });
+
+  var WHEEL_R = 0.5;
+  var DECK = WHEEL_R + 0.35;
+
+  // Cargo box
+  var box = new THREE.Mesh(new THREE.BoxGeometry(4.6, 2.5, 1.9), boxMat);
+  box.position.set(-1.1, DECK + 1.25, 0);
+  g.add(box);
+  var band = new THREE.Mesh(new THREE.BoxGeometry(4.62, 0.34, 1.92), stripe);
+  band.position.set(-1.1, DECK + 0.65, 0);
+  g.add(band);
+  // Chassis
+  var chassis = new THREE.Mesh(new THREE.BoxGeometry(6.2, 0.24, 1.2), dark);
+  chassis.position.set(-0.5, DECK - 0.1, 0);
+  g.add(chassis);
+  // Cab
+  var cab = new THREE.Mesh(new THREE.BoxGeometry(1.7, 1.7, 1.85), cabMat);
+  cab.position.set(2.15, DECK + 0.75, 0);
+  g.add(cab);
+  var hood = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.75, 1.8), cabMat);
+  hood.position.set(3.25, DECK + 0.28, 0);
+  g.add(hood);
+  var windshield = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.8, 1.6), glass);
+  windshield.position.set(3.0, DECK + 1.1, 0);
+  windshield.rotation.z = -0.2;
+  g.add(windshield);
+  var sideWin = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.62, 0.05), glass);
+  sideWin.position.set(2.3, DECK + 1.15, 0.93);
+  g.add(sideWin);
+  var bumper = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.4, 1.86), rim);
+  bumper.position.set(3.62, DECK - 0.12, 0);
+  g.add(bumper);
+
+  // Wheels: two axles, returned for spin control
+  var wheels = [];
+  [[-2.35], [2.5]].forEach(function (ax) {
+    [-1, 1].forEach(function (side) {
+      var tyre = new THREE.Mesh(new THREE.CylinderGeometry(WHEEL_R, WHEEL_R, 0.3, 22), rubber);
+      tyre.rotation.x = Math.PI / 2;
+      tyre.position.set(ax[0], WHEEL_R, side * 0.8);
+      g.add(tyre);
+      var hub = new THREE.Mesh(new THREE.CylinderGeometry(WHEEL_R * 0.45, WHEEL_R * 0.45, 0.32, 16), rim);
+      hub.rotation.x = Math.PI / 2;
+      hub.position.set(ax[0], WHEEL_R, side * 0.81);
+      g.add(hub);
+      wheels.push(tyre, hub);
+    });
+  });
+
+  // Contact shadow
+  var shadow = new THREE.Mesh(
+    new THREE.PlaneGeometry(8.5, 2.4),
+    new THREE.MeshBasicMaterial({ map: makeShadowTexture(), transparent: true, depthWrite: false })
+  );
+  shadow.rotation.x = -Math.PI / 2;
+  shadow.position.set(-0.3, 0.004, 0);
+  g.add(shadow);
+
+  return { group: g, wheels: wheels, wheelR: WHEEL_R };
+}
+
+function makeShadowTexture() {
+  var s = 256;
+  var c = document.createElement("canvas");
+  c.width = c.height = s;
+  var x = c.getContext("2d");
+  var grd = x.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+  grd.addColorStop(0, "rgba(0,0,0,0.45)");
+  grd.addColorStop(0.55, "rgba(0,0,0,0.16)");
+  grd.addColorStop(1, "rgba(0,0,0,0)");
+  x.fillStyle = grd;
+  x.fillRect(0, 0, s, s);
+  var t = new THREE.CanvasTexture(c);
+  t.needsUpdate = true;
+  return t;
+}
+
+function truckScene(host) {
+  var mount = host.querySelector(".band3d-stage");
+  if (!mount) return;
+
+  var scene = new THREE.Scene();
+  var FRUSTUM = 8;
+  var aspect = mount.clientWidth / mount.clientHeight;
+  var camera = new THREE.OrthographicCamera(
+    (-FRUSTUM * aspect) / 2, (FRUSTUM * aspect) / 2, FRUSTUM / 2, -FRUSTUM / 2, 0.1, 100
+  );
+  camera.position.set(2.2, 2.1, 20);
+  camera.lookAt(0, 0.6, 0);
+
+  var renderer = makeRenderer(mount);
+  scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x1a2233, 1.4));
+  var key = new THREE.DirectionalLight(0xffffff, 1.9);
+  key.position.set(6, 9, 8);
+  scene.add(key);
+  var rim = new THREE.DirectionalLight(0x8fb6ec, 0.7);
+  rim.position.set(-7, 3, 6);
+  scene.add(rim);
+
+  // Road line
+  var half = (FRUSTUM * aspect) / 2;
+  var road = new THREE.Mesh(
+    new THREE.BoxGeometry(half * 3, 0.05, 2.6),
+    new THREE.MeshStandardMaterial({ color: "#1b2536", roughness: 0.9 })
+  );
+  road.position.y = -1.55;
+  scene.add(road);
+
+  var t = buildTruck();
+  var truck = t.group;
+  truck.position.y = -1.52;
+  truck.scale.setScalar(lowTier ? 0.62 : 0.75);
+  scene.add(truck);
+
+  function place(p) {
+    // Right to left, fully off-frame both ends.
+    var x = (half + 5) - p * (half * 2 + 10);
+    truck.position.x = x;
+    var spin = x / (t.wheelR * truck.scale.x);
+    t.wheels.forEach(function (w) { w.rotation.z = spin; });
+    truck.position.y = -1.52 + Math.sin(p * 40) * 0.012; // road texture bob
+  }
+
+  var frame = 0;
+  function render() { frame = requestAnimationFrame(render); renderer.render(scene, camera); }
+  render();
+
+  if (reduced) {
+    place(0.5);
+  } else {
+    var prog = { t: -0.04 };
+    place(prog.t);
+    gsap.to(prog, {
+      t: 1.04, ease: "none",
+      scrollTrigger: { trigger: host, start: "top bottom", end: "bottom top", scrub: 0.7 },
+      onUpdate: function () { place(prog.t); },
+    });
+  }
+
+  function onResize() {
+    var a = mount.clientWidth / mount.clientHeight;
+    camera.left = (-FRUSTUM * a) / 2; camera.right = (FRUSTUM * a) / 2;
+    camera.updateProjectionMatrix();
+    renderer.setSize(mount.clientWidth, mount.clientHeight);
+  }
+  window.addEventListener("resize", onResize);
+  window.addEventListener("pagehide", function () {
+    cancelAnimationFrame(frame); disposeScene(scene, renderer);
+  }, { once: true });
+}
+
+/* ------------------------------- map -------------------------------- */
+/* Contact: the dotted-terrain technique from the reference's globe,
+ * flattened to their real service area. Three pins, real places. */
+
+function mapScene(host) {
+  var mount = host.querySelector(".band3d-stage");
+  if (!mount) return;
+  var labels = Array.prototype.slice.call(host.querySelectorAll(".map-label"));
+
+  var scene = new THREE.Scene();
+  var FRUSTUM = 8;
+  var aspect = mount.clientWidth / mount.clientHeight;
+  var camera = new THREE.OrthographicCamera(
+    (-FRUSTUM * aspect) / 2, (FRUSTUM * aspect) / 2, FRUSTUM / 2, -FRUSTUM / 2, 0.1, 100
+  );
+  camera.position.set(0, 5.2, 12);
+  camera.lookAt(0, 0, 0);
+
+  var renderer = makeRenderer(mount);
+  scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x141b28, 1.3));
+
+  // Dotted terrain: a point grid with a slow ripple.
+  var COLS = lowTier ? 46 : 64, ROWS = lowTier ? 26 : 36;
+  var W = 13, D = 7.5;
+  var positions = new Float32Array(COLS * ROWS * 3);
+  var idx = 0;
+  for (var r = 0; r < ROWS; r++) for (var c = 0; c < COLS; c++) {
+    positions[idx++] = -W / 2 + (c / (COLS - 1)) * W;
+    positions[idx++] = 0;
+    positions[idx++] = -D / 2 + (r / (ROWS - 1)) * D;
+  }
+  var geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.BufferAttribute(positions, 3));
+  var pts = new THREE.Points(geo, new THREE.PointsMaterial({
+    color: 0x4e8ce8, size: 0.055, transparent: true, opacity: 0.65,
+  }));
+  scene.add(pts);
+
+  // Pins: real relative bearings - Pittsburgh NE, Canonsburg (HQ) SW of
+  // it, Washington further SW.
+  var PINS = [
+    { x: 2.6, z: -1.5, hq: false }, // Pittsburgh
+    { x: 0.2, z: 0.6, hq: true },   // Canonsburg - HQ
+    { x: -2.4, z: 2.0, hq: false }, // Washington
+  ];
+  var pinMeshes = PINS.map(function (p) {
+    var color = p.hq ? "#3fbe73" : "#4e8ce8";
+    var pin = new THREE.Group();
+    var stem = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.035, 0.035, p.hq ? 1.1 : 0.85, 8),
+      new THREE.MeshBasicMaterial({ color: color })
+    );
+    stem.position.y = (p.hq ? 1.1 : 0.85) / 2;
+    pin.add(stem);
+    var head = new THREE.Mesh(
+      new THREE.SphereGeometry(p.hq ? 0.16 : 0.12, 14, 12),
+      new THREE.MeshBasicMaterial({ color: color })
+    );
+    head.position.y = p.hq ? 1.1 : 0.85;
+    pin.add(head);
+    var ring = new THREE.Mesh(
+      new THREE.TorusGeometry(0.34, 0.02, 8, 32),
+      new THREE.MeshBasicMaterial({ color: color, transparent: true, opacity: 0.8 })
+    );
+    ring.rotation.x = -Math.PI / 2;
+    ring.position.y = 0.02;
+    pin.add(ring);
+    pin.position.set(p.x, 0, p.z);
+    scene.add(pin);
+    return { group: pin, ring: ring, head: head };
+  });
+
+  var v = new THREE.Vector3();
+  function projectLabels() {
+    pinMeshes.forEach(function (pm, i) {
+      var el = labels[i];
+      if (!el) return;
+      v.copy(pm.head.position).applyMatrix4(pm.group.matrixWorld);
+      v.project(camera);
+      var x = (v.x * 0.5 + 0.5) * mount.clientWidth;
+      var y = (-v.y * 0.5 + 0.5) * mount.clientHeight;
+      el.style.transform = "translate(-50%, -130%) translate(" + x.toFixed(1) + "px," + y.toFixed(1) + "px)";
+    });
+  }
+
+  var clock = 0;
+  var frame = 0;
+  function render() {
+    frame = requestAnimationFrame(render);
+    clock += 0.016;
+    if (!reduced) {
+      var pos = geo.attributes.position;
+      for (var i = 0; i < pos.count; i++) {
+        var px = pos.getX(i), pz = pos.getZ(i);
+        pos.setY(i, Math.sin(px * 0.9 + clock * 0.7) * 0.07 + Math.cos(pz * 1.3 + clock * 0.5) * 0.05);
+      }
+      pos.needsUpdate = true;
+      pinMeshes.forEach(function (pm, i) {
+        var s = 1 + 0.55 * ((Math.sin(clock * 1.6 + i * 2.1) + 1) / 2);
+        pm.ring.scale.setScalar(s);
+        pm.ring.material.opacity = 0.85 - (s - 1) * 1.1;
+      });
+    }
+    projectLabels();
+    renderer.render(scene, camera);
+  }
+  render();
+
+  function onResize() {
+    var a = mount.clientWidth / mount.clientHeight;
+    camera.left = (-FRUSTUM * a) / 2; camera.right = (FRUSTUM * a) / 2;
+    camera.updateProjectionMatrix();
+    renderer.setSize(mount.clientWidth, mount.clientHeight);
+  }
+  window.addEventListener("resize", onResize);
+  window.addEventListener("pagehide", function () {
+    cancelAnimationFrame(frame); disposeScene(scene, renderer);
+  }, { once: true });
+}
+
 /* ------------------------------ boot ------------------------------- */
 
 if (webglOK()) {
@@ -479,9 +891,75 @@ if (webglOK()) {
     var kind = host.getAttribute("data-scene");
     if (kind === "plane") planeScene(host);
     else if (kind === "crane") craneScene(host);
+    else if (kind === "conveyor") conveyorScene(host);
+    else if (kind === "truck") truckScene(host);
+    else if (kind === "map") mapScene(host);
   });
   // New pinned/scrubbed ranges change the page length.
   ScrollTrigger.refresh();
 } else {
   document.documentElement.classList.add("no-webgl");
 }
+
+/* ---------------------------- route draw ---------------------------- */
+/* About: the journey line - Build, Scale, Exit, Mentor - drawn by
+ * scroll. Pure SVG, so it runs even where WebGL cannot. */
+
+function routeBand(host) {
+  var path = host.querySelector(".route-path");
+  var nodesHost = host.querySelector(".route-nodes");
+  var svg = host.querySelector(".route-svg");
+  if (!path || !nodesHost || !svg) return;
+
+  var STOPS = [
+    { t: 0.05, label: "Build" },
+    { t: 0.38, label: "Scale" },
+    { t: 0.68, label: "Exit" },
+    { t: 0.96, label: "Mentor", final: true },
+  ];
+
+  var len = path.getTotalLength();
+  var vb = svg.viewBox.baseVal;
+
+  var nodes = STOPS.map(function (stop) {
+    var pt = path.getPointAtLength(len * stop.t);
+    var el = document.createElement("div");
+    el.className = "route-node" + (stop.final ? " is-final" : "");
+    el.innerHTML = '<span class="dot"></span><span class="tag">' + stop.label + "</span>";
+    // Position in % of the viewBox so it tracks the responsive SVG.
+    el.style.left = (pt.x / vb.width * 100).toFixed(2) + "%";
+    el.style.top = (pt.y / vb.height * 100).toFixed(2) + "%";
+    nodesHost.appendChild(el);
+    return { el: el, t: stop.t };
+  });
+
+  if (reduced) {
+    nodes.forEach(function (n) { n.el.classList.add("is-lit"); });
+    return;
+  }
+
+  // Draw the dashed line by masking with a second dash layer: animate
+  // a cover dash from full length to zero.
+  path.style.strokeDasharray = len;
+  path.style.strokeDashoffset = len;
+
+  var prog = { p: 0 };
+  gsap.to(prog, {
+    p: 1,
+    ease: "none",
+    scrollTrigger: {
+      trigger: host,
+      start: "top 85%",
+      end: "bottom 45%",
+      scrub: 0.7,
+    },
+    onUpdate: function () {
+      path.style.strokeDashoffset = len * (1 - prog.p);
+      nodes.forEach(function (n) {
+        n.el.classList.toggle("is-lit", prog.p >= n.t);
+      });
+    },
+  });
+}
+
+document.querySelectorAll(".route-band").forEach(routeBand);

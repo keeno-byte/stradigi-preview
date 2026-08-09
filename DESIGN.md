@@ -266,3 +266,29 @@ Stradigi's own palette and content.
   no-3D fallback, prefers-reduced-motion renders final states, renderer
   disposal on pagehide, device-tier pixel-ratio caps, mobile-specific
   crane composition (stage in bottom half so the copy is never overlapped).
+
+### Interior-page signatures — 2026-08-08, second pass
+
+Keeno's directive: the interior pages need their own fresh set pieces,
+same energy as the plane and crane. Source technique list mined from our
+own freight reference's comparison doc (`~/freight-motion-site/docs/
+REFERENCE-COMPARISON.md`) - the original reel site (unitedc.io) is dead
+(NXDOMAIN), so its extracted frames and our rebuild are the only source.
+One signature per page now:
+
+- **Home**: chaos dissolve + crane build + plane band + 3D mark (as before).
+- **Systems**: automation conveyor - the six tinted blocks ride a belt
+  through a scanning arch that flashes as each passes. Scroll-scrubbed.
+- **Pricing**: Stradigi-liveried box truck (blue cab, white box, green
+  stripe) crossing on its road line, wheels rolling with your scroll.
+- **About**: the journey route - an SVG line drawn by scroll through
+  Build, Scale, Exit, Mentor (his own verbs from his own copy). Works
+  without WebGL.
+- **Contact**: dotted service-area map (the reference globe technique,
+  flattened local): rippling point grid, pulsing pins at real relative
+  bearings - Pittsburgh NE, Canonsburg HQ (green) center, Washington SW -
+  with camera-projected DOM labels.
+- **Blog**: the climbing plane band.
+
+All original primitive geometry, same fallbacks as before (no-WebGL,
+reduced-motion, disposal, device tiers).

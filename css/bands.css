@@ -148,3 +148,104 @@ html.no-webgl .crane-systems li { opacity: 1; transform: none; color: var(--ink)
 @media (prefers-reduced-motion: reduce) {
   .crane-systems li { transition: none; }
 }
+
+/* Map band (contact): dotted service area with real-place pins. */
+.band3d--map {
+  height: clamp(340px, 46vh, 500px);
+}
+
+.map-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  pointer-events: none;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--paper) 78%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  padding: 0.3rem 0.8rem;
+  white-space: nowrap;
+}
+
+.map-label--hq {
+  color: var(--green-600);
+  border-color: var(--green-600);
+}
+
+/* Route band (about): the journey, drawn by scroll. */
+.route-band {
+  position: relative;
+  overflow: hidden;
+  padding: 3.5rem 0 2.5rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(120% 90% at 50% 110%, rgba(29, 95, 191, 0.14), transparent 60%),
+    var(--paper-dim);
+}
+
+.route-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.route-path {
+  stroke: var(--blue-500);
+  stroke-width: 2.5;
+  stroke-dasharray: 8 7;
+  fill: none;
+}
+
+.route-nodes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.route-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
+  opacity: 0;
+  transition: opacity 0.4s var(--ease), transform 0.4s var(--ease);
+}
+
+.route-node.is-lit {
+  opacity: 1;
+}
+
+.route-node .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--blue-500);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--blue-500) 25%, transparent);
+}
+
+.route-node.is-final .dot {
+  background: var(--green-600);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--green-600) 25%, transparent);
+}
+
+.route-node .tag {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(0.85rem, 1.6vw, 1.05rem);
+  color: var(--ink);
+  background: color-mix(in srgb, var(--paper) 80%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  padding: 0.25rem 0.75rem;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-node { opacity: 1; transition: none; }
+}

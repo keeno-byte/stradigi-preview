@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="css/base.css?v=20260808b" />
 <link rel="stylesheet" href="css/interactive.css" />
 <link rel="stylesheet" href="css/choreography.css?v=20260808b" />
-<link rel="stylesheet" href="css/bands.css?v=20260808b" />
+<link rel="stylesheet" href="css/bands.css?v=20260808d" />
 <style>
   .page-hero {
     background: var(--blue-900);
@@ -131,9 +131,13 @@
       </div>
     </section>
 
-    <section class="band3d band3d--plane" data-scene="plane" aria-hidden="true">
-      <span class="band3d-ghost">Stradigi</span>
-      <div class="band3d-stage"></div>
+    <section class="route-band" aria-label="The journey: build, scale, exit, mentor">
+      <div class="container">
+        <svg class="route-svg" viewBox="0 0 1200 300" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <path class="route-path" d="M 30 250 C 260 240, 320 140, 520 150 C 700 160, 760 70, 950 80 C 1050 84, 1120 50, 1170 40" />
+        </svg>
+        <div class="route-nodes" aria-hidden="true"></div>
+      </div>
     </section>
 
     <section style="background:var(--paper-dim);">
@@ -191,6 +195,6 @@
   <script src="js/interactive.js"></script>
   <script src="js/choreography.js"></script>
   <script type="module" src="js/motion-core.js?v=20260808b"></script>
-  <script type="module" src="js/motion-bands.js?v=20260808b"></script>
+  <script type="module" src="js/motion-bands.js?v=20260808d"></script>
 </body>
 </html>

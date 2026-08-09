@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="css/base.css?v=20260808b" />
 <link rel="stylesheet" href="css/interactive.css" />
 <link rel="stylesheet" href="css/choreography.css?v=20260808b" />
-<link rel="stylesheet" href="css/bands.css?v=20260808b" />
+<link rel="stylesheet" href="css/bands.css?v=20260808d" />
 <style>
   .page-hero {
     background: var(--blue-900);
@@ -147,9 +147,11 @@
       </div>
     </section>
 
-    <section class="band3d band3d--plane" data-scene="plane" aria-hidden="true">
-      <span class="band3d-ghost">Stradigi</span>
-      <div class="band3d-stage"></div>
+    <section class="band3d band3d--map" data-scene="map" aria-label="Where Stradigi works: Pittsburgh, Canonsburg, and Washington County">
+      <div class="band3d-stage" aria-hidden="true"></div>
+      <span class="map-label">Pittsburgh</span>
+      <span class="map-label map-label--hq">Canonsburg &middot; HQ</span>
+      <span class="map-label">Washington</span>
     </section>
 
     <section style="background:var(--paper-dim);">
@@ -223,6 +225,6 @@
   <script src="js/interactive.js"></script>
   <script src="js/choreography.js"></script>
   <script type="module" src="js/motion-core.js?v=20260808b"></script>
-  <script type="module" src="js/motion-bands.js?v=20260808b"></script>
+  <script type="module" src="js/motion-bands.js?v=20260808d"></script>
 </body>
 </html>
