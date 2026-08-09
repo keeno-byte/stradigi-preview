@@ -292,3 +292,25 @@ One signature per page now:
 
 All original primitive geometry, same fallbacks as before (no-WebGL,
 reduced-motion, disposal, device tiers).
+
+### Deep re-extraction findings — 2026-08-08, 3fps pass
+
+Re-extracted the source reel at 3fps (35 frames vs the original 12) per
+the comparison doc's own recommendation. New techniques the 1fps pass
+had flattened, and what shipped from each:
+
+1. **The relay**: stacker → gantry → truck → ship, one object carried
+   across scenes and section boundaries. Shipped as the pricing truck's
+   gantry handoff: the truck pauses under an overhead gantry mid-cross,
+   a glowing system-block lowers onto its roof, and it carries the
+   payload off. Piecewise scrub travel keeps it reversible.
+2. **Odometer-rolling stat digits** (caught "98.2%" mid-roll). Shipped
+   as .odo digit strips on the real published prices ($97/$297/$397,
+   home + pricing) - animates real figures, never invents them.
+3. **Scramble-settle headline text**. Shipped as a one-shot 700ms
+   glyph-churn on the hero title at veil lift; real text restored
+   verbatim, skipped under reduced motion.
+4. **Top-down camera shift mid-page** (side elevation → overhead road →
+   ship deck as a layout column). Not shipped - the contact map already
+   owns the overhead beat; a second camera-shift sequence would repeat
+   it. Logged for a future pass if Keeno wants it.

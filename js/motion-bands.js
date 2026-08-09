@@ -727,13 +727,82 @@ function truckScene(host) {
   truck.scale.setScalar(lowTier ? 0.62 : 0.75);
   scene.add(truck);
 
+  // Overhead gantry at center: rail, spreader, cable, and the payload
+  // block it lowers onto the truck bed mid-crossing (the reel's
+  // container-onto-chassis handoff, translated).
+  var steelG = new THREE.MeshStandardMaterial({ color: "#3a4658", roughness: 0.5, metalness: 0.3 });
+  var rail = new THREE.Mesh(new THREE.BoxGeometry(7.5, 0.18, 0.3), steelG);
+  rail.position.set(0, 3.1, 0);
+  scene.add(rail);
+  [-3.4, 3.4].forEach(function (rx) {
+    var post = new THREE.Mesh(new THREE.BoxGeometry(0.16, 4.8, 0.16), steelG);
+    post.position.set(rx, 0.7, 0);
+    scene.add(post);
+  });
+  var spreader = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.16, 0.6), steelG);
+  scene.add(spreader);
+  var cableG = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.02, 0.02, 1, 6),
+    new THREE.MeshBasicMaterial({ color: 0x9aa3b2 })
+  );
+  scene.add(cableG);
+  var payload = new THREE.Mesh(
+    new THREE.BoxGeometry(1.5, 0.95, 1.2),
+    new THREE.MeshStandardMaterial({
+      color: "#1d5fbf", roughness: 0.4, metalness: 0.2,
+      emissive: "#1d5fbf", emissiveIntensity: 0.5,
+    })
+  );
+  scene.add(payload);
+
+  var HOLD_A = 0.42, HOLD_B = 0.60; // truck waits under the gantry
+  // Land on the cargo-box roof: box top sits at truck.y + (DECK + box
+  // height) * scale; payload half-height on top of that.
+  var BED_Y = -1.52 + (0.85 + 2.5) * 0.75 + 0.48;
+  var HIGH_Y = 2.6;
+
+  function truckX(p) {
+    // Piecewise travel: in, hold at center, out. Same distance, so the
+    // scrub stays reversible and the wheels pause naturally.
+    var inX = half + 5, outX = -(half + 5);
+    if (p < HOLD_A) return inX + (0 - inX) * (p / HOLD_A);
+    if (p < HOLD_B) return 0;
+    return (outX) * ((p - HOLD_B) / (1 - HOLD_B));
+  }
+
   function place(p) {
-    // Right to left, fully off-frame both ends.
-    var x = (half + 5) - p * (half * 2 + 10);
+    var x = truckX(p);
     truck.position.x = x;
     var spin = x / (t.wheelR * truck.scale.x);
     t.wheels.forEach(function (w) { w.rotation.z = spin; });
-    truck.position.y = -1.52 + Math.sin(p * 40) * 0.012; // road texture bob
+    truck.position.y = -1.52;
+
+    // Payload: waits high, descends onto the bed during the hold, rides
+    // along after.
+    // The cargo box sits at local x=-1.1 on the truck, so the payload
+    // lands there and rides that point once released.
+    var py, px;
+    if (p < HOLD_A) { px = 0; py = HIGH_Y; }
+    else if (p < HOLD_B) {
+      var k = (p - HOLD_A) / (HOLD_B - HOLD_A);
+      var e = 1 - Math.pow(1 - k, 2);
+      px = 0;
+      py = HIGH_Y + (BED_Y - HIGH_Y) * e;
+    } else {
+      px = x - 1.1 * truck.scale.x;
+      py = BED_Y;
+    }
+    payload.position.set(px, py, 0);
+    payload.material.emissiveIntensity = p < HOLD_B ? 0.55 : 0.3;
+
+    // Spreader + cable track the payload while it is on the hook.
+    var hooked = p < HOLD_B;
+    spreader.visible = cableG.visible = true;
+    var sy = hooked ? py + 0.65 : HIGH_Y + 0.65;
+    spreader.position.set(0, sy, 0);
+    var cLen = Math.max(3.1 - 0.1 - sy, 0.05);
+    cableG.scale.y = cLen;
+    cableG.position.set(0, 3.1 - cLen / 2, 0);
   }
 
   var frame = 0;

@@ -181,7 +181,38 @@ if (!prefersReduced) {
     // Only the header gets an entrance; the copy is simply there.
     if (!prefersReduced && window.gsap) {
       gsap.from(".site-header", { y: -18, autoAlpha: 0, duration: 0.7, ease: "power3.out" });
+      scrambleSettle(document.querySelector("#journey .ss-copy[data-from='0'] .ss-title"));
     }
+  }
+
+  // One-shot scramble-settle on the hero headline (the reel's
+  // character-flicker beat): glyphs churn briefly, then lock in left to
+  // right. The real text is back verbatim by the end - and is also what
+  // no-JS, reduced-motion, and screen-reader users get throughout.
+  function scrambleSettle(el) {
+    if (!el) return;
+    var finalText = el.textContent;
+    var GLYPHS = "#/\\|=+*<>_";
+    var DURATION = 700;
+    var t0 = performance.now();
+    el.setAttribute("aria-label", finalText);
+    function tick(now) {
+      var p = Math.min((now - t0) / DURATION, 1);
+      var settled = Math.floor(p * finalText.length);
+      var out = "";
+      for (var i = 0; i < finalText.length; i++) {
+        var ch = finalText[i];
+        if (i < settled || ch === " " || ch === "," || ch === ".") out += ch;
+        else out += GLYPHS[(Math.random() * GLYPHS.length) | 0];
+      }
+      el.textContent = out;
+      if (p < 1) requestAnimationFrame(tick);
+      else {
+        el.textContent = finalText;
+        el.removeAttribute("aria-label");
+      }
+    }
+    requestAnimationFrame(tick);
   }
   if (document.readyState === "complete") setTimeout(lift, 200);
   else window.addEventListener("load", function () { setTimeout(lift, 200); });

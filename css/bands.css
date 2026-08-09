@@ -249,3 +249,35 @@ html.no-webgl .crane-systems li { opacity: 1; transform: none; color: var(--ink)
 @media (prefers-reduced-motion: reduce) {
   .route-node { opacity: 1; transition: none; }
 }
+
+/* Odometer digits (js/odometer.js): the price rolls up to its real value. */
+.odo {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.odo-digit {
+  display: inline-block;
+  overflow: hidden;
+  height: 1em;
+  line-height: 1;
+}
+
+.odo-strip {
+  display: flex;
+  flex-direction: column;
+  transform: translateY(0);
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.odo-strip span {
+  display: block;
+  height: 1em;
+  line-height: 1;
+}
+
+.odo-char {
+  display: inline-block;
+}
