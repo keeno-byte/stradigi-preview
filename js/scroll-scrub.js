@@ -88,7 +88,12 @@ if (!reduceMotion && sections.length) {
     if (!canvas) return;
 
     var ctx = canvas.getContext("2d");
-    var count = parseInt(canvas.getAttribute("data-frame-count"), 10) || 60;
+    ctx.imageSmoothingQuality = "high";
+    // Mobile sets may carry fewer, portrait-cropped frames (the 2x
+    // between-frame blending hides the coarser sampling).
+    var countDesktop = parseInt(canvas.getAttribute("data-frame-count"), 10) || 60;
+    var countMobile = parseInt(canvas.getAttribute("data-frame-count-mobile"), 10) || countDesktop;
+    var count = countDesktop;
     // Scroll distance the pinned section consumes. Enough that the film
     // reads as continuous motion, not so much that it drags: ~10px of
     // scroll per frame is the sweet spot found by testing both extremes
@@ -111,6 +116,8 @@ if (!reduceMotion && sections.length) {
       var want = activeBase();
       if (!want || base === want) return;
       base = want;
+      count = mobileQuery.matches ? countMobile : countDesktop;
+      frames = new Array(count);
       ready = false;
       drawn = null;
       var pending = [];

@@ -325,11 +325,15 @@
     <section class="scroll-scrub" id="journey" aria-label="Stradigi: One Standard, Six Systems, Unlimited Growth">
       <div class="ss-track">
         <div class="ss-pin">
-          <img class="ss-poster" src="assets/frames/hero/f_001.jpg" alt="" />
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/frames/hero-mobile/f_001.jpg" />
+            <img class="ss-poster" src="assets/frames/hero/f_001.jpg" alt="" />
+          </picture>
           <canvas class="ss-canvas"
                   data-frames-desktop="assets/frames/hero"
                   data-frames-mobile="assets/frames/hero-mobile"
-                  data-frame-count="180" data-travel="1900" aria-hidden="true"></canvas>
+                  data-frame-count="180" data-frame-count-mobile="90"
+                  data-travel="1900" aria-hidden="true"></canvas>
           <div class="ss-scrim"></div>
           <div class="ss-copy" data-from="0" data-to="0.29">
             <p class="ss-kicker">One standard</p>
@@ -676,7 +680,7 @@
 
   <script src="js/main.js"></script>
   <script src="js/odometer.js?v=20260808g"></script>
-  <script type="module" src="js/scroll-scrub.js?v=20260808c"></script>
+  <script type="module" src="js/scroll-scrub.js?v=20260809a"></script>
   <script src="js/interactive.js"></script>
   <script src="js/mark-3d.js"></script>
   <script src="js/choreography.js"></script>
