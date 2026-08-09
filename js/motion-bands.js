@@ -52,6 +52,82 @@ function disposeScene(scene, renderer) {
   renderer.dispose();
 }
 
+
+/* ------------------------------ relay ------------------------------- */
+/* One block, five legs, the whole funnel: built (home) -> automated
+ * (systems) -> delivered (pricing) -> journeyed (about) -> arrived
+ * (contact). The block wears a glowing green band so it reads as the
+ * SAME object in every scene; completed legs persist per-browser so the
+ * story carries across page loads. Chips double as navigation. */
+
+var RELAY_KEY = "stradigi-relay-legs";
+var RELAY_LEGS = [
+  { page: "home", label: "Built", href: "index.html" },
+  { page: "systems", label: "Automated", href: "systems/index.html" },
+  { page: "pricing", label: "Delivered", href: "pricing.html" },
+  { page: "about", label: "The journey", href: "about.html" },
+  { page: "contact", label: "Arrived", href: "contact.html" },
+];
+
+function relayState() {
+  try { return JSON.parse(localStorage.getItem(RELAY_KEY)) || []; }
+  catch (e) { return []; }
+}
+
+function relayComplete(n) {
+  try {
+    var legs = relayState();
+    if (legs.indexOf(n) === -1) {
+      legs.push(n);
+      localStorage.setItem(RELAY_KEY, JSON.stringify(legs));
+    }
+  } catch (e) {}
+  document.querySelectorAll(".relay-chip").forEach(function (chip) {
+    paintChipDots(chip);
+  });
+}
+
+function paintChipDots(chip) {
+  var legs = relayState();
+  chip.querySelectorAll(".relay-dot").forEach(function (dot, i) {
+    dot.classList.toggle("is-done", legs.indexOf(i + 1) !== -1);
+  });
+}
+
+/* Root-relative hrefs so the chip works from / and /systems/ alike. */
+function relayHref(href) {
+  return (location.pathname.indexOf("/systems/") !== -1 || location.pathname.indexOf("/blog/") !== -1 ? "../" : "") + href;
+}
+
+function relayChip(host, leg) {
+  if (!host || host.querySelector(".relay-chip")) return;
+  var next = RELAY_LEGS[leg]; // leg is 1-based; RELAY_LEGS[leg] = next leg
+  var chip = document.createElement(next ? "a" : "div");
+  chip.className = "relay-chip";
+  if (next) chip.href = relayHref(next.href) + (next.page === "contact" ? "#book" : "");
+  var dots = RELAY_LEGS.map(function () { return '<span class="relay-dot"></span>'; }).join("");
+  chip.innerHTML =
+    '<span class="relay-dots">' + dots + "</span>" +
+    '<span class="relay-text">' + RELAY_LEGS[leg - 1].label +
+    (next ? ' <span class="relay-next">&rarr; ' + next.label + "</span>" : "") + "</span>";
+  host.appendChild(chip);
+  paintChipDots(chip);
+}
+
+/* The block itself: brand blue body, glowing green band. The band is a
+ * child mesh, so material handles on the body keep working. */
+function dressRelayBlock(block, w, h, d) {
+  var band = new THREE.Mesh(
+    new THREE.BoxGeometry(w * 0.24, h * 1.04, d * 1.04),
+    new THREE.MeshStandardMaterial({
+      color: "#3fbe73", roughness: 0.35, metalness: 0.2,
+      emissive: "#3fbe73", emissiveIntensity: 0.65,
+    })
+  );
+  block.add(band);
+  return block;
+}
+
 /* ------------------------------ plane ------------------------------ */
 
 function buildPlane() {
@@ -370,11 +446,13 @@ function craneScene(host) {
   }
 
   var blocks = tints.map(function (tint, i) {
+    var relay = i === tints.length - 1;
     var mat = new THREE.MeshStandardMaterial({
-      color: tint, roughness: 0.42, metalness: 0.18,
-      emissive: tint, emissiveIntensity: 0,
+      color: relay ? "#1d5fbf" : tint, roughness: 0.42, metalness: 0.18,
+      emissive: relay ? "#1d5fbf" : tint, emissiveIntensity: 0,
     });
     var b = new THREE.Mesh(new THREE.BoxGeometry(BW, BH, 1.1), mat);
+    if (relay) dressRelayBlock(b, BW, BH, 1.1);
     b.visible = false;
     scene.add(b);
     return b;
@@ -431,6 +509,7 @@ function craneScene(host) {
     });
     // Park the hook when everything is placed.
     if (p >= 1 - 0.001) setHoist(2.2, parts.topY + 0.45, parts.topY - 0.4);
+    if (p > 0.97) relayComplete(1);
   }
 
   var frame = 0;
@@ -541,11 +620,13 @@ function conveyorScene(host) {
   // The six blocks, spaced along the run
   var tints = ["#1d5fbf", "#3fbe73", "#123e7a", "#4e8ce8", "#147a3d", "#0b2a55"];
   var blocks = tints.map(function (tint, i) {
+    var relay = i === 0;
     var m = new THREE.MeshStandardMaterial({
-      color: tint, roughness: 0.42, metalness: 0.18,
-      emissive: tint, emissiveIntensity: 0.2,
+      color: relay ? "#1d5fbf" : tint, roughness: 0.42, metalness: 0.18,
+      emissive: relay ? "#1d5fbf" : tint, emissiveIntensity: 0.2,
     });
     var b = new THREE.Mesh(new THREE.BoxGeometry(1.15, 0.85, 1.05), m);
+    if (relay) dressRelayBlock(b, 1.15, 0.85, 1.05);
     b.position.y = -0.95;
     scene.add(b);
     return b;
@@ -570,6 +651,9 @@ function conveyorScene(host) {
     beam.material.opacity = glow * 0.22;
     lintel.material.emissiveIntensity = 0.25 + glow * 0.5;
     rollers.forEach(function (rl) { rl.rotation.y = -shift / 0.16; });
+    // The band sits at the page foot, so the scrub can never reach the
+    // high-t range there - complete once the line has visibly run.
+    if (t > 0.55) relayComplete(2);
   }
 
   var frame = 0;
@@ -753,6 +837,7 @@ function truckScene(host) {
       emissive: "#1d5fbf", emissiveIntensity: 0.5,
     })
   );
+  dressRelayBlock(payload, 1.5, 0.95, 1.2);
   scene.add(payload);
 
   var HOLD_A = 0.42, HOLD_B = 0.60; // truck waits under the gantry
@@ -794,6 +879,8 @@ function truckScene(host) {
     }
     payload.position.set(px, py, 0);
     payload.material.emissiveIntensity = p < HOLD_B ? 0.55 : 0.3;
+
+    if (p > 0.9) relayComplete(3);
 
     // Spreader + cable track the payload while it is on the hook.
     var hooked = p < HOLD_B;
@@ -918,6 +1005,40 @@ function mapScene(host) {
     });
   }
 
+  // The relay's final leg: the block descends out of the sky and lands
+  // at the Canonsburg HQ pin. Scrubbed, so it reverses.
+  var delivery = new THREE.Mesh(
+    new THREE.BoxGeometry(0.9, 0.6, 0.72),
+    new THREE.MeshStandardMaterial({
+      color: "#1d5fbf", roughness: 0.4, metalness: 0.2,
+      emissive: "#1d5fbf", emissiveIntensity: 0.5,
+    })
+  );
+  dressRelayBlock(delivery, 0.9, 0.6, 0.72);
+  var hqPin = PINS.findIndex(function (p) { return p.hq; });
+  var hq = PINS[hqPin];
+  delivery.position.set(hq.x + 0.9, 4.2, hq.z + 0.55);
+  scene.add(delivery);
+  var landed = false;
+  if (!reduced) {
+    var dprog = { t: 0 };
+    gsap.to(dprog, {
+      t: 1,
+      ease: "none",
+      scrollTrigger: { trigger: host, start: "top 80%", end: "top 25%", scrub: 0.7 },
+      onUpdate: function () {
+        var e = 1 - Math.pow(1 - dprog.t, 2);
+        delivery.position.y = 4.2 + (0.32 - 4.2) * e;
+        delivery.material.emissiveIntensity = 0.5 - 0.2 * e;
+        landed = dprog.t > 0.95;
+        if (landed) relayComplete(5);
+      },
+    });
+  } else {
+    delivery.position.y = 0.32;
+    landed = true;
+  }
+
   var clock = 0;
   var frame = 0;
   function render() {
@@ -931,9 +1052,10 @@ function mapScene(host) {
       }
       pos.needsUpdate = true;
       pinMeshes.forEach(function (pm, i) {
-        var s = 1 + 0.55 * ((Math.sin(clock * 1.6 + i * 2.1) + 1) / 2);
+        var boost = (landed && i === hqPin) ? 1.9 : 1;
+        var s = 1 + 0.55 * boost * ((Math.sin(clock * (1.6 * boost) + i * 2.1) + 1) / 2);
         pm.ring.scale.setScalar(s);
-        pm.ring.material.opacity = 0.85 - (s - 1) * 1.1;
+        pm.ring.material.opacity = 0.85 - (s - 1) * (1.1 / boost);
       });
     }
     projectLabels();
@@ -955,6 +1077,8 @@ function mapScene(host) {
 
 /* ------------------------------ boot ------------------------------- */
 
+var RELAY_SCENE_LEG = { crane: 1, conveyor: 2, truck: 3, map: 5 };
+
 if (webglOK()) {
   document.querySelectorAll(".band3d").forEach(function (host) {
     var kind = host.getAttribute("data-scene");
@@ -963,6 +1087,9 @@ if (webglOK()) {
     else if (kind === "conveyor") conveyorScene(host);
     else if (kind === "truck") truckScene(host);
     else if (kind === "map") mapScene(host);
+    if (RELAY_SCENE_LEG[kind]) {
+      relayChip(kind === "crane" ? host.querySelector(".band3d-pin") || host : host, RELAY_SCENE_LEG[kind]);
+    }
   });
   // New pinned/scrubbed ranges change the page length.
   ScrollTrigger.refresh();
@@ -1002,6 +1129,8 @@ function routeBand(host) {
     return { el: el, t: stop.t };
   });
 
+  relayChip(host, 4);
+
   if (reduced) {
     nodes.forEach(function (n) { n.el.classList.add("is-lit"); });
     return;
@@ -1011,6 +1140,14 @@ function routeBand(host) {
   // a cover dash from full length to zero.
   path.style.strokeDasharray = len;
   path.style.strokeDashoffset = len;
+
+  // The relay block rides the line as it draws.
+  var rider = document.createElementNS("http://www.w3.org/2000/svg", "g");
+  rider.setAttribute("class", "route-rider");
+  rider.innerHTML =
+    '<rect x="-13" y="-10" width="26" height="20" rx="3"></rect>' +
+    '<rect x="-4" y="-11" width="8" height="22" rx="2" class="route-rider-band"></rect>';
+  svg.appendChild(rider);
 
   var prog = { p: 0 };
   gsap.to(prog, {
@@ -1024,9 +1161,13 @@ function routeBand(host) {
     },
     onUpdate: function () {
       path.style.strokeDashoffset = len * (1 - prog.p);
+      var pt = path.getPointAtLength(len * prog.p);
+      rider.setAttribute("transform", "translate(" + pt.x.toFixed(1) + "," + (pt.y - 16).toFixed(1) + ")");
+      rider.style.opacity = prog.p > 0.01 ? 1 : 0;
       nodes.forEach(function (n) {
         n.el.classList.toggle("is-lit", prog.p >= n.t);
       });
+      if (prog.p > 0.95) relayComplete(4);
     },
   });
 }

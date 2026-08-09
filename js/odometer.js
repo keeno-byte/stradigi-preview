@@ -54,7 +54,15 @@
       if (instant) {
         strip.style.transition = "none";
         apply();
+        // Reflow so a later animated settle transitions from here.
+        void strip.offsetHeight;
+        strip.style.transition = "";
       } else {
+        // Snap to zero without animating, then roll up to the value.
+        strip.style.transition = "none";
+        strip.style.transform = "translateY(0)";
+        void strip.offsetHeight;
+        strip.style.transition = "";
         // Stagger per digit; later digits take longer, like a real meter.
         strip.style.transitionDelay = i * 70 + "ms";
         strip.style.transitionDuration = 700 + i * 160 + "ms";
@@ -64,6 +72,10 @@
   }
 
   Array.prototype.forEach.call(hosts, build);
+  // Prices must read correct from the first paint (Keeno caught zeros
+  // on load): settle every meter instantly at its real value, then let
+  // the scroll-in animation snap to 0 and roll up as the visible beat.
+  Array.prototype.forEach.call(hosts, function (h) { settle(h, true); });
 
   if (reduced || !("IntersectionObserver" in window)) {
     Array.prototype.forEach.call(hosts, function (h) { settle(h, true); });

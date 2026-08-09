@@ -314,3 +314,31 @@ had flattened, and what shipped from each:
    ship deck as a layout column). Not shipped - the contact map already
    owns the overhead beat; a second camera-shift sequence would repeat
    it. Logged for a future pass if Keeno wants it.
+
+### The full relay — 2026-08-08, third pass
+
+Keeno's call: run the reel's relay across the whole site, not one page.
+One identifiable block (brand-blue body, glowing green band) now travels
+the funnel, one leg per page:
+
+1. **Home / crane** - the final block placed on the wall is the relay
+   block: built.
+2. **Systems / conveyor** - it rides the automation line through the
+   scanner: automated.
+3. **Pricing / truck** - it's the gantry payload lowered onto the truck:
+   delivered.
+4. **About / route** - it rides the drawn journey line through Build,
+   Scale, Exit, Mentor.
+5. **Contact / map** - it descends from the sky and lands at the
+   Canonsburg HQ pin, whose ring pulses harder once landed: arrived.
+   The next step from there is the booking CTA - the relay ends where
+   the funnel does.
+
+Completed legs persist in localStorage; every band carries a relay chip
+(five progress dots + the next leg's name) that doubles as navigation to
+the next page in the story. Chips are JS-injected enhancement - no-JS
+visitors lose nothing structural.
+
+Also this pass, from Keeno's live catch: odometer prices now settle to
+their real values at first paint and only roll as the deliberate
+scroll-in beat - the zeros-on-load state is gone.

@@ -281,3 +281,70 @@ html.no-webgl .crane-systems li { opacity: 1; transform: none; color: var(--ink)
 .odo-char {
   display: inline-block;
 }
+
+/* Relay chips: leg progress + the handoff to the next page. */
+.relay-chip {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: border-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+
+a.relay-chip:hover {
+  border-color: var(--blue-500);
+  color: var(--ink);
+}
+
+.relay-dots {
+  display: inline-flex;
+  gap: 0.28rem;
+}
+
+.relay-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--line);
+  transition: background 0.3s var(--ease);
+}
+
+.relay-dot.is-done {
+  background: var(--green-600);
+}
+
+.relay-next {
+  color: var(--blue-500);
+}
+
+/* The block riding the About route line. */
+.route-rider {
+  opacity: 0;
+  transition: opacity 0.3s var(--ease);
+}
+
+.route-rider rect {
+  fill: var(--blue-500);
+}
+
+.route-rider .route-rider-band {
+  fill: var(--green-600);
+}
+
+@media (max-width: 640px) {
+  .relay-chip { font-size: 0.74rem; padding: 0.32rem 0.7rem; }
+  /* The crane band's copy owns the top on phones; drop the chip low. */
+  .band3d--crane .relay-chip { top: auto; bottom: 0.9rem; }
+}
