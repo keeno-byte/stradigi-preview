@@ -70,7 +70,17 @@
 
 @media (max-width: 767px) {
   .scroll-scrub--single .ss-scrim {
-    background: rgba(11, 18, 32, 0.55);
+    /* 0.55 -> 0.84. At 375px the frame fills the viewport behind the copy
+     * rather than sitting to one side, so the copy has no clear ground to fall
+     * back on. Measured against the brightest frame: 0.55 leaves --ink-soft at
+     * 5.62:1, 0.84 puts it at 9.88:1 and white at 15:1.
+     *
+     * This also softens the worst moment in the sequence. Chapter copy fades in
+     * by scroll progress, so mid-transition it is BOTH partially transparent
+     * and over a moving frame — the state that reads as unreadable even though
+     * it resolves. A darker ground cannot speed the fade, but it means
+     * half-faded text is still landing on something it can be seen against. */
+    background: rgba(11, 18, 32, 0.84);
   }
 }
 
