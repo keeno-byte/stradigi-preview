@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="css/base.css" />
 <link rel="stylesheet" href="css/interactive.css" />
 <link rel="stylesheet" href="css/choreography.css" />
+<link rel="stylesheet" href="css/bands.css" />
 <style>
   .page-hero {
     background: var(--blue-900);
@@ -20,6 +21,26 @@
   .page-hero p { margin-top: 1rem; color: #c6d3e8; font-size: 1.1rem; max-width: 50ch; }
   .bio-body p { font-size: 1.1rem; color: var(--ink-soft); max-width: 62ch; }
   .bio-body p + p { margin-top: 1.1rem; }
+  .bio-photos {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 768px) {
+    .bio-photos { grid-template-columns: 0.9fr 1.1fr; align-items: start; }
+  }
+  .bio-photos figure { margin: 0; }
+  .bio-photos img {
+    width: 100%;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-lg);
+  }
+  .bio-photos figcaption {
+    margin-top: 0.65rem;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+  }
   .photo-placeholder {
     border: 1px dashed var(--line);
     border-radius: var(--radius);
@@ -82,8 +103,17 @@
           <p>After leading successful exits, I realized my real passion is helping other business owners find their freedom, too. That's why I founded Stradigi: to mentor local entrepreneurs and give them access to the systems, automation, and insights that big businesses take for granted.</p>
           <p>I'm not here to sell you software or theories. I've built companies from scratch, managed teams, led acquisitions, and executed exits, all while learning what really makes small businesses scale. This isn't corporate advice. It's real-world strategy that works for local entrepreneurs.</p>
         </div>
-        <div class="photo-placeholder" style="margin-top:2rem;">
-          Placeholder — real photo of Jason Tapolci to be supplied. Not fabricated. See open questions.
+        <!-- Real photos from the client's own published media library
+             (stradigi.io wp-content) - no fabricated likeness. -->
+        <div class="bio-photos cx-stagger" style="margin-top:2.5rem;">
+          <figure>
+            <img src="assets/img/jason-operator.jpg" alt="Jason Tapolci standing in front of his framed Inc. 5000 award" loading="lazy" width="1400" height="1400" />
+            <figcaption>Jason Tapolci, Founder</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/jason-mentoring-table.jpg" alt="Jason Tapolci leading a working session with a group of business owners" loading="lazy" width="1448" height="1086" />
+            <figcaption>Mentoring is the front door to every Stradigi partnership</figcaption>
+          </figure>
         </div>
         <p style="margin-top:1.5rem; color:var(--ink-soft); font-size:0.95rem; max-width:62ch;">
           Recognized by Inc. 500/5000 and regional business publications for
@@ -99,6 +129,11 @@
         <p class="eyebrow" style="color:#8fb6ec;">The Stradigi mission</p>
         <h2 style="margin-top:0.75rem;">Help local small business owners work on their business, not in it, achieving freedom, growth, and peace of mind through mentorship, automation, and structure.</h2>
       </div>
+    </section>
+
+    <section class="band3d band3d--plane" data-scene="plane" aria-hidden="true">
+      <span class="band3d-ghost">Stradigi</span>
+      <div class="band3d-stage"></div>
     </section>
 
     <section style="background:var(--paper-dim);">
@@ -156,5 +191,6 @@
   <script src="js/interactive.js"></script>
   <script src="js/choreography.js"></script>
   <script type="module" src="js/motion-core.js"></script>
+  <script type="module" src="js/motion-bands.js"></script>
 </body>
 </html>

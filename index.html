@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="css/scroll-scrub.css" />
 <link rel="stylesheet" href="css/interactive.css" />
 <link rel="stylesheet" href="css/choreography.css" />
+<link rel="stylesheet" href="css/bands.css" />
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
 <style>
   /* Winning system - navy+green, card-led, process over stats (Phase 3 pick) */
@@ -158,7 +159,9 @@
   .split-panel.green { background: var(--green-600); }
   .split-panel h3 { color: #fff; font-size: 1.4rem; }
   .split-panel p { margin-top: 0.6rem; color: rgba(255,255,255,0.85); }
-  .split-panel .btn { margin-top: 1.25rem; background: #fff; color: var(--ink); }
+  /* Fixed dark ink, not var(--ink): these buttons sit on a white fill
+     regardless of theme, and the dark-first flip made var(--ink) white. */
+  .split-panel .btn { margin-top: 1.25rem; background: #fff; color: #0b1220; }
 
   .testimonial-row {
     display: flex;
@@ -225,6 +228,43 @@
     text-align: center;
     color: var(--ink-soft);
     font-size: 0.9rem;
+  }
+
+  /* Operator band: real photo of Jason, split layout */
+  .operator-grid {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+    padding-block: 1rem;
+  }
+  @media (min-width: 900px) {
+    .operator-grid {
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 4rem;
+    }
+  }
+  .operator-photo {
+    margin: 0;
+    position: relative;
+  }
+  .operator-photo img {
+    width: 100%;
+    max-width: 460px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--line);
+  }
+  .operator-photo figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    font-weight: 600;
+  }
+  .operator-copy p:not(.eyebrow) {
+    margin-top: 1.25rem;
+    color: var(--ink-soft);
+    max-width: 56ch;
+    font-size: 1.12rem;
   }
 </style>
 </head>
@@ -381,6 +421,34 @@
       </div>
     </section>
 
+    <section class="band3d band3d--plane" data-scene="plane" aria-hidden="true">
+      <span class="band3d-ghost">Stradigi</span>
+      <div class="band3d-stage"></div>
+    </section>
+
+    <section class="band3d band3d--crane" data-scene="crane" aria-label="The six systems, installed one by one">
+      <div class="band3d-pin">
+        <div class="band3d-stage" aria-hidden="true"></div>
+        <div class="container crane-grid">
+          <div class="crane-copy">
+            <div class="section-head">
+              <p class="eyebrow">Watch it come together</p>
+              <h2>We don't hand you software. We install systems.</h2>
+              <p>Keep scrolling: six systems, placed one at a time, the same way we build them into your business.</p>
+            </div>
+          </div>
+          <ul class="crane-systems">
+            <li>Growth Mentorship™</li>
+            <li>Smart Automation™</li>
+            <li>Authority Builder™</li>
+            <li>Business Engine™</li>
+            <li>Financial Clarity System™</li>
+            <li>Productivity Powerhouse™</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section id="systems" style="background:var(--paper-dim);">
       <div class="container">
         <div class="section-head">
@@ -419,17 +487,21 @@
       </div>
     </section>
 
-    <section id="about" class="cx-band">
-      <div class="cx-band-art" data-drift="-0.42" data-drift-y="0.06">
-        <img src="assets/frames/hero/f_168.jpg" alt="" loading="lazy" />
-      </div>
-      <div class="container">
-        <div class="section-head cx-left">
+    <section id="about" class="cx-band operator-band">
+      <div class="container operator-grid">
+        <figure class="operator-photo cx-left">
+          <!-- Real photo from the client's own published media library
+               (stradigi.io wp-content), not generated - per
+               VISUAL_GENERATION_SOP no-fabricated-likeness rule. -->
+          <img src="assets/img/jason-operator.jpg" alt="Jason Tapolci, founder of Stradigi, standing in front of his framed Inc. 5000 award" width="1400" height="1400" loading="lazy" />
+          <figcaption>Jason Tapolci, Founder</figcaption>
+        </figure>
+        <div class="operator-copy cx-right">
           <p class="eyebrow">Built by an operator</p>
           <h2 class="cx-words">Built by an entrepreneur who's been there</h2>
+          <p>I started Stradigi because I know exactly what it feels like to be trapped in your own business, too busy keeping it alive to actually make it grow. I've built, scaled, and sold companies, and now my focus is helping local small business owners find the same freedom, structure, and clarity that changed my path. Stradigi is more than consulting. It's mentorship and systems that actually work in the real world.</p>
+          <p style="margin-top:1.75rem;"><a class="btn btn-secondary" href="about.html">More about Jason →</a></p>
         </div>
-        <p class="cx-left">I started Stradigi because I know exactly what it feels like to be trapped in your own business, too busy keeping it alive to actually make it grow. I've built, scaled, and sold companies, and now my focus is helping local small business owners find the same freedom, structure, and clarity that changed my path. Stradigi is more than consulting. It's mentorship and systems that actually work in the real world.</p>
-        <p class="cx-left" style="margin-top:1.75rem;"><a class="btn btn-secondary" href="about.html">More about Jason →</a></p>
       </div>
     </section>
 
@@ -569,5 +641,6 @@
   <script src="js/mark-3d.js"></script>
   <script src="js/choreography.js"></script>
   <script type="module" src="js/motion-core.js"></script>
+  <script type="module" src="js/motion-bands.js"></script>
 </body>
 </html>

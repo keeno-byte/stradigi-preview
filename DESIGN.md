@@ -234,3 +234,35 @@ justify raising the dial past the trust-first reasoning in the Design
 Read above. If more motion is wanted later, it needs the same explicit
 confirm-before-override step this session insisted on for a different
 project's WebGL hero, not a quiet default.
+
+---
+
+## Motion additions — 2026-08-08 (Keeno's "full-site wow factor" directive)
+
+Explicit instruction this session: take the signature moves from our own
+freight-motion reference build (`~/freight-motion-site`, the Technique D
+worked example) and bring that force to Stradigi, site-wide, not just the
+hero. All original code (`js/motion-bands.js`), primitives-built scenes,
+Stradigi's own palette and content.
+
+- **Plane band** (`.band3d--plane`): a jet crossing the band on a climbing
+  path (enters low, exits high — the growth line), scroll-scrubbed, over a
+  ghost STRADIGI outline wordmark. On every page: home, about, pricing,
+  contact, systems hub, blog.
+- **Crane build** (`.band3d--crane`, homepage): a tower crane assembles six
+  glowing blocks into a wall, one per scroll phase, while the six system
+  names light up with checkmarks in sync. Pinned scrub (~1500px travel).
+  The metaphor is the positioning: "We don't hand you software. We install
+  systems."
+- **Chaos-to-system recut**: the manifesto frame sequence rebuilt from the
+  continuous 23-60 source segment only (the old 1-21 zoom-in + hard cut at
+  21→23 removed — measured, rms spread 326→281 in one step, the visible
+  "pulse" Keeno called out). Monotonic zoom-out crop ramp baked in
+  (62%→100%, smoothstep): starts tight, one continuous pull-back, the web
+  materializes inside that motion.
+- **Jason present in person**: real photos from the client's own published
+  media library (operator band on home, two on about). Never generated.
+- Technique D obligations carried: WebGL feature-detect with graceful
+  no-3D fallback, prefers-reduced-motion renders final states, renderer
+  disposal on pagehide, device-tier pixel-ratio caps, mobile-specific
+  crane composition (stage in bottom half so the copy is never overlapped).
