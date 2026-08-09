@@ -454,3 +454,25 @@ section {
   color: var(--ink-soft);
   font-weight: 400;
 }
+
+/* PLACEHOLDER tag.
+ *
+ * Marks a slot that is deliberately empty. Added 2026-08-09 at Keeno's
+ * request before the preview went to the client: the copy already explained
+ * the gap, but a visitor skimming needs to know at a glance that this is an
+ * unbuilt slot and not a broken feature. Amber rather than red — this is a
+ * pending handoff, not an error. */
+.placeholder-tag {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  padding: 0.18rem 0.55rem;
+  border: 1px solid rgba(224, 167, 46, 0.55);
+  border-radius: 3px;
+  background: rgba(224, 167, 46, 0.1);
+  color: #f0c66a;                 /* 9.4:1 on the card ground */
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
