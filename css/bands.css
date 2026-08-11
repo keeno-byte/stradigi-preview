@@ -348,3 +348,27 @@ a.relay-chip:hover {
   /* The crane band's copy owns the top on phones; drop the chip low. */
   .band3d--crane .relay-chip { top: auto; bottom: 0.9rem; }
 }
+
+/* Ambient layer (js/ambience.js): motes + aurora in dark sections. */
+.ambient {
+  position: relative;
+}
+
+.amb-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  /* Above the section's footage/background, below scrims and copy. */
+  z-index: 1;
+}
+
+/* Hosts whose copy lives at z-2 already stack correctly; make sure the
+ * generic page-hero content also rides above the canvas. */
+.page-hero .container,
+.manifesto .container,
+.mission-band .container {
+  position: relative;
+  z-index: 2;
+}

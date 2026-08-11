@@ -342,3 +342,16 @@ visitors lose nothing structural.
 Also this pass, from Keeno's live catch: odometer prices now settle to
 their real values at first paint and only roll as the deliberate
 scroll-in beat - the zeros-on-load state is gone.
+
+### Ambient layer — 2026-08-09, Keeno's spec via structured questions
+
+Asked, not guessed (his invitation): style = drifting light motes over a
+slow-breathing aurora glow; coverage = every dark section site-wide
+(hero + chaos pins, interior page heroes, About mission band); intensity
+= noticeable but calm. Implementation: one DPR-1 2D canvas per host
+(js/ambience.js) - 14-26 motes rising with sine sway and gentle twinkle,
+two radial aurora glows breathing on ~14s/19s periods (brand blue + a
+whisper of green), additive compositing. Paused when offscreen or tab
+hidden; reduced-motion gets a single still frame; no-JS pages keep their
+static dark. The plane band also moved above How-it-works on home
+(Keeno's call).
