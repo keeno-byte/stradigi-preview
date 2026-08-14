@@ -1,0 +1,11 @@
+# Stradigi website rebuild — robots.txt
+#
+# Domain stradigi.io is VERIFIED per docs/STRADIGI_SOURCE_OF_TRUTH.md §1.
+# This file ships inert until this repo is actually deployed to that
+# domain with Keeno's explicit go-ahead (see this repo's CLAUDE.md) — it
+# has no effect on the live site today.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://stradigi.io/sitemap.xml
