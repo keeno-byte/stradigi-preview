@@ -13,9 +13,12 @@ liability before it is ours.
 
 1. `~/super-brain/sops/superbrain/superbrain-keeno-language-sop.md` — voice-input
    decoder, name spellings, two-list reporting contract, NEVER-LIE-001.
-2. `~/super-brain/sops/superbrain/superbrain-cost-efficiency-sop.md` — grep before
+2. `~/super-brain/sops/superbrain/superbrain-pronunciation-sop.md` — output-side
+   companion: Stradigi = "strategy", 2ndPrime = "second prime", TWA = "The Washed
+   Athlete" in full, Papa Twé is NOT a company.
+3. `~/super-brain/sops/superbrain/superbrain-cost-efficiency-sop.md` — grep before
    Read, delegate verbose/exploratory work to a subagent, scope the session.
-3. **`docs/STRADIGI_SOURCE_OF_TRUTH.md`** — the fact base for this build. See the
+4. **`docs/STRADIGI_SOURCE_OF_TRUTH.md`** — the fact base for this build. See the
    rule below; it is the most important file in this repo.
 
 ## The one rule that outranks everything else here
