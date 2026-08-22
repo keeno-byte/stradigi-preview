@@ -21,6 +21,19 @@ liability before it is ours.
 4. **`docs/STRADIGI_SOURCE_OF_TRUTH.md`** — the fact base for this build. See the
    rule below; it is the most important file in this repo.
 
+**Load on demand:** before presenting any one-shot or major frontend build for
+review, `~/super-brain/sops/superbrain/superbrain-one-shot-frontend-punchlist-sop.md`
+— scroll/click-through/video/first-load/accessibility/bandwidth checklist, run
+against the rendered site with parallel subagents, loop until two rounds come
+back clean.
+
+**Load on demand:** when asked what happened to a client/user on their
+journey ("did they get the email," "walk me through what he saw," the review
+after any end-to-end test), `~/super-brain/sops/superbrain/superbrain-user-journey-forensics-sop.md`
+— the "Replit SOP" (2026-08-22): read-only forensic reconstruction from Replit
+logs + Stripe + DB + email logs + browser artifacts, full ledger in ET and UTC,
+BEFORE any fix.
+
 ## The one rule that outranks everything else here
 
 > **Never invent a fact about Stradigi.**
