@@ -21,6 +21,8 @@ liability before it is ours.
 4. **`docs/STRADIGI_SOURCE_OF_TRUTH.md`** — the fact base for this build. See the
    rule below; it is the most important file in this repo.
 
+**When something isn't working, iterate and pivot — don't stonewall** (MANDATORY, STONEWALL-001): an approach that isn't converging means CHANGE the approach, not repeat it. Never make Keeno prompt you to check a stuck op, retry, or wait again — that puts him *in* the loop. Budget each attempt (~2-3 min / 2 tries), background long ops and do other useful work, name the wall and route around it, pivot the *mechanism* (the most-different viable path), and surface to Keeno only at a real fork — with options + a recommendation, not "still not working." Keep him ON the loop, not in it. → `~/super-brain/sops/superbrain/superbrain-unblock-iterate-sop.md`
+
 **Load on demand:** before presenting any one-shot or major frontend build for
 review, `~/super-brain/sops/superbrain/superbrain-one-shot-frontend-punchlist-sop.md`
 — scroll/click-through/video/first-load/accessibility/bandwidth checklist, run
