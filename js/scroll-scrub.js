@@ -112,6 +112,14 @@ if (!reduceMotion && sections.length) {
       return canvas.getAttribute(mobileQuery.matches ? "data-frames-mobile" : "data-frames-desktop");
     }
 
+    function fetchFrame(idx) {
+      var img = new Image();
+      img.decoding = "async";
+      img.src = base + "/f_" + pad(idx + 1) + ".jpg";
+      frames[idx] = img;
+      return (img.decode ? img.decode() : Promise.resolve()).catch(function () {});
+    }
+
     function load() {
       var want = activeBase();
       if (!want || base === want) return;
@@ -120,24 +128,37 @@ if (!reduceMotion && sections.length) {
       frames = new Array(count);
       ready = false;
       drawn = null;
-      var pending = [];
-      for (var i = 0; i < count; i++) {
-        (function (idx) {
-          var img = new Image();
-          img.decoding = "async";
-          img.src = base + "/f_" + pad(idx + 1) + ".jpg";
-          frames[idx] = img;
-          pending.push((img.decode ? img.decode() : Promise.resolve()).catch(function () {}));
-        })(i);
+
+      // Perf audit (2026-09-13): every frame used to fire in one
+      // synchronous loop, all 90 (mobile)/180 (desktop) requests at once,
+      // competing with frame 0 — and every other page-critical resource —
+      // for the same connection pool. Frame 0 still fires immediately,
+      // full priority (that's the still that has to paint fast); the
+      // REST defer behind requestIdleCallback so the browser gets a real
+      // chance at first paint before this section's own multi-megabyte
+      // backlog starts. onUpdate already holds frame 0 until `ready`
+      // flips true (see its own comment on why that's correct, not just
+      // convenient), so a slightly later `ready` costs nothing but the
+      // thing this fix exists to give back: bandwidth, during the window
+      // that matters most.
+      var frame0 = fetchFrame(0);
+      frame0.then(function () { if (!ready) paint(0); });
+
+      function loadRest() {
+        if (base !== want) return; // a breakpoint swap superseded this before idle time arrived
+        var pending = [frame0];
+        for (var i = 1; i < count; i++) pending.push(fetchFrame(i));
+        Promise.all(pending).then(function () {
+          if (base !== want) return;
+          ready = true;
+          paint(lastProgress * (count - 1));
+        });
       }
-      (frames[0].decode ? frames[0].decode() : Promise.resolve())
-        .then(function () { if (!ready) paint(0); })
-        .catch(function () {});
-      Promise.all(pending).then(function () {
-        if (base !== want) return;
-        ready = true;
-        paint(lastProgress * (count - 1));
-      });
+      if ("requestIdleCallback" in window) {
+        requestIdleCallback(loadRest, { timeout: 2000 });
+      } else {
+        setTimeout(loadRest, 0); // Safari has no requestIdleCallback — still yields a tick to the critical path
+      }
     }
 
     function sizeCanvas() {
@@ -203,7 +224,30 @@ if (!reduceMotion && sections.length) {
       });
     }
 
-    load();
+    // Perf audit (2026-09-13): load() used to fire unconditionally here —
+    // confirmed live, every .scroll-scrub section on the page fetched its
+    // full frame set (90 mobile/4.2MB, 180 desktop/11MB) the instant the
+    // page loaded, regardless of whether that section was anywhere near
+    // the viewport yet. Gated behind IntersectionObserver so a section
+    // below the fold defers its own multi-megabyte fetch until scroll is
+    // actually approaching it — rootMargin starts the fetch slightly
+    // before it's on screen so there's no visible pop-in once it arrives.
+    // A section already in view on initial load (typically the hero)
+    // fires immediately, same as before — this doesn't slow that case
+    // down, it just stops every OTHER section from competing with it.
+    if ("IntersectionObserver" in window) {
+      var loadObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            load();
+            loadObserver.unobserve(section);
+          }
+        });
+      }, { rootMargin: "200% 0px" });
+      loadObserver.observe(section);
+    } else {
+      load(); // no IO support — fall back to the original eager behavior
+    }
     updateChapters(0);
 
     ScrollTrigger.create({
