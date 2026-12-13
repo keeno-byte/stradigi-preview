@@ -32,26 +32,20 @@
     var targetX = 0, targetY = 0, curX = 0, curY = 0;
     var parallaxRaf = null;
     var CANVAS_SHIFT = 14;
-    var COPY_SHIFT = 7;
     var EASE = 0.06;
+    var parallaxCanvas = pin.querySelector(".ss-canvas");
 
     function parallaxLoop() {
       curX += (targetX - curX) * EASE;
       curY += (targetY - curY) * EASE;
       var settled = Math.abs(targetX - curX) < 0.05 && Math.abs(targetY - curY) < 0.05;
       if (settled) { curX = targetX; curY = targetY; }
-      var active = pin.querySelector(".ss-scene.is-active");
-      if (active) {
-        var canvas = active.querySelector(".ss-canvas");
-        var copy = active.querySelector(".ss-copy");
-        if (canvas) {
-          canvas.style.transform =
-            "scale(1.04) translate(" + (-curX * CANVAS_SHIFT) + "px," + (-curY * CANVAS_SHIFT) + "px)";
-        }
-        if (copy) {
-          copy.style.transform =
-            "translate(" + (curX * COPY_SHIFT) + "px," + (curY * COPY_SHIFT) + "px)";
-        }
+      // v2 has no .ss-scene wrappers: one canvas per pin, and the scrub
+      // engine owns every .ss-copy transform (translateY handoffs), so the
+      // parallax moves the canvas only.
+      if (parallaxCanvas) {
+        parallaxCanvas.style.transform =
+          "scale(1.04) translate(" + (-curX * CANVAS_SHIFT) + "px," + (-curY * CANVAS_SHIFT) + "px)";
       }
       parallaxRaf = settled ? null : requestAnimationFrame(parallaxLoop);
     }

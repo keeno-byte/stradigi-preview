@@ -63,11 +63,12 @@ body {
   font-size: 0.9rem;
 }
 
-/* Inline utility overrides used across pages for small print */
-.fine-print,
-[style*="font-size:0.95rem"],
-[style*="font-size:0.9rem"],
-[style*="font-size:0.85rem"] {
+/* Small print. The [style*="font-size:..."] attribute selectors that used
+ * to live here are gone: P3 migrated every inline style to a class, which
+ * made them dead — and their !important had been silently resizing text,
+ * the root of the 12-13 cascade regressions. Sized rules now live on the
+ * classes themselves in base.css. */
+.fine-print {
   font-size: 1.02rem !important;
   line-height: 1.6;
 }
