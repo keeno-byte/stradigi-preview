@@ -356,10 +356,12 @@ p {
 .section-note {
   margin-top: 1.5rem;
   color: var(--ink-soft);
-  font-size: 0.95rem;
+  /* 1.02rem matches what rendered before the inline-style migration:
+     choreography.css forces small inline-styled text up to 1.02rem */
+  font-size: 1.02rem;
 }
 .section-action { margin-top: 1.5rem; }
-.about-more { margin-top: 1.75rem; }
+.about-more { margin-top: 1.25rem; }
 .mobile-menu .mobile-cta { margin-top: 0.75rem; }
 .cell-start { align-self: flex-start; }
 
@@ -368,7 +370,7 @@ p {
 .footer-grid li:not(:has(a)) { padding-block: 0.4rem; }
 .footer-grid li a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .footer-logo { height: 26px; width: auto; filter: brightness(0) invert(1); }
-.footer-blurb { margin-top: 1rem; color: var(--tint-mid); font-size: 0.95rem; max-width: 34ch; }
+.footer-blurb { margin-top: 1rem; color: var(--tint-mid); font-size: 1.02rem; max-width: 34ch; }
 
 /* Section rhythm */
 section {
