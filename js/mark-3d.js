@@ -28,6 +28,10 @@
   if (!webglAvailable()) return;
 
   var started = false;
+  // Kept current by the observer below for the page's whole life, not
+  // just the first entry: the viewer's loop only runs while this is true.
+  var inView = !("IntersectionObserver" in window);
+  var onViewChange = null;
 
   function start() {
     if (started) return;
@@ -103,11 +107,27 @@
         host.appendChild(renderer.domElement);
         host.classList.add("is-live");
         wire();
-        rafId = requestAnimationFrame(tick);
+        onViewChange = syncLoop;
+        document.addEventListener("visibilitychange", syncLoop);
+        syncLoop();
       },
       undefined,
       function () { /* fallback image stays */ }
     );
+
+    // A full-DPR antialiased scene left spinning off-screen costs GPU and
+    // battery for the rest of the visit, so the loop stops outright while
+    // the section is out of range or the tab is hidden. The idle spin
+    // simply resumes from where it froze.
+    function running() { return inView && !document.hidden; }
+    function syncLoop() {
+      if (running()) {
+        if (rafId === null) rafId = requestAnimationFrame(tick);
+      } else if (rafId !== null) {
+        cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+    }
 
     function tick() {
       if (!dragging) {
@@ -122,7 +142,7 @@
       model.rotation.y += (targetRotY - model.rotation.y) * 0.12;
       model.rotation.x += (targetRotX - model.rotation.x) * 0.12;
       renderer.render(scene, camera);
-      rafId = requestAnimationFrame(tick);
+      rafId = running() ? requestAnimationFrame(tick) : null;
     }
 
     function wire() {
@@ -231,6 +251,10 @@
       window.addEventListener("resize", size);
       window.addEventListener("pagehide", function () {
         if (rafId !== null) cancelAnimationFrame(rafId);
+        rafId = null;
+        // The renderer is disposed below; nothing may restart the loop on it.
+        onViewChange = null;
+        document.removeEventListener("visibilitychange", syncLoop);
         renderer.dispose();
         scene.traverse(function (obj) {
           if (obj.geometry) obj.geometry.dispose();
@@ -251,10 +275,9 @@
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          io.disconnect();
-          start();
-        }
+        inView = entry.isIntersecting;
+        if (inView) start();
+        if (onViewChange) onViewChange();
       });
     }, { rootMargin: "600px" });
     io.observe(host);

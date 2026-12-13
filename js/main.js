@@ -10,6 +10,9 @@
     toggle.addEventListener("click", function () {
       var open = menu.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", String(open));
+      // motion-core.js may have the header translated off-screen; it
+      // listens for this and repaints synchronously, in this same frame.
+      document.dispatchEvent(new CustomEvent("stradigi:menu", { detail: { open: open } }));
     });
   }
 

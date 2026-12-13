@@ -30,7 +30,60 @@ var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 // The real low-end signal is reported memory under 4 GB (Chromium only;
 // Safari leaves deviceMemory undefined, which reads as capable). No
 // WebGL at all is handled separately by webglOK() below.
-var lowTier = navigator.deviceMemory !== undefined && navigator.deviceMemory < 4;
+// Safari/Firefox report no deviceMemory, so that signal alone can never
+// reduce an iPhone 8/SE: the frame probe below measures the real device
+// and steps down live, and the verdict carries for the session so later
+// pages start reduced instead of re-paying the slow first seconds.
+var TIER_KEY = "stradigi-band-tier";
+var lowTier = (navigator.deviceMemory !== undefined && navigator.deviceMemory < 4) ||
+  (function () { try { return sessionStorage.getItem(TIER_KEY) === "low"; } catch (e) { return false; } })();
+
+var tierListeners = [];
+function onLowTier(fn) { if (!lowTier) tierListeners.push(fn); }
+
+function stepDownTier() {
+  if (lowTier) return; // one way only: never back up mid-session
+  lowTier = true;
+  try { sessionStorage.setItem(TIER_KEY, "low"); } catch (e) {}
+  var fns = tierListeners;
+  tierListeners = [];
+  fns.forEach(function (fn) { fn(); });
+}
+
+// Average frame time, not a single frame: a font swap or image decode
+// can spike one frame on any phone. Warmup frames are skipped because
+// first-frame shader compiles say nothing about steady-state cost, each
+// sample is capped so one long task cannot carry the average, and gaps
+// over 250 ms are a backgrounded tab, not a slow frame.
+var PROBE_WARMUP = 15, PROBE_FRAMES = 75, PROBE_SLOW_MS = 22;
+function probeFrames() {
+  var last = 0, seen = 0, sum = 0, n = 0;
+  function tick(ts) {
+    if (lowTier) return;
+    var dt = last ? ts - last : 0;
+    last = ts;
+    if (dt > 0 && dt <= 250 && !document.hidden && ++seen > PROBE_WARMUP) {
+      sum += Math.min(dt, 100);
+      n++;
+    }
+    if (n < PROBE_FRAMES) { requestAnimationFrame(tick); return; }
+    if (sum / n > PROBE_SLOW_MS) stepDownTier();
+  }
+  requestAnimationFrame(tick);
+}
+
+// antialias is fixed at context creation, so reducing means a new
+// renderer on the same scene. The old context is released only once the
+// new one exists: if creation fails, the scene keeps rendering at full.
+function downgradeRenderer(old, mount) {
+  var next;
+  try { next = makeRenderer(mount); } catch (e) { return old; }
+  mount.insertBefore(next.domElement, old.domElement);
+  old.domElement.remove();
+  old.dispose();
+  old.forceContextLoss();
+  return next;
+}
 
 function webglOK() {
   var c = document.createElement("canvas");
@@ -240,6 +293,7 @@ function planeScene(host) {
   camera.lookAt(0, 0, 0);
 
   var renderer = makeRenderer(mount);
+  onLowTier(function () { renderer = downgradeRenderer(renderer, mount); });
 
   scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x1a2233, 1.4));
   var key = new THREE.DirectionalLight(0xffffff, 1.9);
@@ -424,6 +478,7 @@ function craneScene(host) {
   camera.lookAt(window.innerWidth < 640 ? 2.2 : 0.8, 0.2, 0);
 
   var renderer = makeRenderer(mount);
+  onLowTier(function () { renderer = downgradeRenderer(renderer, mount); });
 
   scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x141b28, 1.35));
   var key = new THREE.DirectionalLight(0xffffff, 1.8);
@@ -593,6 +648,7 @@ function conveyorScene(host) {
   camera.lookAt(0, -0.4, 0);
 
   var renderer = makeRenderer(mount);
+  onLowTier(function () { renderer = downgradeRenderer(renderer, mount); });
   scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x141b28, 1.35));
   var key = new THREE.DirectionalLight(0xffffff, 1.7);
   key.position.set(5, 8, 9);
@@ -811,6 +867,7 @@ function truckScene(host) {
   camera.lookAt(0, 0.6, 0);
 
   var renderer = makeRenderer(mount);
+  onLowTier(function () { renderer = downgradeRenderer(renderer, mount); });
   scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x1a2233, 1.4));
   var key = new THREE.DirectionalLight(0xffffff, 1.9);
   key.position.set(6, 9, 8);
@@ -962,24 +1019,36 @@ function mapScene(host) {
   camera.lookAt(0, 0, 0);
 
   var renderer = makeRenderer(mount);
+  onLowTier(function () { renderer = downgradeRenderer(renderer, mount); });
   scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x141b28, 1.3));
 
   // Dotted terrain: a point grid with a slow ripple.
-  var COLS = lowTier ? 46 : 64, ROWS = lowTier ? 26 : 36;
   var W = 13, D = 7.5;
-  var positions = new Float32Array(COLS * ROWS * 3);
-  var idx = 0;
-  for (var r = 0; r < ROWS; r++) for (var c = 0; c < COLS; c++) {
-    positions[idx++] = -W / 2 + (c / (COLS - 1)) * W;
-    positions[idx++] = 0;
-    positions[idx++] = -D / 2 + (r / (ROWS - 1)) * D;
+  function gridGeo() {
+    var COLS = lowTier ? 46 : 64, ROWS = lowTier ? 26 : 36;
+    var positions = new Float32Array(COLS * ROWS * 3);
+    var idx = 0;
+    for (var r = 0; r < ROWS; r++) for (var c = 0; c < COLS; c++) {
+      positions[idx++] = -W / 2 + (c / (COLS - 1)) * W;
+      positions[idx++] = 0;
+      positions[idx++] = -D / 2 + (r / (ROWS - 1)) * D;
+    }
+    var g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.BufferAttribute(positions, 3));
+    return g;
   }
-  var geo = new THREE.BufferGeometry();
-  geo.setAttribute("position", new THREE.BufferAttribute(positions, 3));
+  var geo = gridGeo();
   var pts = new THREE.Points(geo, new THREE.PointsMaterial({
     color: 0x4e8ce8, size: 0.055, transparent: true, opacity: 0.65,
   }));
   scene.add(pts);
+  // The ripple rewrites every point on the CPU each frame, so the grid
+  // is the other half of the reduced tier, not just the renderer.
+  onLowTier(function () {
+    geo.dispose();
+    geo = gridGeo();
+    pts.geometry = geo;
+  });
 
   // Pins: real relative bearings - Pittsburgh NE, Canonsburg (HQ) SW of
   // it, Washington further SW.
@@ -1116,6 +1185,7 @@ if (webglOK()) {
   });
   // New pinned/scrubbed ranges change the page length.
   ScrollTrigger.refresh();
+  if (tierListeners.length) probeFrames();
 } else {
   document.documentElement.classList.add("no-webgl");
 }

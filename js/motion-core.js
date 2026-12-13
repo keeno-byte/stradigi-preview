@@ -267,7 +267,26 @@ if (!prefersReduced && touchUI) {
     var finalText = title ? title.textContent : "";
     var GLYPHS = "#/\\|=+*<>_";
     var HIDE_PX = 120, SHOW_PX = 160;
-    var lastHeader = null, lastTitle = null;
+    // The pin is ~1,600 px with the toggle off-screen, so any deliberate
+    // upward scroll brings the header back. Separate show/hide distances
+    // (hysteresis) so a rubber-band bounce or a thumb wobble at the pin
+    // edges cannot flicker it.
+    var REVEAL_UP_PX = 24, REHIDE_DOWN_PX = 64;
+    var nav = header && header.querySelector(".nav");
+    var lastHeader = null, lastTitle = null, lastInert = null;
+    var lastP = 0, lastS = null, upRun = 0, downRun = 0, revealed = false, easeTimer = 0;
+
+    function setRevealed(on) {
+      if (on === revealed) return;
+      revealed = on;
+      // Direction flips ease; the scroll-bound slide at the pin edges
+      // stays 1:1 with the thumb, so the transition is cleared after.
+      // A timer, not transitionend: a flip that changes nothing on screen
+      // fires no transitionend and would leave the easing stuck on.
+      header.style.transition = "transform 0.22s ease-out";
+      clearTimeout(easeTimer);
+      easeTimer = setTimeout(function () { header.style.transition = ""; }, 260);
+    }
 
     // Same travel rule as js/scroll-scrub.js, so this trigger spans
     // exactly the pinned hero.
@@ -277,16 +296,40 @@ if (!prefersReduced && touchUI) {
         (parseInt(canvas.getAttribute("data-frame-count"), 10) || 60) * 10;
     }
 
-    function paintHeader(p) {
+    // moved: false for refreshes and menu repaints, where a jump in
+    // progress is a relayout or no scroll at all, not the thumb's direction.
+    function paintHeader(p, moved) {
       if (!header) return;
+      lastP = p;
       var t = travel();
       var s = p * t;
+      if (moved && lastS !== null) {
+        var d = s - lastS;
+        if (d < 0) { upRun -= d; downRun = 0; }
+        else if (d > 0) { downRun += d; upRun = 0; }
+        if (!revealed && upRun >= REVEAL_UP_PX) setRevealed(true);
+        else if (revealed && downRun >= REHIDE_DOWN_PX) setRevealed(false);
+      }
+      lastS = s;
       var out = Math.min(1, s / HIDE_PX) * Math.min(1, Math.max(0, t - s) / SHOW_PX);
       // Never hide a menu the visitor just opened.
-      if (menu && menu.classList.contains("is-open")) out = 0;
+      if (revealed || (menu && menu.classList.contains("is-open"))) out = 0;
       var v = out > 0.001 ? "translateY(" + (-out * 100).toFixed(2) + "%)" : "";
       if (v !== lastHeader) { header.style.transform = v; lastHeader = v; }
+      // Off-screen links must not take keyboard focus.
+      var away = out > 0.001;
+      if (nav && away !== lastInert) { nav.toggleAttribute("inert", away); lastInert = away; }
     }
+
+    document.addEventListener("stradigi:menu", function (e) {
+      // Snap, not ease: the visitor is reaching for the menu now. On close
+      // the header stays shown until they scroll down again.
+      if (!header) return;
+      clearTimeout(easeTimer);
+      header.style.transition = "";
+      if (!e.detail.open) { revealed = true; upRun = downRun = 0; }
+      paintHeader(lastP, false);
+    });
 
     function paintTitle(p) {
       if (!title || !finalText) return;
@@ -322,11 +365,11 @@ if (!prefersReduced && touchUI) {
       end: function () { return "+=" + travel(); },
       invalidateOnRefresh: true,
       onUpdate: function (self) {
-        paintHeader(self.progress);
+        paintHeader(self.progress, true);
         paintTitle(self.progress);
       },
       onRefresh: function (self) {
-        paintHeader(self.progress);
+        paintHeader(self.progress, false);
         paintTitle(self.progress);
       },
     });
