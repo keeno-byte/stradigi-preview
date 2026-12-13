@@ -1,0 +1,522 @@
+# "The standard opens": the opening film, modelled, lit and rendered in Blender (FGL P1, Round 0 key section 2.1).
+#   Blender -b --factory-startup --python tools/blender/opening.py -- --mode smoke [--aspect desktop|phone] [--frame 90] [--samples 8] [--out DIR]
+#   Blender -b --factory-startup --python tools/blender/opening.py -- --mode lookdev
+#   Blender -b --factory-startup --python tools/blender/opening.py -- --mode full --aspect desktop|phone [--quality N]
+# The S mark is the shipped GLB, imported untouched. The six-piece ring around it is the only new geometry.
+# Every moving value is a pure function of film time, baked as one key per frame: no physics, no random, no seed to drift,
+# so the same command renders the same frames. Times below are in desktop frames (1..180); the phone film plays the
+# same beats over 90 frames by mapping each phone frame onto that timeline.
+import bpy, math, os, sys, json, time, argparse, tempfile
+from mathutils import Vector, Quaternion
+from bpy_extras.object_utils import world_to_camera_view
+
+REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+MARK_GLB = os.path.join(REPO, "assets", "3d", "stradigi-mark.glb")
+FRAMES = os.path.join(REPO, "assets", "frames")
+
+ASPECTS = {
+    # Desktop: object right, copy left (key O3), so the lens is shifted to push the object right of centre.
+    "desktop": dict(res=(1536, 864), frames=180, out="opening", lens=50, fit="HORIZONTAL", shift=(-0.16, 0.0),
+                    dist=(12.0, 9.8), look_z=0.1, quality=82),
+    # Phone: its own portrait camera (key O4), wide enough for the fanned ring, object lifted into the upper half
+    # so the copy can sit below it. Not a crop of the desktop film.
+    "phone": dict(res=(540, 960), frames=90, out="opening-mobile", lens=50, fit="HORIZONTAL", shift=(0.0, -0.2),
+                  dist=(6.4, 5.5), look_z=-0.05, quality=84),
+}
+LOOKDEV_BEATS = [(1, "rest"), (90, "six-open"), (160, "ring-close")]
+
+# House palette (DESIGN.md): one blue family #0B2A55..#4E8CE8, dark world #0A0E16, green #3FBE73 for growth only.
+def srgb(hexstr, a=1.0):
+    c = [int(hexstr[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    return tuple(x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4 for x in c) + (a,)
+
+BLUE_900, BLUE_700, BLUE_500, BLUE_LIGHT = srgb("#0B2A55"), srgb("#123E7A"), srgb("#1D5FBF"), srgb("#4E8CE8")
+PAPER, GREEN = srgb("#0A0E16"), srgb("#3FBE73")
+
+RING_IN, RING_OUT, RING_DEPTH = 1.08, 1.26, 0.29   # mark half-extents are 0.86 x 0.95, depth 0.293
+FLOOR_Z = -1.30                                     # ring rests 4 cm above the floor: a soft contact shadow, no clipping
+SEAM_DEG = 0.8                                      # hairline seams so the ring reads as six locked pieces at rest
+LIGHT_RING_R, LIGHT_RING_TILT = 1.38, 25.0
+
+
+def ease(x):
+    x = min(1.0, max(0.0, x))
+    return x * x * (3 - 2 * x)
+
+
+def seg(F, f0, f1):
+    return ease((F - f0) / (f1 - f0))
+
+
+# ---------- film timeline: every animated value as a function of desktop frame F ----------
+def piece_open(F, k):
+    # Six: pieces 1..6 unlock one after another (so each catches the key in turn), all open by F113.
+    # Unlimited: they close back together, a touch of reverse stagger, locked by F150.
+    return seg(F, 65 + k * 3.6, 95 + k * 3.6) - seg(F, 126 + (5 - k) * 1.2, 144 + (5 - k) * 1.2)
+
+
+def state(F):
+    return dict(
+        # One: a quarter turn, -45 to +45. Then it settles back to face the camera by the end.
+        yaw=-45 + 90 * seg(F, 1, 52) - 33 * seg(F, 52, 113) - 12 * seg(F, 113, 180),
+        # One: a single light sweep crossing the steel left to right, then it parks out of frame.
+        sweep_x=-7.0 + 14.0 * seg(F, 1, 52),
+        opens=[piece_open(F, k) for k in range(6)],
+        # Unlimited: one light ring draws itself on around the closed ring, then settles to a steady glow.
+        ring_draw=seg(F, 146, 164),
+        ring_glow=10.0 - 4.0 * seg(F, 164, 180),
+        # One green glint on the closed ring, in and out, gone before the last frame so the end is composed.
+        glint=seg(F, 164, 170) - seg(F, 170, 179),
+        dolly=seg(F, 126, 180),
+    )
+
+
+# ---------- scene ----------
+def setp(obj, name, value):
+    # Blender renames settings between releases; report a miss instead of dying so smoke shows what was skipped.
+    try:
+        setattr(obj, name, value)
+    except (AttributeError, TypeError, ValueError) as e:
+        print(f"SKIP {type(obj).__name__}.{name}: {e}")
+
+
+def principled(mat):
+    mat.use_nodes = True
+    return mat.node_tree.nodes["Principled BSDF"]
+
+
+def setin(node, name, value):
+    if name in node.inputs:
+        node.inputs[name].default_value = value
+    else:
+        print(f"SKIP input {node.name}.{name}")
+
+
+def steel_material():
+    m = bpy.data.materials.new("BrushedSteel")
+    p = principled(m)
+    setin(p, "Base Color", (0.58, 0.60, 0.64, 1))
+    setin(p, "Metallic", 1.0)
+    setin(p, "Roughness", 0.24)
+    setin(p, "Anisotropic", 0.65)
+    return m
+
+
+def mark_material(mat, steel):
+    # The GLB's baked atlas is two-tone: deep blue where the glass is, white where the steel rim is. That split
+    # becomes the mask between a coated blue glass shader and brushed steel, so the S keeps its own artwork.
+    nt = mat.node_tree
+    tex = next(n for n in nt.nodes if n.type == "TEX_IMAGE")
+    out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+    glass = nt.nodes["Principled BSDF"]
+    for l in list(glass.inputs["Base Color"].links):
+        nt.links.remove(l)
+    setin(glass, "Base Color", BLUE_700)
+    setin(glass, "Metallic", 0.0)
+    setin(glass, "Roughness", 0.06)
+    setin(glass, "Coat Weight", 1.0)
+    setin(glass, "Coat Roughness", 0.02)
+    setin(glass, "Specular IOR Level", 0.7)
+    sp = steel.node_tree.nodes["Principled BSDF"]
+    metal = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    for name in ("Base Color", "Metallic", "Roughness", "Anisotropic"):
+        setin(metal, name, sp.inputs[name].default_value)
+    sep = nt.nodes.new("ShaderNodeSeparateColor")
+    rng = nt.nodes.new("ShaderNodeMapRange")
+    rng.inputs["From Min"].default_value, rng.inputs["From Max"].default_value = 0.35, 0.65
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(tex.outputs["Color"], sep.inputs["Color"])
+    nt.links.new(sep.outputs[0], rng.inputs["Value"])          # red: ~0 in the blue, ~1 in the white
+    nt.links.new(rng.outputs["Result"], mix.inputs["Fac"])
+    nt.links.new(glass.outputs["BSDF"], mix.inputs[1])
+    nt.links.new(metal.outputs["BSDF"], mix.inputs[2])
+    nt.links.new(mix.outputs["Shader"], out.inputs["Surface"])
+
+
+def emission_material(name, color, strength):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        if n.type != "OUTPUT_MATERIAL":
+            nt.nodes.remove(n)
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = color
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(em.outputs["Emission"], nt.nodes["Material Output"].inputs["Surface"])
+    return m, em
+
+
+def link(obj, parent=None):
+    bpy.context.scene.collection.objects.link(obj)
+    if parent is not None:
+        obj.parent = parent
+    return obj
+
+
+def ring_piece(k, steel, pivot):
+    # Piece k is centred at 90 - 60k degrees: piece1 at the top, then clockwise as the camera sees it.
+    # The mesh is built around the piece's own centre so lift, fan and tilt all happen about that point.
+    mid = math.radians(90 - 60 * k)
+    a0, a1 = mid + math.radians(30 - SEAM_DEG), mid - math.radians(30 - SEAM_DEG)
+    rm = (RING_IN + RING_OUT) / 2
+    centre = Vector((math.cos(mid) * rm, 0, math.sin(mid) * rm))
+    n = 24
+    pts = [a0 + (a1 - a0) * i / n for i in range(n + 1)]
+    verts, faces = [], []
+    for y in (-RING_DEPTH / 2, RING_DEPTH / 2):
+        for r in (RING_OUT, RING_IN):
+            verts += [Vector((math.cos(a) * r, y, math.sin(a) * r)) - centre for a in pts]
+    L = n + 1
+    ring = lambda layer, i: layer * L + i      # layers: 0 front-out, 1 front-in, 2 back-out, 3 back-in
+    for i in range(n):
+        for la, lb in ((0, 1), (3, 2), (2, 0), (1, 3)):   # front, back, outer, inner bands
+            faces.append((ring(la, i), ring(la, i + 1), ring(lb, i + 1), ring(lb, i)))
+    faces.append((ring(0, 0), ring(1, 0), ring(3, 0), ring(2, 0)))
+    faces.append((ring(0, n), ring(2, n), ring(3, n), ring(1, n)))
+    me = bpy.data.meshes.new(f"piece{k + 1}")
+    me.from_pydata([tuple(v) for v in verts], [], faces)
+    me.update()
+    me.validate()
+    for poly in me.polygons:
+        poly.use_smooth = True
+    me.materials.append(steel)
+    o = link(bpy.data.objects.new(f"piece{k + 1}", me), pivot)
+    o.location = centre
+    o.rotation_mode = "QUATERNION"
+    bv = o.modifiers.new("bevel", "BEVEL")
+    bv.width, bv.segments, bv.limit_method = 0.025, 3, "ANGLE"
+    o.modifiers.new("normals", "WEIGHTED_NORMAL")
+    # Label anchor: just outside the outer edge at the piece's middle, on the front face.
+    e = link(bpy.data.objects.new(f"anchor{k + 1}", None))
+    e.parent = o
+    e.location = Vector((math.cos(mid), 0, math.sin(mid))) * (RING_OUT - rm + 0.14) + Vector((0, -RING_DEPTH / 2, 0))
+    e.empty_display_size = 0.1
+    return dict(obj=o, anchor=e, centre=centre, radial=Vector((math.cos(mid), 0, math.sin(mid))),
+                tangent=Vector((-math.sin(mid), 0, math.cos(mid))))
+
+
+def area(name, loc, target, energy, size, color, size_y=None):
+    l = bpy.data.lights.new(name, "AREA")
+    l.energy, l.color = energy, color[:3]
+    if size_y:
+        l.shape, l.size, l.size_y = "RECTANGLE", size, size_y
+    else:
+        l.size = size
+    o = link(bpy.data.objects.new(name, l))
+    o.location = loc
+    o.rotation_euler = (Vector(target) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
+    return o
+
+
+def world(scene):
+    # The camera sees the dark world; reflections see a soft studio dome, so steel reads as steel and not as black.
+    w = bpy.data.worlds.new("World")
+    scene.world = w
+    w.use_nodes = True
+    nt = w.node_tree
+    bg = nt.nodes["Background"]
+    coord = nt.nodes.new("ShaderNodeTexCoord")
+    sepz = nt.nodes.new("ShaderNodeSeparateXYZ")
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].position, ramp.color_ramp.elements[0].color = 0.15, (0.004, 0.006, 0.012, 1)
+    ramp.color_ramp.elements[1].position, ramp.color_ramp.elements[1].color = 0.85, (0.42, 0.44, 0.48, 1)
+    path = nt.nodes.new("ShaderNodeLightPath")
+    mix = nt.nodes.new("ShaderNodeMixRGB")
+    mix.inputs["Color2"].default_value = PAPER
+    nt.links.new(coord.outputs["Generated"], sepz.inputs["Vector"])
+    nt.links.new(sepz.outputs["Z"], ramp.inputs["Fac"])
+    nt.links.new(ramp.outputs["Color"], mix.inputs["Color1"])
+    nt.links.new(path.outputs["Is Camera Ray"], mix.inputs["Fac"])
+    nt.links.new(mix.outputs["Color"], bg.inputs["Color"])
+    bg.inputs["Strength"].default_value = 1.0
+
+
+def floor():
+    me = bpy.data.meshes.new("floor")
+    s = 40
+    me.from_pydata([(-s, -s, 0), (s, -s, 0), (s, s, 0), (-s, s, 0)], [], [(0, 1, 2, 3)])
+    o = link(bpy.data.objects.new("floor", me))
+    o.location.z = FLOOR_Z
+    m = bpy.data.materials.new("Floor")
+    p = principled(m)
+    setin(p, "Base Color", tuple(c * 0.8 for c in PAPER[:3]) + (1,))
+    setin(p, "Roughness", 0.72)
+    setin(p, "Specular IOR Level", 0.2)
+    # Fine fixed-scale grain like the current film's floor. Procedural noise is deterministic.
+    nt = m.node_tree
+    noise = nt.nodes.new("ShaderNodeTexNoise")
+    noise.inputs["Scale"].default_value = 900.0
+    bump = nt.nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.08
+    nt.links.new(noise.outputs["Fac"], bump.inputs["Height"])
+    nt.links.new(bump.outputs["Normal"], p.inputs["Normal"])
+    me.materials.append(m)
+    return o
+
+
+def light_ring(pivot):
+    cu = bpy.data.curves.new("light_ring", "CURVE")
+    cu.dimensions = "3D"
+    cu.bevel_depth, cu.bevel_resolution = 0.009, 4
+    sp = cu.splines.new("POLY")
+    n = 160
+    sp.points.add(n)   # open curve, n+1 points, so the bevel factor can draw it on from the top
+    for i in range(n + 1):
+        a = math.radians(90 - 360 * i / n)
+        sp.points[i].co = (math.cos(a) * LIGHT_RING_R, 0, math.sin(a) * LIGHT_RING_R, 1)
+    o = link(bpy.data.objects.new("light_ring", cu), pivot)
+    o.rotation_euler = (math.radians(LIGHT_RING_TILT), 0, 0)
+    mat, em = emission_material("LightRing", (0.55, 0.72, 1.0, 1), 10.0)   # #4E8CE8 family, pushed toward white
+    cu.materials.append(mat)
+    for prop in ("visible_shadow",):
+        setp(o, prop, False)
+    return o, em
+
+
+def glint(pivot):
+    # One small four-point star on the ring's upper right: two thin crossed spikes and a core.
+    mat, em = emission_material("GreenGlint", GREEN, 18.0)
+    root = link(bpy.data.objects.new("glint", None), pivot)
+    a = math.radians(48)
+    root.location = (math.cos(a) * RING_OUT, -RING_DEPTH / 2 - 0.02, math.sin(a) * RING_OUT)
+    for name, scale in (("core", (0.025, 0.025, 0.025)), ("spike_h", (0.16, 0.004, 0.004)), ("spike_v", (0.004, 0.004, 0.16))):
+        me = bpy.data.meshes.new(name)
+        bm_verts, bm_faces = icosphere()
+        me.from_pydata(bm_verts, [], bm_faces)
+        me.materials.append(mat)
+        o = link(bpy.data.objects.new(f"glint_{name}", me), root)
+        o.scale = scale
+        setp(o, "visible_shadow", False)
+    return root
+
+
+def icosphere():
+    t = (1 + 5 ** 0.5) / 2
+    v = [(-1, t, 0), (1, t, 0), (-1, -t, 0), (1, -t, 0), (0, -1, t), (0, 1, t), (0, -1, -t), (0, 1, -t),
+         (t, 0, -1), (t, 0, 1), (-t, 0, -1), (-t, 0, 1)]
+    nrm = (1 + t * t) ** 0.5
+    v = [(x / nrm, y / nrm, z / nrm) for x, y, z in v]
+    f = [(0, 11, 5), (0, 5, 1), (0, 1, 7), (0, 7, 10), (0, 10, 11), (1, 5, 9), (5, 11, 4), (11, 10, 2), (10, 7, 6),
+         (7, 1, 8), (3, 9, 4), (3, 4, 2), (3, 2, 6), (3, 6, 8), (3, 8, 9), (4, 9, 5), (2, 4, 11), (6, 2, 10),
+         (8, 6, 7), (9, 8, 1)]
+    return v, f
+
+
+def build(aspect):
+    bpy.ops.wm.read_factory_settings(use_empty=True)
+    scene = bpy.context.scene
+    cfg = ASPECTS[aspect]
+    world(scene)
+    floor()
+    steel = steel_material()
+
+    pivot = link(bpy.data.objects.new("pivot", None))   # mark + ring turn together about the vertical axis
+    bpy.ops.import_scene.gltf(filepath=MARK_GLB)
+    mark = bpy.data.objects["Mesh_0"]
+    mark.parent = pivot
+    mark_material(mark.data.materials[0], steel)
+
+    pieces = [ring_piece(k, steel, pivot) for k in range(6)]
+    ring_obj, ring_em = light_ring(pivot)
+    glint_root = glint(pivot)
+
+    # Lighting: a cool-white key upper left, a blue rim from behind, a soft top light for the floor pool and the
+    # contact shadow, two low blue side washes for the floor horizon the current film has, and the sweep strip.
+    area("key", (-4.5, -5.0, 4.0), (0, 0, 0), 950, 3.0, (1.0, 0.98, 0.95))
+    area("rim", (3.5, 4.5, 3.0), (0, 0, 0), 260, 3.0, BLUE_LIGHT)
+    top = area("top", (0, -0.6, 5.5), (0, 0, FLOOR_Z), 260, 4.5, (0.85, 0.9, 1.0))
+    setp(top.data, "use_shadow_jitter", True)
+    for side in (-1, 1):
+        wash = area("wash_l" if side < 0 else "wash_r", (9.0 * side, 2.0, -0.6), (0, 2.0, FLOOR_Z), 450, 6.0, BLUE_500)
+        wash.data.specular_factor = 0.0   # floor light only: a blue reflection would turn the steel blue
+    sweep = area("sweep", (-7.0, -3.5, 1.4), (0, 0, 0), 450, 0.35, (1, 1, 1), size_y=5.0)
+
+    cam_data = bpy.data.cameras.new("camera")
+    cam_data.lens, cam_data.sensor_fit, cam_data.sensor_width = cfg["lens"], cfg["fit"], 36
+    cam_data.shift_x, cam_data.shift_y = cfg["shift"]
+    cam = link(bpy.data.objects.new("camera", cam_data))
+    scene.camera = cam
+
+    r = scene.render
+    r.engine = "BLENDER_EEVEE"
+    r.resolution_x, r.resolution_y = cfg["res"]
+    r.resolution_percentage = 100
+    r.film_transparent = False
+    r.image_settings.file_format = "JPEG"
+    r.image_settings.color_mode = "RGB"
+    r.image_settings.quality = cfg["quality"]
+    r.use_file_extension = True
+    # Blender writes date, time and render time into each file's metadata; off, so identical frames are identical bytes.
+    for stamp in ("use_stamp_date", "use_stamp_time", "use_stamp_render_time", "use_stamp_memory", "use_stamp_hostname"):
+        setp(r, stamp, False)
+    scene.frame_start, scene.frame_end = 1, cfg["frames"]
+    setp(scene.view_settings, "view_transform", "AgX")
+    setp(scene.view_settings, "look", "AgX - Medium High Contrast")
+    ee = scene.eevee
+    setp(ee, "use_raytracing", True)
+    setp(ee, "ray_tracing_method", "SCREEN")
+    setp(ee, "use_shadows", True)
+    setp(ee, "shadow_ray_count", 2)
+    setp(ee, "shadow_step_count", 8)
+    setp(ee, "use_fast_gi", True)
+    glare(scene)
+
+    rig = dict(scene=scene, cfg=cfg, pivot=pivot, pieces=pieces, ring=ring_obj, ring_em=ring_em,
+               glint=glint_root, sweep=sweep, cam=cam)
+    bake(rig)
+    return rig
+
+
+def glare(scene):
+    # A light fog glow so the light ring blooms the way it does in the current film. Threshold is high so only
+    # emissive light glows, never the steel or the glass.
+    try:
+        tree = bpy.data.node_groups.new("Compositor", "CompositorNodeTree")
+        scene.compositing_node_group = tree
+        tree.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
+        rl = tree.nodes.new("CompositorNodeRLayers")
+        gl = tree.nodes.new("CompositorNodeGlare")
+        out = tree.nodes.new("NodeGroupOutput")
+        for name, val in (("Type", "Fog Glow"), ("Quality", "High"), ("Threshold", 3.0), ("Strength", 0.6), ("Size", 0.4)):
+            if name in gl.inputs:
+                gl.inputs[name].default_value = val
+            else:
+                print(f"SKIP glare input {name}")
+        tree.links.new(rl.outputs["Image"], gl.inputs["Image"])
+        tree.links.new(gl.outputs["Image"], out.inputs[0])
+        print("GLARE on")
+    except Exception as e:   # noqa: BLE001 - the film still renders without bloom; smoke prints why
+        print(f"SKIP glare: {e}")
+
+
+def film_F(rig, f):
+    n = rig["cfg"]["frames"]
+    return 1 + (f - 1) * 179 / (n - 1)
+
+
+def apply(rig, F):
+    s = state(F)
+    cfg = rig["cfg"]
+    rig["pivot"].rotation_euler = (0, 0, math.radians(s["yaw"]))
+    rig["sweep"].location.x = s["sweep_x"]
+    for p, a in zip(rig["pieces"], s["opens"]):
+        # Lift: out along its own radius, up, and toward camera; then tilt about its tangent so its face swings
+        # through the key light. The bottom pieces' net drop stays above the floor (radial 0.30 < lift 0.32).
+        p["obj"].location = p["centre"] + p["radial"] * (0.30 * a) + Vector((0, -0.25 * a, 0.32 * a))
+        p["obj"].rotation_quaternion = Quaternion(p["tangent"], math.radians(26) * a)
+    rig["ring"].data.bevel_factor_end = s["ring_draw"]
+    rig["ring_em"].inputs["Strength"].default_value = s["ring_glow"]
+    g = max(s["glint"], 0.0)
+    rig["glint"].scale = (g, g, g)
+    rig["glint"].hide_render = g < 1e-4
+    d0, d1 = cfg["dist"]
+    d = d0 + (d1 - d0) * s["dolly"]
+    el = math.radians(8)
+    look = Vector((0, 0, cfg["look_z"]))
+    rig["cam"].location = look + Vector((0, -math.cos(el) * d, math.sin(el) * d))
+    rig["cam"].rotation_euler = (look - rig["cam"].location).to_track_quat("-Z", "Y").to_euler()
+
+
+def bake(rig):
+    # One key per frame on every moving value, so the saved .blend scrubs exactly like the rendered film.
+    for f in range(1, rig["cfg"]["frames"] + 1):
+        apply(rig, film_F(rig, f))
+        rig["pivot"].keyframe_insert("rotation_euler", frame=f)
+        rig["sweep"].keyframe_insert("location", frame=f)
+        for p in rig["pieces"]:
+            p["obj"].keyframe_insert("location", frame=f)
+            p["obj"].keyframe_insert("rotation_quaternion", frame=f)
+        rig["ring"].data.keyframe_insert("bevel_factor_end", frame=f)
+        rig["ring_em"].inputs["Strength"].keyframe_insert("default_value", frame=f)
+        rig["glint"].keyframe_insert("scale", frame=f)
+        rig["glint"].keyframe_insert("hide_render", frame=f)
+        rig["cam"].keyframe_insert("location", frame=f)
+        rig["cam"].keyframe_insert("rotation_euler", frame=f)
+
+
+def anchors(rig):
+    # Screen position of each piece's label anchor, normalised 0..1 with the origin at the TOP-left (CSS order).
+    scene, cam = rig["scene"], rig["cam"]
+    out = {f"piece{k + 1}": [] for k in range(6)}
+    for f in range(1, rig["cfg"]["frames"] + 1):
+        scene.frame_set(f)
+        for k, p in enumerate(rig["pieces"]):
+            v = world_to_camera_view(scene, cam, p["anchor"].matrix_world.translation)
+            out[f"piece{k + 1}"].append([round(v.x, 4), round(1 - v.y, 4)])
+    return out
+
+
+def render_still(scene, path):
+    scene.render.filepath = path
+    bpy.ops.render.render(write_still=True)
+
+
+def main():
+    argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
+    ap = argparse.ArgumentParser(prog="opening.py")
+    ap.add_argument("--mode", choices=("smoke", "lookdev", "full"), required=True)
+    ap.add_argument("--aspect", choices=tuple(ASPECTS), default="desktop")
+    ap.add_argument("--frame", type=int, default=90, help="smoke only: desktop-timeline frame 1..180")
+    ap.add_argument("--samples", type=int, default=8, help="smoke only")
+    ap.add_argument("--quality", type=int, help="JPEG quality override, to tune against the byte budget")
+    ap.add_argument("--out", help="smoke only: output folder (default: system temp)")
+    a = ap.parse_args(argv)
+    t0 = time.time()
+
+    if a.mode == "smoke":
+        rig = build(a.aspect)
+        scene = rig["scene"]
+        scene.render.resolution_percentage = 25
+        scene.eevee.taa_render_samples = a.samples
+        f = max(1, min(rig["cfg"]["frames"], round(1 + (a.frame - 1) * (rig["cfg"]["frames"] - 1) / 179)))
+        scene.frame_set(f)
+        print("OBJECTS", sorted(o.name for o in scene.objects))
+        out = a.out or os.path.join(tempfile.gettempdir(), "stradigi-opening-smoke")
+        os.makedirs(out, exist_ok=True)
+        t1 = time.time()
+        render_still(scene, os.path.join(out, f"smoke-{a.aspect}-f{a.frame:03d}.jpg"))
+        print(f"SMOKE_DONE setup={t1 - t0:.1f}s render={time.time() - t1:.1f}s "
+              f"res={scene.render.resolution_x * 25 // 100}x{scene.render.resolution_y * 25 // 100} "
+              f"samples={a.samples} out={out}")
+        return
+
+    aspects = list(ASPECTS) if a.mode == "lookdev" else [a.aspect]
+    for asp in aspects:
+        rig = build(asp)
+        scene = rig["scene"]
+        scene.eevee.taa_render_samples = 64
+        if a.quality:
+            scene.render.image_settings.quality = a.quality
+        n = rig["cfg"]["frames"]
+        if a.mode == "lookdev":
+            out = os.path.join(FRAMES, "opening-lookdev", asp)
+            os.makedirs(out, exist_ok=True)
+            for F, name in LOOKDEV_BEATS:
+                f = round(1 + (F - 1) * (n - 1) / 179)
+                scene.frame_set(f)
+                t1 = time.time()
+                render_still(scene, os.path.join(out, f"f{F:03d}-{name}.jpg"))
+                print(f"LOOKDEV {asp} F{F} (frame {f}) {time.time() - t1:.1f}s")
+            continue
+
+        # full: anchors first (seconds, no render), then the .blend, then the frame set.
+        path = os.path.join(FRAMES, "opening-anchors.json")
+        merged = {}
+        if os.path.exists(path):
+            with open(path) as fh:
+                merged = json.load(fh)
+        merged[asp] = anchors(rig)
+        with open(path, "w") as fh:
+            json.dump(merged, fh, separators=(",", ":"))
+        bpy.ops.wm.save_as_mainfile(filepath=os.path.join(REPO, "tools", "blender", f"opening-{asp}.blend"))
+        out = os.path.join(FRAMES, rig["cfg"]["out"])
+        os.makedirs(out, exist_ok=True)
+        scene.render.filepath = os.path.join(out, "f_###")
+        t1 = time.time()
+        bpy.ops.render.render(animation=True)
+        print(f"FULL_DONE {asp} frames={n} {time.time() - t1:.1f}s ({(time.time() - t1) / n:.2f}s/frame) out={out}")
+    print(f"TOTAL {time.time() - t0:.1f}s")
+
+
+main()
