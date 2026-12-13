@@ -54,7 +54,7 @@
 :focus-visible {
   outline: 2px solid var(--blue-500);
   outline-offset: 2px;
-  border-radius: 2px;
+  border-radius: var(--radius-sm);
 }
 
 html {
@@ -283,7 +283,7 @@ p {
 }
 
 .site-footer a {
-  color: #dbe6f7;
+  color: var(--tint-hi);
   text-decoration: none;
 }
 
@@ -308,7 +308,7 @@ p {
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #a9c0e3;
+  color: var(--tint-mid);
   margin-bottom: 0.75rem;
 }
 
@@ -325,7 +325,7 @@ p {
   padding-top: 1.5rem;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
   font-size: 0.85rem;
-  color: #a9c0e3;
+  color: var(--tint-mid);
 }
 
 /* Scroll-reveal, opt-in only. Content is visible by default (no-JS, JS-slow,
@@ -348,6 +348,27 @@ p {
     transform: none;
   }
 }
+
+/* Section ground used by alternating sections (was inline style=). */
+.section-dim { background: var(--paper-dim); }
+
+/* Small print under a section's cards (was inline style=). */
+.section-note {
+  margin-top: 1.5rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.section-action { margin-top: 1.5rem; }
+.about-more { margin-top: 1.75rem; }
+.mobile-menu .mobile-cta { margin-top: 0.75rem; }
+.cell-start { align-self: flex-start; }
+
+/* Footer: tap targets are 44px tall, the column stays quiet. */
+.footer-grid ul { gap: 0; }
+.footer-grid li:not(:has(a)) { padding-block: 0.4rem; }
+.footer-grid li a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.footer-logo { height: 26px; width: auto; filter: brightness(0) invert(1); }
+.footer-blurb { margin-top: 1rem; color: var(--tint-mid); font-size: 0.95rem; max-width: 34ch; }
 
 /* Section rhythm */
 section {
@@ -375,13 +396,13 @@ section {
 }
 
 .section-head h2 {
-  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-size: var(--fs-h2);
 }
 
 .section-head p {
   margin-top: 0.85rem;
   color: var(--ink-soft);
-  font-size: 1.1rem;
+  font-size: var(--fs-lead);
 }
 
 .avatar-chip {
@@ -397,6 +418,11 @@ section {
   font-weight: 700;
   flex-shrink: 0;
 }
+
+/* Chip fills live here, not in style= attributes. */
+.avatar-chip--blue-500 { background: var(--blue-500); }
+.avatar-chip--blue-700 { background: var(--blue-700); }
+.avatar-chip--green { background: var(--green-600); }
 
 .spotlight-quote {
   margin: 0 0 2.5rem;
@@ -480,7 +506,7 @@ section {
   margin-bottom: 0.6rem;
   padding: 0.18rem 0.55rem;
   border: 1px solid rgba(224, 167, 46, 0.55);
-  border-radius: 3px;
+  border-radius: var(--radius-sm);
   background: rgba(224, 167, 46, 0.1);
   color: #f0c66a;                 /* 9.4:1 on the card ground */
   font-family: var(--font-body);

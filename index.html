@@ -11,10 +11,10 @@
 <link rel="icon" href="assets/favicon/favicon.ico" sizes="any" />
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/android-chrome-192x192.png" />
-<link rel="stylesheet" href="css/base.css?v=20261213a" />
-<link rel="stylesheet" href="css/scroll-scrub.css?v=20261213a" />
-<link rel="stylesheet" href="css/interactive.css?v=20261213a" />
-<link rel="stylesheet" href="css/choreography.css?v=20261213a" />
+<link rel="stylesheet" href="css/base.css?v=20261213b" />
+<link rel="stylesheet" href="css/scroll-scrub.css?v=20261213b" />
+<link rel="stylesheet" href="css/interactive.css?v=20261213b" />
+<link rel="stylesheet" href="css/choreography.css?v=20261213b" />
 <link rel="stylesheet" href="css/bands.css?v=20261213a" />
 <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
 <style>
@@ -25,15 +25,15 @@
     color: #fff;
   }
   .manifesto h2 {
-    font-size: clamp(1.75rem, 4.5vw, 3rem);
+    font-size: var(--fs-h2);
     max-width: 20ch;
     line-height: 1.15;
   }
   .manifesto p {
     margin-top: 1.5rem;
-    color: #c6cad4;
+    color: var(--tint-mid);
     max-width: 46ch;
-    font-size: 1.05rem;
+    font-size: var(--fs-lead);
   }
 
   .vertical-grid {
@@ -62,12 +62,12 @@
     padding: 1.25rem 1.5rem 1.5rem;
   }
   .vertical-card h3 {
-    font-size: 1.05rem;
+    font-size: var(--fs-h3);
   }
   .vertical-card p {
     margin-top: 0.4rem;
     color: var(--ink-soft);
-    font-size: 0.95rem;
+    font-size: var(--fs-body);
   }
 
   .steps {
@@ -83,23 +83,19 @@
   .step {
     padding-top: 1.1rem;
   }
-  /* Impeccable audit (2026-09-10), P3: a solid border across the full card
-     width is the classic AI-generated "side-tab" accent tell, and the
-     "Step N" label already carries the sequence signal on its own — this
-     replaces the full-width bar with a short underline sized to the label
-     itself, keeping the same brand blue without the card-spanning stripe. */
+  /* Step label: one quiet treatment, plain blue numeral with no rule.
+     (Earlier a short underline sat under it; the three steps now read
+     as one calm row instead of three separately ruled items.) */
   .step .num {
     font-family: var(--font-display);
     font-size: 0.85rem;
     color: var(--blue-500);
     font-weight: 700;
     display: inline-block;
-    padding-bottom: 0.5rem;
-    border-bottom: 2px solid var(--blue-500);
   }
   .step h3 {
     margin-top: 0.5rem;
-    font-size: 1.15rem;
+    font-size: var(--fs-h3);
   }
   .step p {
     margin-top: 0.5rem;
@@ -121,7 +117,7 @@
       grid-row: span 2;
     }
     .bento .cell-wide {
-      grid-column: span 2;
+      grid-column: span 4;
     }
   }
   .cell {
@@ -138,8 +134,8 @@
     color: #fff;
     justify-content: space-between;
   }
-  .cell.cell-lg h3 { color: #fff; font-size: 1.4rem; }
-  .cell.cell-lg p { color: #c6d3e8; }
+  .cell.cell-lg h3 { color: #fff; font-size: var(--fs-h3-feature); }
+  .cell.cell-lg p { color: var(--tint-mid); }
   .cell.cell-accent {
     background: var(--green-100);
   }
@@ -148,8 +144,8 @@
     background: var(--paper-dim);
     border: 1px solid var(--line);
   }
-  .cell h3 { font-size: 1.05rem; }
-  .cell p { color: var(--ink-soft); font-size: 0.95rem; }
+  .cell h3 { font-size: var(--fs-h3); }
+  .cell p { color: var(--ink-soft); font-size: var(--fs-body); }
   .cell:hover { box-shadow: var(--shadow-md); }
 
   .split-cta {
@@ -167,10 +163,15 @@
     padding: 2.25rem;
     color: #fff;
   }
-  .split-panel.blue { background: var(--blue-700); }
-  .split-panel.green { background: var(--green-600); }
-  .split-panel h3 { color: #fff; font-size: 1.4rem; }
-  .split-panel p { margin-top: 0.6rem; color: rgba(255,255,255,0.85); }
+  /* .green = the one primary ask (book a session), solid brand blue;
+     .blue = the quiet alternative (call), outlined. Class names predate
+     the palette rule that green is for growth signals only. */
+  .split-panel.green { background: var(--blue-700); }
+  .split-panel.blue { background: var(--paper); border: 1px solid var(--line); }
+  .split-panel.blue .btn { background: transparent; color: var(--ink); border-color: var(--line); }
+  .split-panel .btn { min-height: 2.75rem; }
+  .split-panel h3 { color: #fff; font-size: var(--fs-h3); }
+  .split-panel p { margin-top: 0.6rem; color: var(--tint-hi); }
   /* Fixed dark ink, not var(--ink): these buttons sit on a white fill
      regardless of theme, and the dark-first flip made var(--ink) white. */
   .split-panel .btn { margin-top: 1.25rem; background: #fff; color: #0b1220; }
@@ -223,7 +224,7 @@
     padding: 1.75rem;
     background: var(--paper);
   }
-  .price-card h3 { font-size: 1.1rem; }
+  .price-card h3 { font-size: var(--fs-h3); }
   .price-card .amount {
     margin-top: 0.75rem;
     font-family: var(--font-display);
@@ -231,7 +232,7 @@
   }
   .price-card .amount s { color: var(--ink-soft); font-size: 1rem; margin-right: 0.4rem; }
   .price-card .amount small { font-size: 0.9rem; color: var(--ink-soft); font-family: var(--font-body); }
-  .price-card p.desc { margin-top: 0.75rem; color: var(--ink-soft); font-size: 0.95rem; }
+  .price-card p.desc { margin-top: 0.75rem; color: var(--ink-soft); font-size: var(--fs-body); }
 
   .photo-placeholder {
     border: 1px dashed var(--line);
@@ -329,7 +330,7 @@
       <a href="about.html">About</a>
       <a href="blog/index.html">Blog</a>
       <a href="contact.html">Contact</a>
-      <a class="btn btn-primary" style="margin-top:0.75rem;" href="contact.html">Book a free session</a>
+      <a class="btn btn-primary mobile-cta" href="contact.html">Book a free session</a>
     </div>
   </header>
 
@@ -499,7 +500,7 @@
       </div>
     </section>
 
-    <section id="systems" style="background:var(--paper-dim);">
+    <section id="systems" class="section-dim">
       <div class="container">
         <div class="section-head">
           <h2 class="cx-words">The Stradigi Success System™</h2>
@@ -511,7 +512,7 @@
               <h3>Growth Mentorship™</h3>
               <p>Real-world guidance and accountability to grow strategically. Two to three free mentoring sessions, then a personalized growth roadmap.</p>
             </div>
-            <span class="btn btn-secondary" style="align-self:flex-start;">Start here →</span>
+            <span class="btn btn-secondary cell-start">Start here →</span>
           </a>
           <a class="cell cell-accent" href="systems/smart-automation.html">
             <h3>Smart Automation™</h3>
@@ -550,12 +551,12 @@
           <p class="eyebrow">Built by an operator</p>
           <h2 class="cx-words">Built by an entrepreneur who's been there</h2>
           <p>I started Stradigi because I know exactly what it feels like to be trapped in your own business, too busy keeping it alive to actually make it grow. I've built, scaled, and sold companies, and now my focus is helping local small business owners find the same freedom, structure, and clarity that changed my path. Stradigi is more than consulting. It's mentorship and systems that actually work in the real world.</p>
-          <p style="margin-top:1.75rem;"><a class="btn btn-secondary" href="about.html">More about Jason →</a></p>
+          <p class="about-more"><a class="btn btn-secondary" href="about.html">More about Jason →</a></p>
         </div>
       </div>
     </section>
 
-    <section class="trust-spotlight" style="background:var(--paper-dim);">
+    <section class="trust-spotlight section-dim">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Trusted by real local businesses</p>
@@ -570,19 +571,19 @@
           <blockquote class="spotlight-quote cx-right">
             <p>&ldquo;Jason helped us double our enrollment and finally structure the business so I could focus on teaching again.&rdquo;</p>
             <cite>
-              <span class="avatar-chip" style="background:var(--blue-500);" aria-hidden="true">NM</span>
+              <span class="avatar-chip avatar-chip--blue-500" aria-hidden="true">NM</span>
               Noah McCracken, Excel Martial Arts
             </cite>
           </blockquote>
         </div>
         <div class="testimonial-row cx-stagger">
           <div class="quote-card">
-            <span class="avatar-chip" style="background:var(--green-600);" aria-hidden="true">MR</span>
+            <span class="avatar-chip avatar-chip--green" aria-hidden="true">MR</span>
             <blockquote>"With Stradigi's systems, I run my chiropractic practice more efficiently than ever. I have time for my patients and my family."</blockquote>
             <cite>Dr. Marcus Robinson, Robinson Chiropractic</cite>
           </div>
           <div class="quote-card">
-            <span class="avatar-chip" style="background:var(--blue-700);" aria-hidden="true">LA</span>
+            <span class="avatar-chip avatar-chip--blue-700" aria-hidden="true">LA</span>
             <blockquote>"Jason showed us how to track our jobs, manage cash flow, and plan for growth. I finally feel like I'm leading my business instead of chasing it."</blockquote>
             <cite>Linda Ahrens, Smart Contractors Inc.</cite>
           </div>
@@ -613,15 +614,15 @@
             <p class="desc">Plus, plus sites, funnels, websites, stores.</p>
           </div>
         </div>
-        <p style="margin-top:1.5rem; color:var(--ink-soft); font-size:0.95rem;">AI-Voice Agent and AI-Chat Agent add-ons available at $97/mo each, usage rates may apply. Done-for-you services (mentoring, marketing, bookkeeping, IT) are quoted per business, call for pricing.</p>
-        <p style="margin-top:1.5rem;"><a class="btn btn-secondary" href="pricing.html">Full pricing details →</a></p>
+        <p class="section-note">AI-Voice Agent and AI-Chat Agent add-ons available at $97/mo each, usage rates may apply. Done-for-you services (mentoring, marketing, bookkeeping, IT) are quoted per business, call for pricing.</p>
+        <p class="section-action"><a class="btn btn-secondary" href="pricing.html">Full pricing details →</a></p>
       </div>
     </section>
 
     <section class="mark3d-band" aria-label="The Stradigi mark, interactive">
       <div class="container mark3d-grid">
         <div class="mark3d-copy cx-left">
-          <p class="eyebrow" style="color:#8fb6ec;">The mark</p>
+          <p class="eyebrow mark3d-eyebrow">The mark</p>
           <h2>One Standard. Six Systems. Unlimited Growth.</h2>
           <p>The same mark that opened this page, now in your hands.</p>
           <p class="mark3d-hint" aria-hidden="true">Drag to spin</p>
@@ -634,7 +635,7 @@
       </div>
     </section>
 
-    <section id="contact" style="background:var(--paper-dim);">
+    <section id="contact" class="section-dim">
       <div class="container">
         <div class="split-cta cx-stagger">
           <div class="split-panel green">
@@ -655,8 +656,8 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <img src="assets/logo/stradigi-logo.png" alt="Stradigi" style="height:26px; filter:brightness(0) invert(1);" />
-        <p style="margin-top:1rem; color:#c6d3e8; font-size:0.95rem; max-width:34ch;">Helping small business owners across Canonsburg, Washington County, and Pittsburgh simplify growth, automate operations, and work on their business instead of in it.</p>
+        <img class="footer-logo" src="assets/logo/stradigi-logo.png" alt="Stradigi" />
+        <p class="footer-blurb">Helping small business owners across Canonsburg, Washington County, and Pittsburgh simplify growth, automate operations, and work on their business instead of in it.</p>
       </div>
       <div>
         <h3>Systems</h3>
@@ -700,6 +701,6 @@
   <script src="js/mark-3d.js?v=20261213a"></script>
   <script src="js/choreography.js?v=20261213a"></script>
   <script type="module" src="js/motion-core.js?v=20261213a"></script>
-  <script type="module" src="js/motion-bands.js?v=20261213a"></script>
+  <script type="module" src="js/motion-bands.js?v=20261213b"></script>
 </body>
 </html>

@@ -12,12 +12,12 @@
 
 /* ---------- Readability: type floor for an older audience -------- */
 body {
-  font-size: 1.0625rem;
+  font-size: var(--fs-body);
   line-height: 1.65;
 }
 
 .section-head p {
-  font-size: 1.2rem;
+  font-size: var(--fs-lead);
   line-height: 1.6;
 }
 
@@ -31,7 +31,7 @@ body {
 .mark3d-copy > p,
 .bio-body p,
 .ss-body {
-  font-size: 1.08rem;
+  font-size: var(--fs-body);
   line-height: 1.62;
 }
 
@@ -49,7 +49,7 @@ body {
 .vertical-card h3,
 .post-card h3,
 .addon-card h3 {
-  font-size: 1.18rem;
+  font-size: var(--fs-h3);
 }
 
 .eyebrow,
@@ -171,7 +171,7 @@ body {
 }
 
 .cx-band h2 {
-  font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+  font-size: var(--fs-h2);
   max-width: 20ch;
 }
 
@@ -179,7 +179,7 @@ body {
   margin-top: 1rem;
   color: var(--ink-soft);
   max-width: 46ch;
-  font-size: 1.12rem;
+  font-size: var(--fs-lead);
 }
 
 /* Small viewports get a slightly larger, looser body.
@@ -192,7 +192,7 @@ body {
  * bad one. */
 @media (max-width: 767px) {
   .cx-band p {
-    font-size: 1.2rem;
+    font-size: var(--fs-lead);
     line-height: 1.62;
     max-width: 34ch;
   }
@@ -331,7 +331,7 @@ main {
 .page-veil__line span:first-child { animation-delay: 0.22s; }
 
 .page-veil__line span:last-child {
-  color: #8fb6ec;
+  color: var(--tint-lo);
   animation-delay: 0.46s;
 }
 

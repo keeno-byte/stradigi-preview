@@ -129,6 +129,39 @@ var RELAY_LEGS = [
   { page: "contact", label: "Arrived", href: "contact.html" },
 ];
 
+/* Runs `draw` every frame only while `host` is within 600px of the viewport
+ * and the tab is visible. Every band scene used to render on its own forever,
+ * so five WebGL contexts burned GPU while offscreen (same flaw fixed for the
+ * mark in mark-3d.js). One frame is drawn up front so a scene never starts
+ * blank, and scrub-driven place() calls still land when it resumes. Returns a
+ * stop() for pagehide. Without IntersectionObserver it degrades to the old
+ * always-on loop rather than never rendering. */
+function loopWhenVisible(host, draw) {
+  var id = null;
+  var inView = !("IntersectionObserver" in window);
+  var stopped = false;
+  function tick() { id = requestAnimationFrame(tick); draw(); }
+  function sync() {
+    var run = !stopped && inView && !document.hidden;
+    if (run && id === null) id = requestAnimationFrame(tick);
+    else if (!run && id !== null) { cancelAnimationFrame(id); id = null; }
+  }
+  if (!inView) {
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { inView = e.isIntersecting; });
+      sync();
+    }, { rootMargin: "600px" }).observe(host);
+  }
+  document.addEventListener("visibilitychange", sync);
+  draw();
+  sync();
+  return function stop() {
+    stopped = true;
+    document.removeEventListener("visibilitychange", sync);
+    sync();
+  };
+}
+
 function relayState() {
   try { return JSON.parse(localStorage.getItem(RELAY_KEY)) || []; }
   catch (e) { return []; }
@@ -335,12 +368,7 @@ function planeScene(host) {
     plane.rotation.z = Math.atan2(dy, 1) * 2.1;
   }
 
-  var frame = 0;
-  function render() {
-    frame = requestAnimationFrame(render);
-    renderer.render(scene, camera);
-  }
-  render();
+  var stopLoop = loopWhenVisible(host, function () { renderer.render(scene, camera); });
 
   if (reduced) {
     place(0.55);
@@ -369,7 +397,7 @@ function planeScene(host) {
   }
   window.addEventListener("resize", onResize);
   window.addEventListener("pagehide", function () {
-    cancelAnimationFrame(frame);
+    stopLoop();
     disposeScene(scene, renderer);
   }, { once: true });
 }
@@ -574,12 +602,7 @@ function craneScene(host) {
     if (p > 0.97) relayComplete(1);
   }
 
-  var frame = 0;
-  function render() {
-    frame = requestAnimationFrame(render);
-    renderer.render(scene, camera);
-  }
-  render();
+  var stopLoop = loopWhenVisible(host, function () { renderer.render(scene, camera); });
 
   if (reduced || !pinEl) {
     apply(1);
@@ -624,7 +647,7 @@ function craneScene(host) {
   }
   window.addEventListener("resize", onResize);
   window.addEventListener("pagehide", function () {
-    cancelAnimationFrame(frame);
+    stopLoop();
     disposeScene(scene, renderer);
   }, { once: true });
 }
@@ -735,9 +758,7 @@ function conveyorScene(host) {
     if (t > 0.55) relayComplete(2);
   }
 
-  var frame = 0;
-  function render() { frame = requestAnimationFrame(render); renderer.render(scene, camera); }
-  render();
+  var stopLoop = loopWhenVisible(host, function () { renderer.render(scene, camera); });
 
   if (reduced) {
     place(0.35);
@@ -759,7 +780,7 @@ function conveyorScene(host) {
   }
   window.addEventListener("resize", onResize);
   window.addEventListener("pagehide", function () {
-    cancelAnimationFrame(frame); disposeScene(scene, renderer);
+    stopLoop(); disposeScene(scene, renderer);
   }, { once: true });
 }
 
@@ -972,9 +993,7 @@ function truckScene(host) {
     cableG.position.set(0, 3.1 - cLen / 2, 0);
   }
 
-  var frame = 0;
-  function render() { frame = requestAnimationFrame(render); renderer.render(scene, camera); }
-  render();
+  var stopLoop = loopWhenVisible(host, function () { renderer.render(scene, camera); });
 
   if (reduced) {
     place(0.5);
@@ -996,7 +1015,7 @@ function truckScene(host) {
   }
   window.addEventListener("resize", onResize);
   window.addEventListener("pagehide", function () {
-    cancelAnimationFrame(frame); disposeScene(scene, renderer);
+    stopLoop(); disposeScene(scene, renderer);
   }, { once: true });
 }
 
@@ -1132,9 +1151,7 @@ function mapScene(host) {
   }
 
   var clock = 0;
-  var frame = 0;
-  function render() {
-    frame = requestAnimationFrame(render);
+  function draw() {
     clock += 0.016;
     if (!reduced) {
       var pos = geo.attributes.position;
@@ -1153,7 +1170,7 @@ function mapScene(host) {
     projectLabels();
     renderer.render(scene, camera);
   }
-  render();
+  var stopLoop = loopWhenVisible(host, draw);
 
   function onResize() {
     var a = mount.clientWidth / mount.clientHeight;
@@ -1163,7 +1180,7 @@ function mapScene(host) {
   }
   window.addEventListener("resize", onResize);
   window.addEventListener("pagehide", function () {
-    cancelAnimationFrame(frame); disposeScene(scene, renderer);
+    stopLoop(); disposeScene(scene, renderer);
   }, { once: true });
 }
 

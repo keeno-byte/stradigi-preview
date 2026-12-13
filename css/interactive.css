@@ -109,8 +109,10 @@
   }
 }
 
+.mark3d-copy .mark3d-eyebrow { color: var(--tint-lo); }
+
 .mark3d-copy h2 {
-  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-size: var(--fs-h2);
   color: #fff;
   margin-top: 0.6rem;
   max-width: 18ch;
@@ -118,7 +120,7 @@
 
 .mark3d-copy > p {
   margin-top: 1rem;
-  color: #c6d3e8;
+  color: var(--tint-mid);
   max-width: 42ch;
 }
 
@@ -127,7 +129,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #8fb6ec;
+  color: var(--tint-lo);
 }
 
 .mark3d-stage {
