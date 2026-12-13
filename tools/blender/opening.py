@@ -101,6 +101,34 @@ def setin(node, name, value):
         print(f"SKIP input {node.name}.{name}")
 
 
+def brushed(nt, bsdf):
+    # Round 3 (blind pick): flat roughness read as "spotless chrome" next to the current film's brushed, worn
+    # metal. Streaked roughness (noise stretched hard along one axis) plus a faint mottled base colour. Object
+    # coordinates keep it deterministic frame to frame; EEVEE has no pointiness, so wear lives in these two.
+    co = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (2.0, 90.0, 2.0)
+    nt.links.new(co.outputs["Object"], mp.inputs["Vector"])
+    streak = nt.nodes.new("ShaderNodeTexNoise")
+    streak.inputs["Scale"].default_value = 1.0
+    streak.inputs["Detail"].default_value = 6.0
+    nt.links.new(mp.outputs["Vector"], streak.inputs["Vector"])
+    rough = nt.nodes.new("ShaderNodeMapRange")
+    rough.inputs["To Min"].default_value, rough.inputs["To Max"].default_value = 0.16, 0.38
+    nt.links.new(streak.outputs["Fac"], rough.inputs["Value"])
+    nt.links.new(rough.outputs["Result"], bsdf.inputs["Roughness"])
+    mottle = nt.nodes.new("ShaderNodeTexNoise")
+    mottle.inputs["Scale"].default_value = 7.0
+    mottle.inputs["Detail"].default_value = 4.0
+    nt.links.new(co.outputs["Object"], mottle.inputs["Vector"])
+    tint = nt.nodes.new("ShaderNodeMix")
+    tint.data_type = "RGBA"
+    tint.inputs[6].default_value = (0.52, 0.54, 0.58, 1)
+    tint.inputs[7].default_value = (0.63, 0.65, 0.69, 1)
+    nt.links.new(mottle.outputs["Fac"], tint.inputs["Factor"])
+    nt.links.new(tint.outputs[2], bsdf.inputs["Base Color"])
+
+
 def steel_material():
     m = bpy.data.materials.new("BrushedSteel")
     p = principled(m)
@@ -108,6 +136,7 @@ def steel_material():
     setin(p, "Metallic", 1.0)
     setin(p, "Roughness", 0.24)
     setin(p, "Anisotropic", 0.65)
+    brushed(m.node_tree, p)
     return m
 
 
@@ -140,6 +169,7 @@ def mark_material(mat, steel):
     nt.links.new(glass.outputs["BSDF"], mix.inputs[1])
     nt.links.new(metal.outputs["BSDF"], mix.inputs[2])
     nt.links.new(mix.outputs["Shader"], out.inputs["Surface"])
+    brushed(nt, metal)   # the S rim is the same steel; links override the copied flat defaults
 
 
 def emission_material(name, color, strength):
@@ -256,9 +286,20 @@ def floor():
     noise = nt.nodes.new("ShaderNodeTexNoise")
     noise.inputs["Scale"].default_value = 900.0
     bump = nt.nodes.new("ShaderNodeBump")
-    bump.inputs["Strength"].default_value = 0.08
+    bump.inputs["Strength"].default_value = 0.16
     nt.links.new(noise.outputs["Fac"], bump.inputs["Height"])
     nt.links.new(bump.outputs["Normal"], p.inputs["Normal"])
+    # Round 3 (blind pick): the fine bump alone still read as a "smooth gradient floor". A mid-scale mottle
+    # breaks the gradient in colour and roughness, like the set floor in the current film.
+    mottle = nt.nodes.new("ShaderNodeTexNoise")
+    mottle.inputs["Scale"].default_value = 16.0
+    mottle.inputs["Detail"].default_value = 8.0
+    tint = nt.nodes.new("ShaderNodeMix")
+    tint.data_type = "RGBA"
+    tint.inputs[6].default_value = tuple(c * 0.68 for c in PAPER[:3]) + (1,)
+    tint.inputs[7].default_value = tuple(c * 0.90 for c in PAPER[:3]) + (1,)
+    nt.links.new(mottle.outputs["Fac"], tint.inputs["Factor"])
+    nt.links.new(tint.outputs[2], p.inputs["Base Color"])
     # Distance from the spot under the mark drives two things. Roughness: a studio floor reflects sharply where the
     # steel nearly touches it and blurs with distance, which is what makes the pieces read as photographed.
     # Falloff: the plane's far edge met the dark world as a hard line a third of the way down every camera, so the
@@ -277,7 +318,19 @@ def floor():
     rough.inputs["From Min"].default_value, rough.inputs["From Max"].default_value = 0.6, 5.0
     rough.inputs["To Min"].default_value, rough.inputs["To Max"].default_value = 0.30, 0.72
     nt.links.new(dist.outputs["Value"], rough.inputs["Value"])
-    nt.links.new(rough.outputs["Result"], p.inputs["Roughness"])
+    sub = nt.nodes.new("ShaderNodeMath")
+    sub.operation = "SUBTRACT"
+    sub.inputs[1].default_value = 0.5
+    mul = nt.nodes.new("ShaderNodeMath")
+    mul.operation = "MULTIPLY"
+    mul.inputs[1].default_value = 0.16
+    add = nt.nodes.new("ShaderNodeMath")
+    add.operation = "ADD"
+    nt.links.new(mottle.outputs["Fac"], sub.inputs[0])
+    nt.links.new(sub.outputs["Value"], mul.inputs[0])
+    nt.links.new(rough.outputs["Result"], add.inputs[0])
+    nt.links.new(mul.outputs["Value"], add.inputs[1])
+    nt.links.new(add.outputs["Value"], p.inputs["Roughness"])
     fade = nt.nodes.new("ShaderNodeMapRange")
     fade.interpolation_type = "SMOOTHSTEP"
     fade.inputs["From Min"].default_value, fade.inputs["From Max"].default_value = FLOOR_FADE
