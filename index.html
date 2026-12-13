@@ -13,6 +13,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/android-chrome-192x192.png" />
 <link rel="stylesheet" href="css/base.css?v=20261213b" />
 <link rel="stylesheet" href="css/scroll-scrub.css?v=20261213b" />
+<link rel="stylesheet" href="css/opening.css?v=20261213b" />
 <link rel="stylesheet" href="css/interactive.css?v=20261213b" />
 <link rel="stylesheet" href="css/choreography.css?v=20261213b" />
 <link rel="stylesheet" href="css/bands.css?v=20261213a" />
@@ -366,6 +367,8 @@
               <span>Productivity Powerhouse&trade;</span>
             </div>
           </div>
+          <!-- Six system names as live text, filled by js/opening-labels.js once the canvas has data-anchors (tools/blender/SWITCH.md). -->
+          <ul class="opening-labels" aria-label="The six systems" hidden></ul>
           <div class="ss-copy" data-from="0.70" data-to="1">
             <p class="ss-kicker">Unlimited growth</p>
             <h2 class="ss-title">One Standard. Six Systems. Unlimited Growth.</h2>
@@ -696,7 +699,8 @@
   <script src="js/main.js?v=20261213a"></script>
   <script src="js/ambience.js?v=20261213a"></script>
   <script src="js/odometer.js?v=20261213a"></script>
-  <script type="module" src="js/scroll-scrub.js?v=20261213a"></script>
+  <script type="module" src="js/scroll-scrub.js?v=20261213b"></script>
+  <script src="js/opening-labels.js?v=20261213b"></script>
   <script src="js/interactive.js?v=20261213a"></script>
   <script src="js/mark-3d.js?v=20261213a"></script>
   <script src="js/choreography.js?v=20261213a"></script>

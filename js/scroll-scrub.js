@@ -199,6 +199,9 @@ if (!reduceMotion && sections.length) {
       cover(a, 1);
       if (b) cover(b, frac);
       drawn = key;
+      // Announce the frame actually on screen (not raw scroll progress) so
+      // overlays like js/opening-labels.js never run ahead of a loading film.
+      canvas.dispatchEvent(new CustomEvent("ss:paint", { detail: { pos: lower + (b ? frac : 0), count: count } }));
     }
 
     // Chapters hand off sequentially with a short beat of pure image

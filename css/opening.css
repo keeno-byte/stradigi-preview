@@ -1,0 +1,133 @@
+/* Opening film labels — the six system names as live text (js/opening-labels.js).
+ *
+ * Inert until the hero canvas has data-anchors: the list ships with the hidden
+ * attribute and JS only lifts it once the anchor file has loaded.
+ *
+ * Same type as .ss-tags (body face, --tint-hi on the dark ground) so the names
+ * read as the same set wherever they appear. Radius 12 per DESIGN.md (one
+ * radius scale), not the pill the tags use: these are placed cards, not chips.
+ * The near-opaque navy plate is what holds 4.5:1 over any part of the render,
+ * including the bright key-light pass, so contrast never depends on the frame. */
+
+.opening-labels {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  pointer-events: none;
+}
+
+.opening-labels[hidden] {
+  display: none;
+}
+
+/* The labels carry the six names once they are live; keeping the tag row too
+ * would print every name twice in the same beat. */
+.has-opening-labels .ss-tags {
+  display: none;
+}
+
+.opening-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid rgba(78, 140, 232, 0.45);
+  border-radius: var(--radius);
+  background: rgba(11, 18, 32, 0.84);
+  color: var(--tint-hi);
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  opacity: 0;
+  user-select: text;
+  -webkit-user-select: text;
+  will-change: transform, opacity;
+}
+
+/* JS writes the anchor point into `transform`; the side offset lives in the
+ * separate `translate` property so the two compose instead of overwriting. */
+.opening-label[data-side="right"] { translate: 10px -50%; }
+.opening-label[data-side="left"] { translate: calc(-100% - 10px) -50%; }
+.opening-label[data-side="top"] { translate: -50% calc(-100% - 10px); }
+.opening-label[data-side="bottom"] { translate: -50% 10px; }
+
+/* Phone: no tracking. A fixed two-by-three set under the object (the phone
+ * camera keeps the object in the upper half), each cell lit as its piece lifts. */
+@media (max-width: 767px) {
+  .opening-labels {
+    inset: auto 1rem auto 1rem;
+    top: 50%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    opacity: 0;
+  }
+
+  .opening-labels[hidden] {
+    display: none;
+  }
+
+  .opening-label {
+    position: static;
+    translate: none;
+    padding: 0.55rem 0.7rem;
+    font-size: 0.875rem;
+    white-space: normal;
+    opacity: 1;
+    color: var(--tint-lo);
+    border-color: rgba(255, 255, 255, 0.16);
+    background: rgba(11, 18, 32, 0.84);
+    transition: color 0.25s var(--ease), border-color 0.25s var(--ease), background-color 0.25s var(--ease);
+  }
+
+  .opening-label.is-lit {
+    color: #fafaf8;
+    border-color: var(--blue-500);
+    background: var(--blue-900);
+  }
+}
+
+/* Reduced motion: scroll-scrub never runs, so nothing paints and nothing moves.
+ * Every label sits lit in reading flow with the poster and copy. */
+@media (prefers-reduced-motion: reduce) {
+  .opening-labels {
+    position: relative;
+    inset: auto;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+    gap: 0.5rem;
+    padding: 0 1.25rem 2rem;
+    max-width: 620px;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+
+  .opening-labels[hidden] {
+    display: none;
+  }
+
+  .opening-label {
+    position: static;
+    translate: none;
+    transform: none !important;
+    white-space: normal;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    color: #fafaf8;
+    border-color: var(--blue-500);
+    background: var(--blue-900);
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) and (min-width: 640px) {
+  .opening-labels {
+    padding: 0 3rem 2rem;
+  }
+}
