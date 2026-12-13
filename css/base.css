@@ -44,6 +44,19 @@
   box-sizing: border-box;
 }
 
+/* Impeccable audit (2026-09-10), P3: no custom :focus-visible existed
+   anywhere on the site — not broken (browser default outlines were never
+   suppressed), just unstyled, so a keyboard user got whatever ring the
+   browser felt like drawing rather than something that reads as this
+   site's own. Brand blue, offset so it never gets clipped by a rounded
+   card/button edge, :focus-visible only so a mouse click never shows a
+   ring a keyboard tab would still get. */
+:focus-visible {
+  outline: 2px solid var(--blue-500);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;

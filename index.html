@@ -11,7 +11,7 @@
 <link rel="icon" href="assets/favicon/favicon.ico" sizes="any" />
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/android-chrome-192x192.png" />
-<link rel="stylesheet" href="css/base.css?v=20260913a" />
+<link rel="stylesheet" href="css/base.css?v=20260913b" />
 <link rel="stylesheet" href="css/scroll-scrub.css?v=20260808b" />
 <link rel="stylesheet" href="css/interactive.css" />
 <link rel="stylesheet" href="css/choreography.css?v=20260808b" />
@@ -81,14 +81,21 @@
     }
   }
   .step {
-    border-top: 3px solid var(--blue-500);
     padding-top: 1.1rem;
   }
+  /* Impeccable audit (2026-09-10), P3: a solid border across the full card
+     width is the classic AI-generated "side-tab" accent tell, and the
+     "Step N" label already carries the sequence signal on its own — this
+     replaces the full-width bar with a short underline sized to the label
+     itself, keeping the same brand blue without the card-spanning stripe. */
   .step .num {
     font-family: var(--font-display);
     font-size: 0.85rem;
     color: var(--blue-500);
     font-weight: 700;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--blue-500);
   }
   .step h3 {
     margin-top: 0.5rem;
