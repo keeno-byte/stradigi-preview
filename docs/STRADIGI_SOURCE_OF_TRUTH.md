@@ -97,6 +97,12 @@ All six are trademarked and must be reproduced **exactly**, ™ included
 `[VERIFIED 2026-08-06 from /service/*]`. The deliverable lists below are verbatim
 from their own pages — this closes what was previously the largest content gap.
 
+**The Stradigi Success System™** — the umbrella name for the six systems as a
+set. `[VERIFIED 2026-12-13 from the client's own site: an H2 on the services
+page, captured at references/client-existing/wp-extract/page_3343.txt:137,
+followed by "Six Systems That Simplify and Scale Your Business"]`. Usable as the
+collective heading; the six individual names above stay exact.
+
 **Growth Mentorship™** — *Real-world guidance and accountability to grow strategically.*
 Two to three free mentoring sessions · full business health assessment ·
 personalized growth roadmap · ongoing mentorship and accountability sessions
