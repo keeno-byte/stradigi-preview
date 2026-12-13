@@ -26,9 +26,15 @@
 /* Scroll distance per section is now set in JS via data-travel
  * (~10px of scroll per frame), not by track height. */
 
+/* svh, not vh: on iOS Safari 100vh is the LARGE viewport (toolbar
+ * collapsed), and dvh changes every frame while the toolbar animates,
+ * which re-sizes the canvas mid-scrub. svh never changes with the
+ * toolbar, so the pinned frame holds still while it slides. 100vh stays
+ * first as the fallback for browsers without the unit. */
 .ss-pin {
   position: relative;
   height: 100vh;
+  height: 100svh;
   overflow: hidden;
 }
 

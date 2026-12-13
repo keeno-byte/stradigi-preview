@@ -127,16 +127,54 @@
 
     function wire() {
       var el = renderer.domElement;
+      // Touch intent lock. A finger landing on the mark is usually on its
+      // way down the page, so a touch does NOT grab on pointerdown the way
+      // a mouse does. It waits for INTENT_PX of travel: mostly sideways
+      // and it becomes a spin; mostly vertical and this handler lets go
+      // for the rest of the gesture, so the browser's pan-y (see
+      // css/interactive.css) scrolls the page untouched.
+      var INTENT_PX = 8;
+      var touchPending = false, touchStartX = 0, touchStartY = 0;
 
-      el.addEventListener("pointerdown", function (e) {
+      function grab(e) {
         dragging = true;
         velY = 0;
         lastX = e.clientX;
         lastY = e.clientY;
         el.setPointerCapture(e.pointerId);
         host.classList.add("is-grabbing");
+      }
+
+      el.addEventListener("pointerdown", function (e) {
+        if (e.pointerType === "touch") {
+          touchPending = true;
+          touchStartX = e.clientX;
+          touchStartY = e.clientY;
+          return;
+        }
+        grab(e);
       });
       el.addEventListener("pointermove", function (e) {
+        if (touchPending) {
+          var ix = Math.abs(e.clientX - touchStartX);
+          var iy = Math.abs(e.clientY - touchStartY);
+          if (ix < INTENT_PX && iy < INTENT_PX) return;
+          touchPending = false;
+          if (ix <= iy) return; // vertical: the page owns this gesture
+          grab(e);
+          return;
+        }
+        if (dragging && e.pointerType === "touch") {
+          // A thumb spin is a spin: the sideways component turns the
+          // mark, any vertical wobble in the same stroke is ignored so
+          // the object never pitches under a horizontal swipe.
+          var tdx = e.clientX - lastX;
+          lastX = e.clientX;
+          lastY = e.clientY;
+          targetRotY += tdx * 0.008;
+          velY = tdx * 0.008;
+          return;
+        }
         if (dragging) {
           var dx = e.clientX - lastX;
           var dy = e.clientY - lastY;
@@ -153,16 +191,42 @@
         }
       });
       function endDrag() {
+        touchPending = false;
         dragging = false;
         host.classList.remove("is-grabbing");
       }
       el.addEventListener("pointerup", endDrag);
       el.addEventListener("pointercancel", endDrag);
-      el.addEventListener("pointerenter", function () { pointerInside = true; });
-      el.addEventListener("pointerleave", function () {
+      // Hover is a mouse idea: a touch fires enter/leave around every tap,
+      // and pointerInside pauses the idle spin. Touch never sets it, so
+      // the mark keeps turning between thumbs.
+      el.addEventListener("pointerenter", function (e) {
+        if (e.pointerType !== "touch") pointerInside = true;
+      });
+      el.addEventListener("pointerleave", function (e) {
+        if (e.pointerType === "touch") return;
         pointerInside = false;
         targetRotX = 0;
       });
+
+      // Phone stand-in for the desktop hover tilt: the mark pitches with
+      // its position on screen (looked at from below as it enters, level
+      // at mid-screen, from above as it leaves). Position-bound, so the
+      // same scroll offset always shows the same tilt.
+      if (window.matchMedia("(hover: none) and (pointer: coarse)").matches) {
+        var tiltQueued = false;
+        var scrollTilt = function () {
+          tiltQueued = false;
+          var rect = host.getBoundingClientRect();
+          var vh = window.innerHeight || 1;
+          var n = ((rect.top + rect.height / 2) / vh) * 2 - 1; // -1 top .. 1 bottom
+          targetRotX = Math.max(-1, Math.min(1, n)) * 0.18;
+        };
+        window.addEventListener("scroll", function () {
+          if (!tiltQueued) { tiltQueued = true; requestAnimationFrame(scrollTilt); }
+        }, { passive: true });
+        scrollTilt();
+      }
 
       window.addEventListener("resize", size);
       window.addEventListener("pagehide", function () {

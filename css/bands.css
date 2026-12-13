@@ -349,6 +349,18 @@ a.relay-chip:hover {
   .band3d--crane .relay-chip { top: auto; bottom: 0.9rem; }
 }
 
+/* Touch: the chip is a link, so it gets a full 44 px thumb target and a
+ * pressed state in place of the hover it cannot have. Height comes from
+ * min-height, not padding, so the visible type size is unchanged. */
+@media (hover: none) and (pointer: coarse) {
+  .relay-chip { min-height: 44px; }
+  a.relay-chip:active {
+    border-color: var(--blue-500);
+    color: var(--ink);
+    background: color-mix(in srgb, var(--paper) 96%, transparent);
+  }
+}
+
 /* Ambient layer (js/ambience.js): motes + aurora in dark sections. */
 .ambient {
   position: relative;

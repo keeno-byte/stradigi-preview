@@ -267,6 +267,22 @@ main {
   }
 }
 
+/* Touch: the photo push-in is scrubbed by GSAP on `transform`, so the
+ * 0.7 s transform transition above only drags it behind the thumb; drop
+ * it here so the image sits where the scroll says. The hover zoom's
+ * phone equivalent is a press: the individual `scale` property composes
+ * with GSAP's transform instead of fighting it. !important because
+ * GSAP writes an inline `scale: none` when it first parses the element
+ * (CSSPlugin _parseTransform), and inline beats the stylesheet. */
+@media (hover: none) and (pointer: coarse) {
+  .vertical-card .card-media img {
+    transition: scale 0.25s var(--ease);
+  }
+  .vertical-card:active .card-media img {
+    scale: 1.06 !important;
+  }
+}
+
 /* ---------- Load-in: set the scene ------------------------------- */
 /* A short curtain over the first paint so the hero arrives composed
  * instead of assembling in front of the visitor. Removed by

@@ -276,7 +276,16 @@ if (!reduceMotion && sections.length) {
     });
   });
 
+  // Refresh on a WIDTH change only. iOS Safari fires "resize" every time
+  // the toolbar collapses or expands (innerHeight changes, width does
+  // not); refreshing then re-measured every pin mid-scroll and the hero
+  // jumped. ScrollTrigger's own ignoreMobileResize already skips those
+  // height-only events; this listener used to bypass it. Desktop window
+  // resizes still change width, so they still refresh exactly as before.
+  var lastWidth = window.innerWidth;
   window.addEventListener("resize", function () {
+    if (window.innerWidth === lastWidth) return;
+    lastWidth = window.innerWidth;
     ScrollTrigger.refresh();
   });
 }

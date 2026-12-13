@@ -1,6 +1,11 @@
 (function () {
   var toggle = document.querySelector(".nav-toggle");
   var menu = document.querySelector(".mobile-menu");
+  // iOS Safari only paints :active styles once a touchstart listener is
+  // registered; without this the pressed states in css/base.css never
+  // show on an iPhone. Passive and empty: it never touches scrolling.
+  document.addEventListener("touchstart", function () {}, { passive: true });
+
   if (toggle && menu) {
     toggle.addEventListener("click", function () {
       var open = menu.classList.toggle("is-open");

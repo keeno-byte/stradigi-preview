@@ -51,6 +51,44 @@
   }
 }
 
+/* Touch: the same spotlight, lit by js/interactive.js as each card
+ * crosses mid-screen (spot-on + --spot-x/--spot-y), since a thumb
+ * produces scroll, not hover. No :hover selector here on purpose: iOS
+ * applies a sticky :hover after a tap, which would leave a glow stuck. */
+@media (hover: none) and (pointer: coarse) {
+  .spotlight {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .spotlight::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.35s var(--ease);
+    background: radial-gradient(
+      220px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      rgba(29, 95, 191, 0.16),
+      transparent 70%
+    );
+  }
+
+  .spotlight.spot-on::after {
+    opacity: 1;
+  }
+
+  .cell-lg.spotlight::after,
+  .split-panel.spotlight::after {
+    background: radial-gradient(
+      260px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      rgba(143, 182, 236, 0.2),
+      transparent 70%
+    );
+  }
+}
+
 /* --- 3D mark band (closing brand moment) ------------------------- */
 .mark3d-band {
   background: var(--blue-900);

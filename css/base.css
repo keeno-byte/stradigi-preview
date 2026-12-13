@@ -489,3 +489,40 @@ section {
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
+
+/* Pressed states for touch (EFFECTS.md M25).
+ *
+ * Every hover above is invisible to a thumb, so each tap target gets an
+ * :active state that answers the press instead. Gated to touch devices
+ * so desktop hover/press behaviour is exactly as before. iOS Safari only
+ * applies :active when a touchstart listener exists; js/main.js adds a
+ * passive no-op one for exactly that reason. */
+@media (hover: none) and (pointer: coarse) {
+  a, button {
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn:active {
+    transform: translateY(1px) scale(0.98);
+  }
+  .btn-primary:active {
+    box-shadow: var(--shadow-md);
+    filter: brightness(1.08);
+  }
+  .btn-secondary:active {
+    border-color: var(--blue-500);
+  }
+  .nav-toggle:active {
+    border-color: var(--blue-500);
+    background: color-mix(in srgb, var(--blue-500) 10%, transparent);
+  }
+  .nav-logo:active,
+  .mobile-menu a:active,
+  .site-footer a:active {
+    opacity: 0.7;
+  }
+  /* The systems cells carry no border; the press mirrors their desktop
+   * hover depth plus a hairline of brand blue. */
+  .bento a.cell:active {
+    box-shadow: var(--shadow-md), inset 0 0 0 1px var(--blue-500);
+  }
+}

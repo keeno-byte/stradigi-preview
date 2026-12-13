@@ -23,7 +23,14 @@ import { ScrollTrigger } from "../assets/vendor/ScrollTrigger.js";
 gsap.registerPlugin(ScrollTrigger);
 
 var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-var lowTier = (navigator.hardwareConcurrency || 4) <= 4 || window.innerWidth < 900;
+// Capability, never width. The old rule (`<= 4 cores || width < 900`)
+// put every phone on the half-size, no-antialias scene: a narrow screen
+// is not a weak GPU, and WebKit clamps hardwareConcurrency for
+// fingerprinting, so a core count says little about an iPhone either.
+// The real low-end signal is reported memory under 4 GB (Chromium only;
+// Safari leaves deviceMemory undefined, which reads as capable). No
+// WebGL at all is handled separately by webglOK() below.
+var lowTier = navigator.deviceMemory !== undefined && navigator.deviceMemory < 4;
 
 function webglOK() {
   var c = document.createElement("canvas");
