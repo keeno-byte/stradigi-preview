@@ -127,6 +127,12 @@ def brushed(nt, bsdf):
     tint.inputs[7].default_value = (0.63, 0.65, 0.69, 1)
     nt.links.new(mottle.outputs["Fac"], tint.inputs["Factor"])
     nt.links.new(tint.outputs[2], bsdf.inputs["Base Color"])
+    # Round 4 (blind pick): "perfect bevels" was a named tell. A faint bump off the same mottle breaks the
+    # bevel highlight line and the mirror-flat faces without reading as damage.
+    dent = nt.nodes.new("ShaderNodeBump")
+    dent.inputs["Strength"].default_value = 0.04
+    nt.links.new(mottle.outputs["Fac"], dent.inputs["Height"])
+    nt.links.new(dent.outputs["Normal"], bsdf.inputs["Normal"])
 
 
 def steel_material():
@@ -151,10 +157,20 @@ def mark_material(mat, steel):
         nt.links.remove(l)
     setin(glass, "Base Color", BLUE_700)
     setin(glass, "Metallic", 0.0)
-    setin(glass, "Roughness", 0.06)
-    setin(glass, "Coat Weight", 1.0)
-    setin(glass, "Coat Roughness", 0.02)
+    setin(glass, "Coat Weight", 0.55)
+    setin(glass, "Coat Roughness", 0.08)
     setin(glass, "Specular IOR Level", 0.7)
+    # Round 4 (blind pick): the flawless coat read as "bright saturated enamel". Real coated glass has
+    # micro-waviness: the roughness breathes 0.05-0.15 instead of sitting at a constant 0.06.
+    gco = nt.nodes.new("ShaderNodeTexCoord")
+    gn = nt.nodes.new("ShaderNodeTexNoise")
+    gn.inputs["Scale"].default_value = 11.0
+    gn.inputs["Detail"].default_value = 5.0
+    nt.links.new(gco.outputs["Object"], gn.inputs["Vector"])
+    gr = nt.nodes.new("ShaderNodeMapRange")
+    gr.inputs["To Min"].default_value, gr.inputs["To Max"].default_value = 0.05, 0.15
+    nt.links.new(gn.outputs["Fac"], gr.inputs["Value"])
+    nt.links.new(gr.outputs["Result"], glass.inputs["Roughness"])
     sp = steel.node_tree.nodes["Principled BSDF"]
     metal = nt.nodes.new("ShaderNodeBsdfPrincipled")
     for name in ("Base Color", "Metallic", "Roughness", "Anisotropic"):
@@ -289,6 +305,15 @@ def floor():
     bump.inputs["Strength"].default_value = 0.16
     nt.links.new(noise.outputs["Fac"], bump.inputs["Height"])
     nt.links.new(bump.outputs["Normal"], p.inputs["Normal"])
+    # Round 4 (blind pick): grain + mottle still read "smooth" because the surface is geometrically flat. A
+    # low-frequency swell under the fine bump makes the light pool break up the way a worn set floor does.
+    swell = nt.nodes.new("ShaderNodeTexNoise")
+    swell.inputs["Scale"].default_value = 2.5
+    swell.inputs["Detail"].default_value = 3.0
+    lowb = nt.nodes.new("ShaderNodeBump")
+    lowb.inputs["Strength"].default_value = 0.12
+    nt.links.new(swell.outputs["Fac"], lowb.inputs["Height"])
+    nt.links.new(lowb.outputs["Normal"], bump.inputs["Normal"])
     # Round 3 (blind pick): the fine bump alone still read as a "smooth gradient floor". A mid-scale mottle
     # breaks the gradient in colour and roughness, like the set floor in the current film.
     mottle = nt.nodes.new("ShaderNodeTexNoise")
@@ -296,7 +321,7 @@ def floor():
     mottle.inputs["Detail"].default_value = 8.0
     tint = nt.nodes.new("ShaderNodeMix")
     tint.data_type = "RGBA"
-    tint.inputs[6].default_value = tuple(c * 0.68 for c in PAPER[:3]) + (1,)
+    tint.inputs[6].default_value = tuple(c * 0.58 for c in PAPER[:3]) + (1,)
     tint.inputs[7].default_value = tuple(c * 0.90 for c in PAPER[:3]) + (1,)
     nt.links.new(mottle.outputs["Fac"], tint.inputs["Factor"])
     nt.links.new(tint.outputs[2], p.inputs["Base Color"])
@@ -446,6 +471,11 @@ def build(aspect):
     cam_data.shift_x, cam_data.shift_y = cfg["shift"]
     cam = link(bpy.data.objects.new("camera", cam_data))
     scene.camera = cam
+    # Round 4 (blind pick): a real camera has a focal plane. Focus rides the pivot so the ring stays sharp
+    # while pieces lifting toward the lens soften, which is what "shot on camera" looks like.
+    cam_data.dof.use_dof = True
+    cam_data.dof.focus_object = pivot
+    cam_data.dof.aperture_fstop = 5.0
 
     r = scene.render
     r.engine = "BLENDER_EEVEE"
@@ -487,7 +517,7 @@ def glare(scene):
         rl = tree.nodes.new("CompositorNodeRLayers")
         gl = tree.nodes.new("CompositorNodeGlare")
         out = tree.nodes.new("NodeGroupOutput")
-        for name, val in (("Type", "Fog Glow"), ("Quality", "High"), ("Threshold", 3.0), ("Strength", 0.6), ("Size", 0.4)):
+        for name, val in (("Type", "Fog Glow"), ("Quality", "High"), ("Threshold", 3.0), ("Strength", 0.45), ("Size", 0.4)):
             if name in gl.inputs:
                 gl.inputs[name].default_value = val
             else:
@@ -497,6 +527,31 @@ def glare(scene):
         print("GLARE on")
     except Exception as e:   # noqa: BLE001 - the film still renders without bloom; smoke prints why
         print(f"SKIP glare: {e}")
+        return
+    # Round 4 (blind pick): "clean 3D render" is the lens's absence, not just the materials'. A whisper of
+    # chromatic dispersion and a soft vignette, built fully before the output is relinked so any failure
+    # leaves the plain glare chain rendering.
+    try:
+        ld = tree.nodes.new("CompositorNodeLensdist")
+        for name, val in (("Distortion", -0.004), ("Dispersion", 0.010)):
+            if name in ld.inputs:
+                ld.inputs[name].default_value = val
+        em = tree.nodes.new("CompositorNodeEllipseMask")
+        em.width, em.height = 1.9, 1.5
+        bl = tree.nodes.new("CompositorNodeBlur")
+        bl.use_relative = True
+        bl.factor_x, bl.factor_y = 25.0, 25.0
+        mx = tree.nodes.new("CompositorNodeMixRGB")
+        mx.blend_type = "MULTIPLY"
+        mx.inputs["Fac"].default_value = 0.30
+        tree.links.new(gl.outputs["Image"], ld.inputs["Image"])
+        tree.links.new(em.outputs["Mask"], bl.inputs["Image"])
+        tree.links.new(ld.outputs["Image"], mx.inputs[1])
+        tree.links.new(bl.outputs["Image"], mx.inputs[2])
+        tree.links.new(mx.outputs["Image"], out.inputs[0])
+        print("LENS on")
+    except Exception as e:   # noqa: BLE001 - glare-only compositing still renders; smoke prints why
+        print(f"SKIP lens: {e}")
 
 
 def film_F(rig, f):
