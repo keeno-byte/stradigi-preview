@@ -1,0 +1,42 @@
+# I1 Motion inventory: every animated moment on index.html today
+
+Written 2026-12-12 (FGL Round 0.5) from the code, read-only. Nothing here is a change. "Phone" means a touch device under 768 px unless a row says otherwise. Evidence is file:line in the repo at branch `fgl/elevate-1212`.
+
+Verified code facts (from round 0): `js/motion-core.js:55-56` Lenis `touchMultiplier: 1.5`, `syncTouch: true` (both read as written); `js/interactive.js:18-20` returns unless hover and fine pointer (read as written, plus reduced motion); `js/motion-bands.js:26` `lowTier` is `hardwareConcurrency <= 4 || innerWidth < 900`; `css/scroll-scrub.css:31` `.ss-pin { height: 100vh }`.
+
+| # | Moment | file:line | Trigger | Desktop behavior | Phone behavior today |
+|---|---|---|---|---|---|
+| M1 | Page veil load-in (logo + "Work on your business. Not in your business.") | css/choreography.css:276-322 (`veil-rise`), js/motion-core.js:171-218 (`lift`, `MIN_SHOW` 1350 ms, hard ceiling 2600 ms) | Page load, fonts ready | Timed curtain, lifts after 1.35 s minimum | Same, timed, no finger input |
+| M2 | Header entrance, then sticky blur bar | js/motion-core.js:183 (`gsap.from(".site-header")`), css/base.css:183-189 (`position: sticky`, `backdrop-filter: blur(8px)`) | Veil lift (one-shot); sticky always | Drops in 18 px over 0.7 s, then a fixed glass bar | Same. No scroll-linked state change: it does not settle or hide after the hero |
+| M3 | Hero headline scramble-settle | js/motion-core.js:192-215 | Veil lift (one-shot, 700 ms) | Glyphs churn then lock left to right | Same, timed, no finger input |
+| M4 | Hero frame-scrub film (the opening) | js/scroll-scrub.js:253-270 (ScrollTrigger pin, `scrub: true`, `end +=1900`), index.html:344-348 (`data-travel="1900"`, 180 frames), css/scroll-scrub.css:29-33 (`.ss-pin` 100vh) | Scroll position | 180 frames from `assets/frames/hero`, 1900 px of travel, canvas painted from progress | 90 frames from `assets/frames/hero-mobile` (media `max-width: 767px`, js/scroll-scrub.js:36,112,127), still 1900 px of travel; page moves at Lenis 1.5x the finger (M21) |
+| M5 | Hero copy chapters (three beats) + progress dots | js/scroll-scrub.js:207-225 (`updateChapters`), index.html:350-376 | Pin progress 0-0.29, 0.36-0.63, 0.70-1 | Sequential fade + 26 px lift, 0.05 band between beats | Same, scroll-linked (so it follows the finger) |
+| M6 | Hero cursor parallax (canvas drifts opposite cursor, copy follows) | js/interactive.js:18-20 (gate), :44-66 | `mousemove` over `.ss-pin` | Lerped drift 14 px canvas, 7 px copy | EMPTY: whole file exits unless hover + fine pointer |
+| M7 | Chaos to system dissolve pin | js/scroll-scrub.js:51-82, index.html:385-405 (`data-travel="620"`) | Scroll position | Two stills, layer B opacity eased `p*p*(3-2p)`, scale 1.035 to 1 and 1.02 to 1; pin 620 px | Same engine with `-m.jpg` stills (index.html:389,393). Scroll-linked, so it follows the finger (at 1.5x) |
+| M8 | Ambient aurora + rising motes on both pinned sections | js/ambience.js:9-140, css/bands.css:353 (`.ambient`), index.html:339,387 | Always while on screen (IntersectionObserver), paused offscreen/hidden | Up to 26 motes, DPR 1 canvas | Up to 14 motes (`small = innerWidth < 768`, js/ambience.js:13,35); plays on its own clock, not the finger |
+| M9 | Who-we-help card entrance | js/motion-core.js:135-146 | `top 86%` enter; `toggleActions: play none none reverse` | 0.9 s timed play, from alternate sides with 1.2 deg rotate | Same: a timed 0.9 s play started by scroll, not scrubbed to the finger |
+| M10 | Who-we-help photo push-in (scale 1.14 to 1) | js/motion-core.js:147-153 | Scroll, scrub 1.2 | Scrubbed | Scrubbed (follows scroll) |
+| M11 | Who-we-help image drift (parallax, `data-drift`, `data-drift-y`) | js/motion-core.js:118-133, index.html:415,422,429,436 | Scroll, scrub 1.1 | Scrubbed x/y drift | Scrubbed (follows scroll) |
+| M12 | Card photo hover zoom 1.06 | css/choreography.css:264-268 (inside `hover:hover and pointer:fine`) | Mouse hover | Zoom | EMPTY |
+| M13 | Card spotlight (cursor radial highlight) on `.bento .cell, .price-card, .quote-card, .vertical-card, .split-panel` | js/interactive.js:69-86, css/interactive.css:20-45 | `mousemove` | Cursor-tracked glow | EMPTY (same gate as M6) |
+| M14 | Heading word reveal `.cx-words` (Who we help, How it works, Systems, About, Trust, Pricing, Simple plans) | js/choreography.js:13-30 (split), js/motion-core.js:105-116 | Scroll, `top 88%` to `top 55%`, scrub 0.7 | Scrubbed word-by-word | Scrubbed (follows scroll) |
+| M15 | Staggered groups `.cx-stagger` (steps, bento, testimonial row, pricing row, contact panels) | js/motion-core.js:93-104, index.html:457,506,576,597,637 | Scroll, `top 88%` to `top 42%`, scrub 0.8 | Scrubbed stagger | Scrubbed (follows scroll) |
+| M16 | Side entrances `.cx-left` / `.cx-right` (operator photo+copy, trust pair, mark band) | js/motion-core.js:73-82 (-70/+70 px) | Scroll, `top 88%` to `top 45%`, scrub 0.8 | Scrubbed | Scrubbed (follows scroll) |
+| M17 | `.cx-up` entrance | js/motion-core.js:83-92 | Scroll | Defined, but no element on index.html uses `.cx-up` (grep count 0) | n/a (dead on this page) |
+| M18 | Plane band (Three.js, plane crosses the band) | js/motion-bands.js:221-312 (scrub 0.7, `top bottom` to `bottom top`), :263 (`planeScale` 0.5 lowTier, else 0.62), :26,34-36 (no antialias, DPR 1 when lowTier) | Scroll | Full-size plane, antialiased, DPR up to 2 | Same scroll-linked crossing but `lowTier`: half-size plane, no antialias, DPR 1. Every phone gets it (width < 900). `aria-hidden` band |
+| M19 | Crane band: six blocks placed as six names light, pinned | js/motion-bands.js:404-566 (pin `end` = 1.5 x vh, 1.25 x vh if vh < 720, :541-546), index.html:477-498, `FRUSTUM` 13 under 640 px (:411) | Scroll | Pinned scrub, labels `.is-placed` | Same engine, pin length is viewport-fraction (about 1.25-1.5 screens), camera framing shifted for < 640. Scroll-linked |
+| M20 | Relay chip (injected link "Built -> Automated") inside crane pin | js/motion-bands.js:102-115, :1106-1107, css/bands.css:286-306,347 | Built on crane init; hover style | Chip with progress dots; hover state | Present, tappable link; hover style EMPTY on touch |
+| M21 | Smooth-scroll engine (Lenis + GSAP ticker) | js/motion-core.js:40-62 | Wheel/touch | `lerp 0.1`, `wheelMultiplier 0.9` | `touchMultiplier: 1.5`, `syncTouch: true` (:55-56): page predicted to move 1.5x the finger, and a second scroll owner on touch |
+| M22 | Odometers (three prices: $97, $297, $397) | js/odometer.js:9-95, index.html:600,605,610 | IntersectionObserver threshold 0.6, one-shot | Digits roll once to value | Same one-shot; plays on its own timer once visible, not finger-paced |
+| M23 | Mark: idle spin, drag-to-spin with inertia, hover tilt | js/mark-3d.js:52 (`IDLE_SPIN`), :104-125 (tick, inertia 0.95), :128-165 (pointer events), css/interactive.css:118-128 (`touch-action: pan-y`) | Pointer drag; hover tilt on `pointerenter` | Drag spins Y, tilts X (clamped +/-0.5), cursor-follow tilt on hover | Drag works through pointer events; horizontal drag spins, vertical passes to page scroll (`touch-action: pan-y`). Hover tilt EMPTY. Idle spin runs when not touched |
+| M24 | Mobile menu open/close | js/main.js:2-9, css/base.css:259-270 | Tap on `.nav-toggle` | Hidden at desktop widths | Class toggle (`is-open`), tap-driven |
+| M25 | Button / nav / footer link hovers | css/base.css:168,178,227,290 | Hover | Colour/shadow change | EMPTY on touch (no active state audited) |
+| M26 | Testimonial row horizontal scroll-snap | index.html:178-210 (CSS in page), `scroll-snap-type: x mandatory` | Horizontal swipe | Row of cards (32% each at 768+) | Swipeable row, cards 82% wide; native scroll, no JS |
+| M27 | Hero progress dots | index.html:374-376, js/scroll-scrub.js:224 | Pin progress | Dot follows active beat | Same |
+| M28 | `.reveal` fade-in observer | js/main.js:11-30 | IntersectionObserver | No element on index.html has `.reveal` (grep count 0) | n/a (dead on this page) |
+
+Count: 28 rows; 26 are live on this page (M17 and M28 are defined but unused here).
+
+Items not on this page but wired in `js/motion-bands.js`: conveyor (:575), truck (:793), map (:943), route draw (:1119). `index.html` carries `data-scene` of `plane` and `crane` only.
+
+Markup note (not changed): `index.html:404` has one extra closing `</div>` (section opens section, track, pin, copy; four closes at 401-404 plus the section close is one too many). Browsers recover, but record it for the seam walk.
