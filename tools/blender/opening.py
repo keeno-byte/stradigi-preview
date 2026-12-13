@@ -37,6 +37,7 @@ RING_IN, RING_OUT, RING_DEPTH = 1.08, 1.26, 0.29   # mark half-extents are 0.86 
 FLOOR_Z = -1.30                                     # ring rests 4 cm above the floor: a soft contact shadow, no clipping
 SEAM_DEG = 0.8                                      # hairline seams so the ring reads as six locked pieces at rest
 LIGHT_RING_R, LIGHT_RING_TILT = 1.38, 25.0
+FLOOR_FADE = (2.5, 16.0)                            # floor radius where it starts / finishes dissolving into the world
 
 
 def ease(x):
@@ -69,6 +70,14 @@ def state(F):
         glint=seg(F, 164, 170) - seg(F, 170, 179),
         dolly=seg(F, 126, 180),
     )
+
+
+def studio(s):
+    # Six: as the pieces lift, a soft pool of cool light opens on the floor under them and a kicker rims each
+    # piece's edge; both follow how open the ring is, so the rest frame (all closed) is lit exactly as before.
+    # Unlimited: when the light ring fires, the pool comes back at its glow, so the ring is seen lighting the floor.
+    lift = sum(s["opens"]) / 6
+    return dict(pool=700 * lift + 10 * s["ring_draw"] * s["ring_glow"], kick=700 * lift)
 
 
 # ---------- scene ----------
@@ -241,8 +250,7 @@ def floor():
     m = bpy.data.materials.new("Floor")
     p = principled(m)
     setin(p, "Base Color", tuple(c * 0.8 for c in PAPER[:3]) + (1,))
-    setin(p, "Roughness", 0.72)
-    setin(p, "Specular IOR Level", 0.2)
+    setin(p, "Specular IOR Level", 0.32)
     # Fine fixed-scale grain like the current film's floor. Procedural noise is deterministic.
     nt = m.node_tree
     noise = nt.nodes.new("ShaderNodeTexNoise")
@@ -251,6 +259,37 @@ def floor():
     bump.inputs["Strength"].default_value = 0.08
     nt.links.new(noise.outputs["Fac"], bump.inputs["Height"])
     nt.links.new(bump.outputs["Normal"], p.inputs["Normal"])
+    # Distance from the spot under the mark drives two things. Roughness: a studio floor reflects sharply where the
+    # steel nearly touches it and blurs with distance, which is what makes the pieces read as photographed.
+    # Falloff: the plane's far edge met the dark world as a hard line a third of the way down every camera, so the
+    # floor itself dissolves into the world's exact camera colour (unlit PAPER, the same value the world shows
+    # camera rays) long before that edge, and no horizon is left to see from either camera.
+    geo = nt.nodes.new("ShaderNodeNewGeometry")
+    flat = nt.nodes.new("ShaderNodeVectorMath")
+    flat.operation = "MULTIPLY"
+    flat.inputs[1].default_value = (1.0, 1.0, 0.0)
+    dist = nt.nodes.new("ShaderNodeVectorMath")
+    dist.operation = "LENGTH"
+    nt.links.new(geo.outputs["Position"], flat.inputs[0])
+    nt.links.new(flat.outputs["Vector"], dist.inputs[0])
+    rough = nt.nodes.new("ShaderNodeMapRange")
+    rough.interpolation_type = "SMOOTHSTEP"
+    rough.inputs["From Min"].default_value, rough.inputs["From Max"].default_value = 0.6, 5.0
+    rough.inputs["To Min"].default_value, rough.inputs["To Max"].default_value = 0.30, 0.72
+    nt.links.new(dist.outputs["Value"], rough.inputs["Value"])
+    nt.links.new(rough.outputs["Result"], p.inputs["Roughness"])
+    fade = nt.nodes.new("ShaderNodeMapRange")
+    fade.interpolation_type = "SMOOTHSTEP"
+    fade.inputs["From Min"].default_value, fade.inputs["From Max"].default_value = FLOOR_FADE
+    nt.links.new(dist.outputs["Value"], fade.inputs["Value"])
+    dark = nt.nodes.new("ShaderNodeEmission")
+    dark.inputs["Color"].default_value = PAPER
+    dark.inputs["Strength"].default_value = 1.0
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(fade.outputs["Result"], mix.inputs["Fac"])
+    nt.links.new(p.outputs["BSDF"], mix.inputs[1])
+    nt.links.new(dark.outputs["Emission"], mix.inputs[2])
+    nt.links.new(mix.outputs["Shader"], nt.nodes["Material Output"].inputs["Surface"])
     me.materials.append(m)
     return o
 
@@ -308,7 +347,7 @@ def build(aspect):
     scene = bpy.context.scene
     cfg = ASPECTS[aspect]
     world(scene)
-    floor()
+    floor_obj = floor()
     steel = steel_material()
 
     pivot = link(bpy.data.objects.new("pivot", None))   # mark + ring turn together about the vertical axis
@@ -331,6 +370,23 @@ def build(aspect):
         wash = area("wash_l" if side < 0 else "wash_r", (9.0 * side, 2.0, -0.6), (0, 2.0, FLOOR_Z), 450, 6.0, BLUE_500)
         wash.data.specular_factor = 0.0   # floor light only: a blue reflection would turn the steel blue
     sweep = area("sweep", (-7.0, -3.5, 1.4), (0, 0, 0), 450, 0.35, (1, 1, 1), size_y=5.0)
+    # Floor pool: a soft disc low behind the mark, under its lower edge, aimed down and forward. The dark floor
+    # barely shows diffuse light, so what reads is its glossy reflection: a soft bright patch on the floor right
+    # under the mark, with the lifted pieces' shadows thrown forward across it and their lower edges rimmed.
+    pool = area("pool", (0, 0.6, -0.6), (0, -0.6, FLOOR_Z), 0, 1.2, (0.62, 0.76, 1.0))
+    pool.data.shape = "DISK"
+    pool_receivers = bpy.data.collections.new("pool_receivers")   # never the S itself: its glass keeps its grade
+    for o in [p["obj"] for p in pieces] + [floor_obj]:
+        pool_receivers.objects.link(o)
+    setp(pool.light_linking, "receiver_collection", pool_receivers)
+    # Kicker: a long strip high behind and right, glancing off the lifted edges; specular only, never the floor.
+    kick = area("kick", (2.6, 3.2, 2.4), (0, 0, 0.2), 0, 0.25, (0.86, 0.92, 1.0), size_y=4.0)
+    kick.data.diffuse_factor = 0.0
+    # The glossy floor would mirror the strip as a hot streak beside the mark, so the kicker reaches the steel only.
+    rim_only = bpy.data.collections.new("kick_receivers")
+    for o in [p["obj"] for p in pieces] + [mark]:
+        rim_only.objects.link(o)
+    setp(kick.light_linking, "receiver_collection", rim_only)
 
     cam_data = bpy.data.cameras.new("camera")
     cam_data.lens, cam_data.sensor_fit, cam_data.sensor_width = cfg["lens"], cfg["fit"], 36
@@ -363,7 +419,7 @@ def build(aspect):
     glare(scene)
 
     rig = dict(scene=scene, cfg=cfg, pivot=pivot, pieces=pieces, ring=ring_obj, ring_em=ring_em,
-               glint=glint_root, sweep=sweep, cam=cam)
+               glint=glint_root, sweep=sweep, cam=cam, pool=pool, kick=kick)
     bake(rig)
     return rig
 
@@ -400,6 +456,8 @@ def apply(rig, F):
     cfg = rig["cfg"]
     rig["pivot"].rotation_euler = (0, 0, math.radians(s["yaw"]))
     rig["sweep"].location.x = s["sweep_x"]
+    st = studio(s)
+    rig["pool"].data.energy, rig["kick"].data.energy = st["pool"], st["kick"]
     for p, a in zip(rig["pieces"], s["opens"]):
         # Lift: out along its own radius, up, and toward camera; then tilt about its tangent so its face swings
         # through the key light. The bottom pieces' net drop stays above the floor (radial 0.30 < lift 0.32).
@@ -424,6 +482,8 @@ def bake(rig):
         apply(rig, film_F(rig, f))
         rig["pivot"].keyframe_insert("rotation_euler", frame=f)
         rig["sweep"].keyframe_insert("location", frame=f)
+        rig["pool"].data.keyframe_insert("energy", frame=f)
+        rig["kick"].data.keyframe_insert("energy", frame=f)
         for p in rig["pieces"]:
             p["obj"].keyframe_insert("location", frame=f)
             p["obj"].keyframe_insert("rotation_quaternion", frame=f)
