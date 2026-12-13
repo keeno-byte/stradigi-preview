@@ -628,6 +628,8 @@ def main():
     ap.add_argument("--frame", type=int, default=90, help="smoke only: desktop-timeline frame 1..180")
     ap.add_argument("--samples", type=int, default=8, help="smoke only")
     ap.add_argument("--quality", type=int, help="JPEG quality override, to tune against the byte budget")
+    ap.add_argument("--f0", type=int, help="full only: first frame of a chunk (lock holds stay short)")
+    ap.add_argument("--f1", type=int, help="full only: last frame of a chunk")
     ap.add_argument("--out", help="smoke only: output folder (default: system temp)")
     a = ap.parse_args(argv)
     t0 = time.time()
@@ -668,22 +670,28 @@ def main():
                 print(f"LOOKDEV {asp} F{F} (frame {f}) {time.time() - t1:.1f}s")
             continue
 
-        # full: anchors first (seconds, no render), then the .blend, then the frame set.
-        path = os.path.join(FRAMES, "opening-anchors.json")
-        merged = {}
-        if os.path.exists(path):
-            with open(path) as fh:
-                merged = json.load(fh)
-        merged[asp] = anchors(rig)
-        with open(path, "w") as fh:
-            json.dump(merged, fh, separators=(",", ":"))
-        bpy.ops.wm.save_as_mainfile(filepath=os.path.join(REPO, "tools", "blender", f"opening-{asp}.blend"))
+        # full: anchors first (seconds, no render), then the .blend, then the frame set. A chunk (--f0/--f1)
+        # renders only its frames; the first chunk owns the anchors and the .blend so later chunks start fast.
+        f0 = max(1, a.f0 or 1)
+        f1 = min(n, a.f1 or n)
+        if f0 == 1:
+            path = os.path.join(FRAMES, "opening-anchors.json")
+            merged = {}
+            if os.path.exists(path):
+                with open(path) as fh:
+                    merged = json.load(fh)
+            merged[asp] = anchors(rig)
+            with open(path, "w") as fh:
+                json.dump(merged, fh, separators=(",", ":"))
+            bpy.ops.wm.save_as_mainfile(filepath=os.path.join(REPO, "tools", "blender", f"opening-{asp}.blend"))
         out = os.path.join(FRAMES, rig["cfg"]["out"])
         os.makedirs(out, exist_ok=True)
+        scene.frame_start, scene.frame_end = f0, f1
         scene.render.filepath = os.path.join(out, "f_###")
         t1 = time.time()
         bpy.ops.render.render(animation=True)
-        print(f"FULL_DONE {asp} frames={n} {time.time() - t1:.1f}s ({(time.time() - t1) / n:.2f}s/frame) out={out}")
+        done = f1 - f0 + 1
+        print(f"FULL_DONE {asp} frames={f0}-{f1} {time.time() - t1:.1f}s ({(time.time() - t1) / done:.2f}s/frame) out={out}")
     print(f"TOTAL {time.time() - t0:.1f}s")
 
 
