@@ -495,15 +495,30 @@ function craneScene(host) {
   var pinEl = host.querySelector(".band3d-pin");
   var labels = Array.prototype.slice.call(host.querySelectorAll(".crane-systems li"));
   if (!mount) return;
+  // Gives the stage its height, so it has to precede any measurement of it.
+  host.classList.add("has-scene");
 
   var scene = new THREE.Scene();
-  var FRUSTUM = window.innerWidth < 640 ? 13 : 10;
-  var aspect = mount.clientWidth / mount.clientHeight;
-  var camera = new THREE.OrthographicCamera(
-    (-FRUSTUM * aspect) / 2, (FRUSTUM * aspect) / 2, FRUSTUM / 2, -FRUSTUM / 2, 0.1, 100
-  );
-  camera.position.set(2.2, 1.6, 20);
-  camera.lookAt(window.innerWidth < 640 ? 2.2 : 0.8, 0.2, 0);
+  // Everything the build draws, in world units, plus a small margin:
+  // counterweight to jib tip, ground line to apex. The camera fits this box
+  // to whatever shape the stage is, so no width can crop a block.
+  var BOX = { left: -2.95, right: 7.65, bottom: -3.65, top: 4.95 };
+  var camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 100);
+  var cx = (BOX.left + BOX.right) / 2, cy = (BOX.bottom + BOX.top) / 2;
+  // Same slight three-quarter angle as before, so the boxes catch light.
+  camera.position.set(cx + 1.4, cy + 1.4, 20);
+  camera.lookAt(cx, cy, 0);
+
+  function frame() {
+    var a = mount.clientWidth / mount.clientHeight;
+    var h = Math.max(BOX.top - BOX.bottom, (BOX.right - BOX.left) / a);
+    camera.left = (-h * a) / 2;
+    camera.right = (h * a) / 2;
+    camera.top = h / 2;
+    camera.bottom = -h / 2;
+    camera.updateProjectionMatrix();
+  }
+  frame();
 
   var renderer = makeRenderer(mount);
   onLowTier(function () { renderer = downgradeRenderer(renderer, mount); });
@@ -516,12 +531,13 @@ function craneScene(host) {
   rim.position.set(-8, 4, 5);
   scene.add(rim);
 
-  // Ground line
+  // Ground line: a plinth the width of the build. Run to the stage edges it
+  // read as a rule cut off by an invisible box.
   var ground = new THREE.Mesh(
-    new THREE.BoxGeometry(30, 0.06, 3),
-    new THREE.MeshStandardMaterial({ color: "#1b2536", roughness: 0.9 })
+    new THREE.BoxGeometry(10.4, 0.06, 1.2),
+    new THREE.MeshStandardMaterial({ color: "#2a3850", roughness: 0.9 })
   );
-  ground.position.y = -3.55;
+  ground.position.set(cx, -3.55, 0);
   scene.add(ground);
 
   var parts = buildCrane(scene);
@@ -620,15 +636,15 @@ function craneScene(host) {
     apply(0);
     var mm = gsap.matchMedia();
     // Phone: no pin (Keeno, 2026-12-13: nothing holds the screen during a
-    // swipe). The six blocks are placed across the band's own passage,
-    // from its top at 30% of the screen (the stage, the lower half of the
-    // band, is then in view) until its bottom is at 60%, so the last block
-    // lands while the stage is still on screen.
+    // swipe). The build is timed by the stage itself, so the whole crane is
+    // on screen for all of it: from the stage sitting 40px above the bottom
+    // edge (the first names peek under it) to its top reaching 72px, just
+    // clear of the 69px sticky header.
     mm.add("(max-width: 767px)", function () {
       ScrollTrigger.create({
-        trigger: host,
-        start: "top 30%",
-        end: "bottom 60%",
+        trigger: mount,
+        start: "bottom bottom-=40",
+        end: "top top+=72",
         scrub: true,
         invalidateOnRefresh: true,
         onUpdate: function (self) { apply(self.progress); },
@@ -667,10 +683,7 @@ function craneScene(host) {
   }
 
   function onResize() {
-    var a = mount.clientWidth / mount.clientHeight;
-    camera.left = (-FRUSTUM * a) / 2;
-    camera.right = (FRUSTUM * a) / 2;
-    camera.updateProjectionMatrix();
+    frame();
     renderer.setSize(mount.clientWidth, mount.clientHeight);
   }
   window.addEventListener("resize", onResize);

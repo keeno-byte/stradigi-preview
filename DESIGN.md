@@ -251,7 +251,8 @@ Stradigi's own palette and content.
   contact, systems hub, blog.
 - **Crane build** (`.band3d--crane`, homepage): a tower crane assembles six
   glowing blocks into a wall, one per scroll phase, while the six system
-  names light up with checkmarks in sync. Pinned scrub (~1500px travel).
+  names light up with checkmarks in sync. Pinned scrub from 768px up; page
+  flow with no pin below it.
   The metaphor is the positioning: "We don't hand you software. We install
   systems."
 - **Chaos-to-system recut**: the manifesto frame sequence rebuilt from the
@@ -264,8 +265,12 @@ Stradigi's own palette and content.
   media library (operator band on home, two on about). Never generated.
 - Technique D obligations carried: WebGL feature-detect with graceful
   no-3D fallback, prefers-reduced-motion renders final states, renderer
-  disposal on pagehide, device-tier pixel-ratio caps, mobile-specific
-  crane composition (stage in bottom half so the copy is never overlapped).
+  disposal on pagehide, device-tier pixel-ratio caps.
+- **Crane layout (2026-12-14): the crane is never a backdrop.** It has its
+  own grid box: right column beside the words from 768px, between words and
+  names below it, with the names in a 2x3 grid that mirrors the wall. As a
+  full-bleed layer the mast and jib ran through the headline on desktop and
+  through all six name cards on phones.
 
 ### Interior-page signatures — 2026-08-08, second pass
 
