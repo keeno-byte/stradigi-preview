@@ -569,7 +569,11 @@ function craneScene(host) {
       // Ahead of the early return: a flick or back-to-top can jump from the
       // end to the start in one update, and every name has to unlight then too.
       if (labels[i]) labels[i].classList.toggle("is-placed", t >= 0.92);
-      if (t <= 0) { b.visible = false; return; }
+      if (t <= 0) {
+        b.visible = false;
+        if (i === Math.floor(p / per)) setHoist(pickup.x, parts.topY + 0.45, pickup.y + BH / 2);
+        return;
+      }
       b.visible = true;
       var placedGlow = 0.32;
       if (t < 0.18) {
@@ -597,6 +601,9 @@ function craneScene(host) {
         // Placed: settle the glow down to its resting state.
         b.position.set(slot.x, slot.y, 0);
         b.material.emissiveIntensity = placedGlow + (0.55 - placedGlow) * (1 - (t - 0.92) / 0.08);
+        // Every phase sets the hook, so the frame depends on p alone and not
+        // on where the scroll was before.
+        if (i === Math.floor(p / per)) setHoist(slot.x, parts.topY + 0.45, slot.y + BH / 2);
       }
     });
     // Park the hook when everything is placed.
