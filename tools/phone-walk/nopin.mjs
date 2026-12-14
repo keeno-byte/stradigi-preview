@@ -158,6 +158,13 @@ async function n14(page, w, h) {
       }
     }
     for (const y of [...stops].reverse()) { await jump(page, y); up.unshift(await page.evaluate(sc.state)); }
+    // A flick or back-to-top covers the whole passage in one frame, so nothing
+    // on the way gets the chance to reset what the far end set. The 20 stops
+    // above are gentle enough to hide that.
+    await jump(page, stops[19]);
+    await jump(page, stops[0]);
+    const jumped = await page.evaluate(sc.state);
+    if (!(jumped <= 0.02)) fails.push(`jump from the end to the start leaves ${jumped}`);
     stops.forEach((y, i) => {
       if (down[i] === null || Math.abs(down[i] - up[i]) > 0.02) fails.push(`stop ${i} y=${y}: down ${down[i]} vs up ${up[i]}`);
     });

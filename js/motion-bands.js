@@ -566,6 +566,9 @@ function craneScene(host) {
       var lo = i * per;
       var t = Math.max(0, Math.min((p - lo) / per, 1));
       var slot = slots[i];
+      // Ahead of the early return: a flick or back-to-top can jump from the
+      // end to the start in one update, and every name has to unlight then too.
+      if (labels[i]) labels[i].classList.toggle("is-placed", t >= 0.92);
       if (t <= 0) { b.visible = false; return; }
       b.visible = true;
       var placedGlow = 0.32;
@@ -595,7 +598,6 @@ function craneScene(host) {
         b.position.set(slot.x, slot.y, 0);
         b.material.emissiveIntensity = placedGlow + (0.55 - placedGlow) * (1 - (t - 0.92) / 0.08);
       }
-      if (labels[i]) labels[i].classList.toggle("is-placed", t >= 0.92);
     });
     // Park the hook when everything is placed.
     if (p >= 1 - 0.001) setHoist(2.2, parts.topY + 0.45, parts.topY - 0.4);
