@@ -609,32 +609,51 @@ function craneScene(host) {
     labels.forEach(function (l) { l.classList.add("is-placed"); });
   } else {
     apply(0);
-    ScrollTrigger.create({
-      trigger: host,
-      start: "top top",
-      // Pin distance must be a FRACTION OF THE VIEWPORT, never a fixed pixel
-      // count. A flat "+=1500" is ~1.5 screen-heights on a 982px desktop and
-      // **2.25 screen-heights on a 667px iPhone SE** — the phone user is held
-      // in a motionless pinned section for over two full screens of scrolling.
-      // `cinematic-site-playbook.md` §1c already measured that 2.2 screens
-      // "dragged"; this was worse than the case that rule came from, and it
-      // only appeared on small viewports because the constant never changed.
-      //
-      // As a FUNCTION, not a string, so `invalidateOnRefresh` actually
-      // re-evaluates it on rotate/resize. A string is read once at create
-      // time and would keep a portrait value after the device turns.
-      end: function () {
-        var vh = window.innerHeight || 800;
-        // Six labels need room to land one at a time without a strobe, so
-        // don't go below ~1.15 screens; above ~1.5 it starts to drag again.
-        return "+=" + Math.round(vh * (vh < 720 ? 1.25 : 1.5));
-      },
-      pin: pinEl,
-      pinSpacing: true,
-      anticipatePin: 1,
-      scrub: true,
-      invalidateOnRefresh: true,
-      onUpdate: function (self) { apply(self.progress); },
+    var mm = gsap.matchMedia();
+    // Phone: no pin (Keeno, 2026-12-13: nothing holds the screen during a
+    // swipe). The six blocks are placed across the band's own passage,
+    // from its top at 30% of the screen (the stage, the lower half of the
+    // band, is then in view) until its bottom is at 60%, so the last block
+    // lands while the stage is still on screen.
+    mm.add("(max-width: 767px)", function () {
+      ScrollTrigger.create({
+        trigger: host,
+        start: "top 30%",
+        end: "bottom 60%",
+        scrub: true,
+        invalidateOnRefresh: true,
+        onUpdate: function (self) { apply(self.progress); },
+        onRefresh: function (self) { apply(self.progress); },
+      });
+    });
+    mm.add("(min-width: 768px)", function () {
+      ScrollTrigger.create({
+        trigger: host,
+        start: "top top",
+        // Pin distance must be a FRACTION OF THE VIEWPORT, never a fixed pixel
+        // count. A flat "+=1500" is ~1.5 screen-heights on a 982px desktop and
+        // **2.25 screen-heights on a 667px iPhone SE** — the phone user is held
+        // in a motionless pinned section for over two full screens of scrolling.
+        // `cinematic-site-playbook.md` §1c already measured that 2.2 screens
+        // "dragged"; this was worse than the case that rule came from, and it
+        // only appeared on small viewports because the constant never changed.
+        //
+        // As a FUNCTION, not a string, so `invalidateOnRefresh` actually
+        // re-evaluates it on rotate/resize. A string is read once at create
+        // time and would keep a portrait value after the device turns.
+        end: function () {
+          var vh = window.innerHeight || 800;
+          // Six labels need room to land one at a time without a strobe, so
+          // don't go below ~1.15 screens; above ~1.5 it starts to drag again.
+          return "+=" + Math.round(vh * (vh < 720 ? 1.25 : 1.5));
+        },
+        pin: pinEl,
+        pinSpacing: true,
+        anticipatePin: 1,
+        scrub: true,
+        invalidateOnRefresh: true,
+        onUpdate: function (self) { apply(self.progress); },
+      });
     });
   }
 

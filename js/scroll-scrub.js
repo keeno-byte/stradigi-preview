@@ -34,6 +34,14 @@ var sections = Array.prototype.slice.call(document.querySelectorAll(".scroll-scr
 
 if (!reduceMotion && sections.length) {
   var mobileQuery = window.matchMedia("(max-width: 767px)");
+  // Phones never pin (Keeno, 2026-12-13: nothing may hold the screen
+  // during a swipe). gsap.matchMedia builds the desktop pin only at 768px
+  // and up and kills it when the width drops below, so a phone turned to
+  // landscape (844px) gets the desktop film and back again without a
+  // stale pin-spacer left in the page.
+  var mm = gsap.matchMedia();
+  var DESK = "(min-width: 768px)";
+  var PHONE = "(max-width: 767px)";
 
   function pad(n) {
     var s = String(n);
@@ -60,25 +68,43 @@ if (!reduceMotion && sections.length) {
       });
       if (layerB) {
         gsap.set(layerB, { opacity: 0 });
-        ScrollTrigger.create({
-          trigger: section,
-          start: "top top",
-          end: "+=" + travelX,
-          pin: pin,
-          pinSpacing: true,
-          anticipatePin: 1,
-          scrub: true,
-          invalidateOnRefresh: true,
-          onUpdate: function (self) {
-            var p = self.progress;
-            // Ease the dissolve so the web "arrives" rather than ramps
-            // linearly; both layers breathe with a whisper of scale.
-            var e = p * p * (3 - 2 * p);
-            layerB.style.opacity = e;
-            var s = 1.035 - 0.035 * e;
-            if (layerA) layerA.style.transform = "scale(" + s + ")";
-            layerB.style.transform = "scale(" + (1 + 0.02 * (1 - e)) + ")";
-          },
+        var dissolve = function (self) {
+          var p = self.progress;
+          // Ease the dissolve so the web "arrives" rather than ramps
+          // linearly; both layers breathe with a whisper of scale.
+          var e = p * p * (3 - 2 * p);
+          layerB.style.opacity = e;
+          var s = 1.035 - 0.035 * e;
+          if (layerA) layerA.style.transform = "scale(" + s + ")";
+          layerB.style.transform = "scale(" + (1 + 0.02 * (1 - e)) + ")";
+        };
+        mm.add(DESK, function () {
+          ScrollTrigger.create({
+            trigger: section,
+            start: "top top",
+            end: "+=" + travelX,
+            pin: pin,
+            pinSpacing: true,
+            anticipatePin: 1,
+            scrub: true,
+            invalidateOnRefresh: true,
+            onUpdate: dissolve,
+          });
+        });
+        // Phone: the dissolve rides the section's own passage. It starts
+        // as the frame comes up from the bottom and is complete while the
+        // frame still fills the top 70% of the screen, so the finished web
+        // is seen, not just passed.
+        mm.add(PHONE, function () {
+          ScrollTrigger.create({
+            trigger: section,
+            start: "top 85%",
+            end: "bottom 70%",
+            scrub: true,
+            invalidateOnRefresh: true,
+            onUpdate: dissolve,
+            onRefresh: dissolve,
+          });
         });
       }
       return;
@@ -251,31 +277,62 @@ if (!reduceMotion && sections.length) {
     } else {
       load(); // no IO support — fall back to the original eager behavior
     }
-    updateChapters(0);
+    function refreshFilm() {
+      load();
+      drawn = null;
+      paint(ready ? lastProgress * (count - 1) : 0);
+    }
 
-    ScrollTrigger.create({
-      trigger: section,
-      start: "top top",
-      end: "+=" + travel,
-      pin: pin,
-      pinSpacing: true,
-      // Smooths the pin engaging when someone arrives at speed, which
-      // is exactly when the old sticky pin used to jump.
-      anticipatePin: 1,
-      scrub: true,
-      invalidateOnRefresh: true,
-      onUpdate: function (self) {
-        lastProgress = self.progress;
-        updateChapters(self.progress);
-        // Until every frame is decoded, hold frame 0: a stable picture
-        // beats one that jumps forward as stragglers arrive.
-        paint(ready ? self.progress * (count - 1) : 0);
-      },
-      onRefresh: function () {
-        load();
-        drawn = null;
-        paint(ready ? lastProgress * (count - 1) : 0);
-      },
+    mm.add(DESK, function () {
+      updateChapters(0);
+      ScrollTrigger.create({
+        trigger: section,
+        start: "top top",
+        end: "+=" + travel,
+        pin: pin,
+        pinSpacing: true,
+        // Smooths the pin engaging when someone arrives at speed, which
+        // is exactly when the old sticky pin used to jump.
+        anticipatePin: 1,
+        scrub: true,
+        invalidateOnRefresh: true,
+        onUpdate: function (self) {
+          lastProgress = self.progress;
+          updateChapters(self.progress);
+          // Until every frame is decoded, hold frame 0: a stable picture
+          // beats one that jumps forward as stragglers arrive.
+          paint(ready ? self.progress * (count - 1) : 0);
+        },
+        onRefresh: refreshFilm,
+      });
+      // Leaving desktop: hand the chapters back to the stylesheet, which
+      // on a phone lays them out in reading order instead of crossfading.
+      return function () {
+        chapters.forEach(function (el) {
+          el.style.opacity = "";
+          el.style.transform = "";
+          el.style.pointerEvents = "";
+        });
+      };
+    });
+
+    // Phone: the film sits in page flow above the copy and plays over its
+    // own exit, from its top reaching the top of the screen until its
+    // bottom does. Every finger movement moves the page; the film only
+    // changes what is drawn inside a box that is scrolling away.
+    mm.add(PHONE, function () {
+      ScrollTrigger.create({
+        trigger: canvas,
+        start: "top top",
+        end: "bottom top",
+        scrub: true,
+        invalidateOnRefresh: true,
+        onUpdate: function (self) {
+          lastProgress = self.progress;
+          paint(ready ? self.progress * (count - 1) : 0);
+        },
+        onRefresh: refreshFilm,
+      });
     });
   });
 

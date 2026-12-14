@@ -120,6 +120,46 @@
     justify-content: flex-end;
     padding-bottom: 12vh;
   }
+
+  /* Hero on a phone: nothing pins (js/scroll-scrub.js builds no pin under
+   * 768px). The film is a box in page flow at the top of the section and
+   * plays as it scrolls away; the three chapters sit under it in reading
+   * order instead of crossfading in one held screen, so every line of copy
+   * and both CTAs are reached by scrolling, not by waiting on a pin.
+   * 62svh leaves the kicker and headline on the first screen under the
+   * header. */
+  .scroll-scrub:not(.ss-xfade) .ss-pin {
+    height: auto;
+    padding: 62vh 0 2.5rem;
+    padding-top: 62svh;
+  }
+
+  .scroll-scrub:not(.ss-xfade) .ss-poster,
+  .scroll-scrub:not(.ss-xfade) .ss-canvas,
+  .scroll-scrub:not(.ss-xfade) .ss-scrim {
+    bottom: auto;
+    height: 62vh;
+    height: 62svh;
+  }
+
+  .scroll-scrub:not(.ss-xfade) .ss-copy {
+    position: relative;
+    inset: auto;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    padding: 1.5rem 1.25rem 0.5rem;
+  }
+
+  .scroll-scrub:not(.ss-xfade) .opening-labels {
+    position: relative;
+    inset: auto;
+    margin: 1rem 1.25rem 0;
+  }
+
+  .scroll-scrub:not(.ss-xfade) .ss-progress {
+    display: none;
+  }
 }
 
 
