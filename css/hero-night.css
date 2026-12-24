@@ -559,3 +559,9 @@
   html body .lit-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   html body .lit-name { font-size: 0.8125rem; overflow-wrap: anywhere; hyphens: auto; }
 }
+
+/* R6 (C6-FUNC blocking 3, checked at 768 x 1024): in tablet portrait the laptop poster was zoomed about the sign's top
+ * edge, which left the eyebrow line sitting on the five-star sign. Lift the zoomed poster so the sign clears the copy. */
+@media (min-width: 768px) and (max-width: 1023px) and (max-aspect-ratio: 4/5) {
+  html body .glass-poster img { transform: scale(var(--hero-zoom)) translateY(-16%); }
+}

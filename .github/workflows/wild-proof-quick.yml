@@ -1,0 +1,36 @@
+name: wild-proof-quick
+# Quick stills at three widths (no full scroll), for fix iterations: runs only on wild-int6-quick* branches.
+on:
+  push:
+    branches: ['wild-int6-quick*']
+jobs:
+  quick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { tag: m320,  jobs: '[[320,true,"m320",{}]]' }
+          - { tag: m390,  jobs: '[[390,true,"m390",{}]]' }
+          - { tag: t768,  jobs: '[[768,true,"t768",{"height":1024}]]' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install Playwright
+        run: |
+          [ -f package.json ] || echo '{"name":"proof","private":true}' > package.json
+          npm i --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Stills only
+        env:
+          JOBS: ${{ matrix.jobs }}
+        run: node tools/ci/proof-live.mjs "$GITHUB_WORKSPACE" proof-out stills 2>&1 | tail -20
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quick-${{ matrix.tag }}
+          path: proof-out
+          retention-days: 3

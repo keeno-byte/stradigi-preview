@@ -19,7 +19,7 @@ const INIT = () => { window.__ctx = 0; const o = HTMLCanvasElement.prototype.get
 const results = [];
 async function run(width, mobile, tag, opts = {}) {
   const b = await chromium.launch({ args: ARGS, executablePath: CHROME });
-  const ctx = await b.newContext({ viewport: { width, height: mobile ? 844 : 800 }, deviceScaleFactor: mobile ? 3 : 1, isMobile: mobile, hasTouch: mobile, reducedMotion: opts.reduced ? "reduce" : "no-preference", javaScriptEnabled: !opts.nojs });
+  const ctx = await b.newContext({ viewport: { width, height: opts.height || (mobile ? 844 : 800) }, deviceScaleFactor: mobile ? 3 : 1, isMobile: mobile, hasTouch: mobile, reducedMotion: opts.reduced ? "reduce" : "no-preference", javaScriptEnabled: !opts.nojs });
   const page = await ctx.newPage(); if (!opts.nojs) await page.addInitScript(INIT);
   const errors = [], reqs = [];
   page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); }); page.on("pageerror", (e) => errors.push("pageerror " + e.message));

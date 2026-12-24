@@ -40,6 +40,9 @@
   // The set follows the hero poster's own breakpoint (index.html <picture>),
   // so the cross-fade always lands on the matching composition.
   var phoneQ = window.matchMedia("(max-width: 767px)");
+  // Tablet portrait (R6 C6-FUNC blocking 3): the laptop frames are drawn, but cover-fit and left-anchored they cropped the
+  // objects (which sit in the right 60 %) off the right edge. Anchor those frames to the right, like the hero poster.
+  var tabletPortraitQ = window.matchMedia("(min-width: 768px) and (max-width: 1023px) and (max-aspect-ratio: 4/5)");
   // The flight's first frame is the hero still's camera; on wider screens
   // the poster is zoomed (index.html #critical, --hero-zoom, origin 100% 22%),
   // so frame 0 is drawn at that zoom and relaxes to 1 by the end of the
@@ -228,7 +231,7 @@
     var cw = canvas.width, ch = canvas.height, iw = img.width, ih = img.height;
     var s = Math.max(cw / iw, ch / ih) * zoom;
     var dw = iw * s, dh = ih * s;
-    var ax = phoneQ.matches ? 0.5 : (zoom > 1 ? HERO_ORIGIN[0] : 0), ay = phoneQ.matches ? 0.7 : (zoom > 1 ? HERO_ORIGIN[1] : 0.5);
+    var ax = phoneQ.matches ? 0.5 : (zoom > 1 ? HERO_ORIGIN[0] : (tabletPortraitQ.matches ? 0.85 : 0)), ay = phoneQ.matches ? 0.7 : (zoom > 1 ? HERO_ORIGIN[1] : 0.5);
     var dx = (cw - dw) * ax, dy = (ch - dh) * ay;
     ctx.drawImage(img, dx, dy, dw, dh);
   }
