@@ -1,0 +1,16 @@
+{
+ "lit": {
+  "seconds": 348.3,
+  "png": "/Users/keenoarrington/stradigi-wt-web-w7/proof/w7/lightmap-lit-2048.png",
+  "samples": 128,
+  "size": 2048,
+  "world_strength": 0.07000000029802322
+ },
+ "dark": {
+  "seconds": 406.2,
+  "png": "/Users/keenoarrington/stradigi-wt-web-w7/proof/w7/lightmap-dark-2048.png",
+  "samples": 128,
+  "size": 2048,
+  "world_strength": 0.07000000029802322
+ }
+}

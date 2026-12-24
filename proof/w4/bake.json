@@ -1,0 +1,12 @@
+{
+ "lit": {
+  "scale": 2.01989,
+  "seconds": 517.0,
+  "npy": "/Users/keenoarrington/stradigi-wt-web-w4/proof/w4/lightmap-lit-2048.npy"
+ },
+ "dark": {
+  "scale": 0.75808,
+  "seconds": 508.8,
+  "npy": "/Users/keenoarrington/stradigi-wt-web-w4/proof/w4/lightmap-dark-2048.npy"
+ }
+}

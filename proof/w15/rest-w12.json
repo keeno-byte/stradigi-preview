@@ -1,0 +1,2068 @@
+{
+ "tag": "w12",
+ "rest": {
+  "390": {
+   "last": 240,
+   "positions": 48,
+   "oneFrame": 48,
+   "settled": 48,
+   "drawnWithin1OfGoal": 48,
+   "bad": 0,
+   "errors": [],
+   "samples": [
+    {
+     "r": 0.0707,
+     "drawn": [
+      20
+     ],
+     "goal": 20,
+     "cur": 20,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-00-f20.jpg"
+    },
+    {
+     "r": 0.9381,
+     "drawn": [
+      217
+     ],
+     "goal": 217,
+     "cur": 217,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0302,
+     "drawn": [
+      12
+     ],
+     "goal": 12,
+     "cur": 12,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5672,
+     "drawn": [
+      133
+     ],
+     "goal": 133,
+     "cur": 133,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4867,
+     "drawn": [
+      115
+     ],
+     "goal": 115,
+     "cur": 115,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-04-f115.jpg"
+    },
+    {
+     "r": 0.7863,
+     "drawn": [
+      182
+     ],
+     "goal": 182,
+     "cur": 182,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7757,
+     "drawn": [
+      180
+     ],
+     "goal": 180,
+     "cur": 180,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1291,
+     "drawn": [
+      31
+     ],
+     "goal": 31,
+     "cur": 31,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4807,
+     "drawn": [
+      113
+     ],
+     "goal": 113,
+     "cur": 113,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-08-f113.jpg"
+    },
+    {
+     "r": 0.126,
+     "drawn": [
+      31
+     ],
+     "goal": 31,
+     "cur": 31,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4584,
+     "drawn": [
+      107
+     ],
+     "goal": 107,
+     "cur": 107,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.58,
+     "drawn": [
+      136
+     ],
+     "goal": 136,
+     "cur": 136,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.9651,
+     "drawn": [
+      227
+     ],
+     "goal": 227,
+     "cur": 227,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-12-f227.jpg"
+    },
+    {
+     "r": 0.467,
+     "drawn": [
+      108
+     ],
+     "goal": 108,
+     "cur": 108,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1268,
+     "drawn": [
+      31
+     ],
+     "goal": 31,
+     "cur": 31,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0523,
+     "drawn": [
+      16
+     ],
+     "goal": 16,
+     "cur": 16,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0033,
+     "drawn": [
+      0
+     ],
+     "goal": -1,
+     "cur": -1,
+     "resting": true,
+     "hero": 1,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-16-f0.jpg"
+    },
+    {
+     "r": 0.3592,
+     "drawn": [
+      87
+     ],
+     "goal": 87,
+     "cur": 87,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6201,
+     "drawn": [
+      144
+     ],
+     "goal": 144,
+     "cur": 144,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.9108,
+     "drawn": [
+      212
+     ],
+     "goal": 212,
+     "cur": 212,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1203,
+     "drawn": [
+      29
+     ],
+     "goal": 29,
+     "cur": 29,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-20-f29.jpg"
+    },
+    {
+     "r": 0.9049,
+     "drawn": [
+      210
+     ],
+     "goal": 210,
+     "cur": 210,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7525,
+     "drawn": [
+      175
+     ],
+     "goal": 175,
+     "cur": 175,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5511,
+     "drawn": [
+      130
+     ],
+     "goal": 130,
+     "cur": 130,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.395,
+     "drawn": [
+      94
+     ],
+     "goal": 94,
+     "cur": 94,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-24-f94.jpg"
+    },
+    {
+     "r": 0.0132,
+     "drawn": [
+      1
+     ],
+     "goal": 1,
+     "cur": 1,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1636,
+     "drawn": [
+      39
+     ],
+     "goal": 39,
+     "cur": 39,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5846,
+     "drawn": [
+      137
+     ],
+     "goal": 137,
+     "cur": 137,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.654,
+     "drawn": [
+      156
+     ],
+     "goal": 156,
+     "cur": 156,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-28-f156.jpg"
+    },
+    {
+     "r": 0.3733,
+     "drawn": [
+      90
+     ],
+     "goal": 90,
+     "cur": 90,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0479,
+     "drawn": [
+      15
+     ],
+     "goal": 15,
+     "cur": 15,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7704,
+     "drawn": [
+      179
+     ],
+     "goal": 179,
+     "cur": 179,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0158,
+     "drawn": [
+      3
+     ],
+     "goal": 3,
+     "cur": 3,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-32-f3.jpg"
+    },
+    {
+     "r": 0.2236,
+     "drawn": [
+      55
+     ],
+     "goal": 55,
+     "cur": 55,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.8663,
+     "drawn": [
+      203
+     ],
+     "goal": 203,
+     "cur": 203,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7511,
+     "drawn": [
+      175
+     ],
+     "goal": 175,
+     "cur": 175,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.13,
+     "drawn": [
+      31
+     ],
+     "goal": 31,
+     "cur": 31,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-36-f31.jpg"
+    },
+    {
+     "r": 0.5867,
+     "drawn": [
+      137
+     ],
+     "goal": 137,
+     "cur": 137,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0219,
+     "drawn": [
+      7
+     ],
+     "goal": 7,
+     "cur": 7,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0698,
+     "drawn": [
+      20
+     ],
+     "goal": 20,
+     "cur": 20,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5153,
+     "drawn": [
+      123
+     ],
+     "goal": 123,
+     "cur": 123,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-40-f123.jpg"
+    },
+    {
+     "r": 0.205,
+     "drawn": [
+      52
+     ],
+     "goal": 52,
+     "cur": 52,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6972,
+     "drawn": [
+      164
+     ],
+     "goal": 164,
+     "cur": 164,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.551,
+     "drawn": [
+      130
+     ],
+     "goal": 130,
+     "cur": 130,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6305,
+     "drawn": [
+      147
+     ],
+     "goal": 147,
+     "cur": 147,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-390-44-f147.jpg"
+    },
+    {
+     "r": 0.5962,
+     "drawn": [
+      139
+     ],
+     "goal": 139,
+     "cur": 139,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7969,
+     "drawn": [
+      187
+     ],
+     "goal": 187,
+     "cur": 187,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0993,
+     "drawn": [
+      25
+     ],
+     "goal": 25,
+     "cur": 25,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    }
+   ]
+  },
+  "1280": {
+   "last": 240,
+   "positions": 48,
+   "oneFrame": 48,
+   "settled": 48,
+   "drawnWithin1OfGoal": 48,
+   "bad": 0,
+   "errors": [],
+   "samples": [
+    {
+     "r": 0.4777,
+     "drawn": [
+      112
+     ],
+     "goal": 112,
+     "cur": 112,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-00-f112.jpg"
+    },
+    {
+     "r": 0.4602,
+     "drawn": [
+      107
+     ],
+     "goal": 107,
+     "cur": 107,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5166,
+     "drawn": [
+      124
+     ],
+     "goal": 124,
+     "cur": 124,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6137,
+     "drawn": [
+      142
+     ],
+     "goal": 142,
+     "cur": 142,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.2396,
+     "drawn": [
+      58
+     ],
+     "goal": 58,
+     "cur": 58,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-04-f58.jpg"
+    },
+    {
+     "r": 0.3116,
+     "drawn": [
+      72
+     ],
+     "goal": 72,
+     "cur": 72,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.3825,
+     "drawn": [
+      92
+     ],
+     "goal": 92,
+     "cur": 92,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.271,
+     "drawn": [
+      64
+     ],
+     "goal": 64,
+     "cur": 64,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.2304,
+     "drawn": [
+      57
+     ],
+     "goal": 57,
+     "cur": 57,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-08-f57.jpg"
+    },
+    {
+     "r": 0.6181,
+     "drawn": [
+      143
+     ],
+     "goal": 143,
+     "cur": 143,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0406,
+     "drawn": [
+      14
+     ],
+     "goal": 14,
+     "cur": 14,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.639,
+     "drawn": [
+      150
+     ],
+     "goal": 150,
+     "cur": 150,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.9873,
+     "drawn": [
+      235
+     ],
+     "goal": 235,
+     "cur": 235,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-12-f235.jpg"
+    },
+    {
+     "r": 0.4207,
+     "drawn": [
+      99
+     ],
+     "goal": 99,
+     "cur": 99,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5596,
+     "drawn": [
+      132
+     ],
+     "goal": 132,
+     "cur": 132,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.687,
+     "drawn": [
+      162
+     ],
+     "goal": 162,
+     "cur": 162,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7263,
+     "drawn": [
+      170
+     ],
+     "goal": 170,
+     "cur": 170,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-16-f170.jpg"
+    },
+    {
+     "r": 0.8548,
+     "drawn": [
+      201
+     ],
+     "goal": 201,
+     "cur": 201,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0792,
+     "drawn": [
+      21
+     ],
+     "goal": 21,
+     "cur": 21,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.225,
+     "drawn": [
+      55
+     ],
+     "goal": 55,
+     "cur": 55,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.227,
+     "drawn": [
+      56
+     ],
+     "goal": 56,
+     "cur": 56,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-20-f56.jpg"
+    },
+    {
+     "r": 0.1567,
+     "drawn": [
+      37
+     ],
+     "goal": 37,
+     "cur": 37,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6706,
+     "drawn": [
+      159
+     ],
+     "goal": 159,
+     "cur": 159,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.8949,
+     "drawn": [
+      208
+     ],
+     "goal": 208,
+     "cur": 208,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.3925,
+     "drawn": [
+      94
+     ],
+     "goal": 94,
+     "cur": 94,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-24-f94.jpg"
+    },
+    {
+     "r": 0.9317,
+     "drawn": [
+      216
+     ],
+     "goal": 216,
+     "cur": 216,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4259,
+     "drawn": [
+      100
+     ],
+     "goal": 100,
+     "cur": 100,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0093,
+     "drawn": [
+      0
+     ],
+     "goal": 0,
+     "cur": 0,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.8062,
+     "drawn": [
+      190
+     ],
+     "goal": 190,
+     "cur": 190,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-28-f190.jpg"
+    },
+    {
+     "r": 0.0386,
+     "drawn": [
+      14
+     ],
+     "goal": 14,
+     "cur": 14,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6474,
+     "drawn": [
+      153
+     ],
+     "goal": 153,
+     "cur": 153,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.2731,
+     "drawn": [
+      65
+     ],
+     "goal": 65,
+     "cur": 65,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6179,
+     "drawn": [
+      143
+     ],
+     "goal": 143,
+     "cur": 143,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-32-f143.jpg"
+    },
+    {
+     "r": 0.8345,
+     "drawn": [
+      197
+     ],
+     "goal": 197,
+     "cur": 197,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.2191,
+     "drawn": [
+      54
+     ],
+     "goal": 54,
+     "cur": 54,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.519,
+     "drawn": [
+      124
+     ],
+     "goal": 124,
+     "cur": 124,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.2116,
+     "drawn": [
+      53
+     ],
+     "goal": 53,
+     "cur": 53,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-36-f53.jpg"
+    },
+    {
+     "r": 0.6364,
+     "drawn": [
+      149
+     ],
+     "goal": 149,
+     "cur": 149,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.8081,
+     "drawn": [
+      191
+     ],
+     "goal": 191,
+     "cur": 191,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1007,
+     "drawn": [
+      26
+     ],
+     "goal": 26,
+     "cur": 26,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.229,
+     "drawn": [
+      56
+     ],
+     "goal": 56,
+     "cur": 56,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-40-f56.jpg"
+    },
+    {
+     "r": 0.3455,
+     "drawn": [
+      85
+     ],
+     "goal": 85,
+     "cur": 85,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4822,
+     "drawn": [
+      113
+     ],
+     "goal": 113,
+     "cur": 113,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.3098,
+     "drawn": [
+      72
+     ],
+     "goal": 72,
+     "cur": 72,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0221,
+     "drawn": [
+      7
+     ],
+     "goal": 7,
+     "cur": 7,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w12-1280-44-f7.jpg"
+    },
+    {
+     "r": 0.5251,
+     "drawn": [
+      125
+     ],
+     "goal": 125,
+     "cur": 125,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4836,
+     "drawn": [
+      114
+     ],
+     "goal": 114,
+     "cur": 114,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1633,
+     "drawn": [
+      39
+     ],
+     "goal": 39,
+     "cur": 39,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    }
+   ]
+  }
+ },
+ "contrast": {}
+}

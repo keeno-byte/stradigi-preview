@@ -1,0 +1,255 @@
+{
+ "noWebGL:test": {
+  "mode": "no-world",
+  "reason": "webgl-unavailable",
+  "errors": 0,
+  "warnings": 0,
+  "debugLines": 1,
+  "errorText": [],
+  "classNoWorld": true,
+  "threeFetched": 0
+ },
+ "noWebGL:index": {
+  "mode": "no-world",
+  "reason": "webgl-unavailable",
+  "errors": 0,
+  "warnings": 0,
+  "debugLines": 1,
+  "errorText": [],
+  "classNoWorld": true,
+  "threeFetched": 0
+ },
+ "contextLost:test": {
+  "mode": "no-world",
+  "reason": "context-lost",
+  "errors": 0,
+  "warnings": 0,
+  "debugLines": 1,
+  "errorText": [],
+  "classNoWorld": true,
+  "liveBefore": "live",
+  "canvasDisplay": "none"
+ },
+ "contextLost:index": {
+  "mode": "no-world",
+  "reason": "context-lost",
+  "errors": 0,
+  "warnings": 0,
+  "debugLines": 1,
+  "errorText": [],
+  "classNoWorld": true,
+  "liveBefore": "live",
+  "canvasDisplay": "none"
+ },
+ "glb404": {
+  "mode": "no-world",
+  "reason": "room-missing",
+  "errors": 1,
+  "warnings": 0,
+  "debugLines": 1,
+  "errorText": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "classNoWorld": true,
+  "note": "errors here are the browser's own network line for the 404 if any; page script logs none"
+ },
+ "reduced:test": {
+  "mode": "no-world",
+  "reason": "reduced-motion",
+  "errors": 0,
+  "warnings": 0,
+  "debugLines": 1,
+  "errorText": [],
+  "classNoWorld": true,
+  "threeFetched": 0
+ },
+ "reduced:index": {
+  "errors": 0,
+  "warnings": 0,
+  "debugLines": 0,
+  "errorText": [],
+  "classNoWorld": true,
+  "threeFetched": 0
+ },
+ "m3": {
+  "lightmaps": "placeholder:42",
+  "onAt30": {
+   "smart-automation": 1,
+   "authority-builder": 1,
+   "business-engine": 0,
+   "financial-clarity": 0,
+   "productivity-powerhouse": 0,
+   "growth-mentorship": 0
+  },
+  "onAt75": {
+   "smart-automation": 1,
+   "authority-builder": 1,
+   "business-engine": 1,
+   "financial-clarity": 1,
+   "productivity-powerhouse": 1,
+   "growth-mentorship": 1
+  },
+  "onBackAt30": {
+   "smart-automation": 1,
+   "authority-builder": 1,
+   "business-engine": 0,
+   "financial-clarity": 0,
+   "productivity-powerhouse": 0,
+   "growth-mentorship": 0
+  },
+  "pngBytesDiffer": 0,
+  "sameLength": true,
+  "errors": 0,
+  "warnings": 0
+ },
+ "lightmapVisible": {
+  "note": "lm-on.png vs lm-off.png, same scrollY",
+  "differ": true
+ },
+ "strip-test-w1280": {
+  "rows": [
+   {
+    "f": 0.8,
+    "fade": 0.813,
+    "clip": 0,
+    "canvasVisibility": "visible"
+   },
+   {
+    "f": 0.9,
+    "fade": 0,
+    "clip": 0,
+    "canvasVisibility": "hidden"
+   },
+   {
+    "f": 0.96,
+    "fade": 0,
+    "clip": 0,
+    "canvasVisibility": "hidden"
+   },
+   {
+    "f": 1,
+    "fade": 0,
+    "clip": 192,
+    "canvasVisibility": "hidden"
+   }
+  ],
+  "errors": 0,
+  "warnings": 0
+ },
+ "strip-test-w390": {
+  "rows": [
+   {
+    "f": 0.8,
+    "fade": 0.83,
+    "clip": 0,
+    "canvasVisibility": "visible"
+   },
+   {
+    "f": 0.9,
+    "fade": 0,
+    "clip": 0,
+    "canvasVisibility": "hidden"
+   },
+   {
+    "f": 0.96,
+    "fade": 0,
+    "clip": 0,
+    "canvasVisibility": "hidden"
+   },
+   {
+    "f": 1,
+    "fade": 0,
+    "clip": 192,
+    "canvasVisibility": "hidden"
+   }
+  ],
+  "errors": 0,
+  "warnings": 0
+ },
+ "strip-index-w1280": {
+  "rows": [
+   {
+    "f": 0.8,
+    "fade": 0,
+    "clip": 0,
+    "canvasVisibility": "hidden"
+   },
+   {
+    "f": 0.9,
+    "fade": 0,
+    "clip": 0,
+    "canvasVisibility": "hidden"
+   },
+   {
+    "f": 0.96,
+    "fade": 0,
+    "clip": 45,
+    "canvasVisibility": "hidden"
+   },
+   {
+    "f": 1,
+    "fade": 0,
+    "clip": 460,
+    "canvasVisibility": "hidden"
+   }
+  ],
+  "errors": 0,
+  "warnings": 0
+ },
+ "strip-index-w390": {
+  "rows": [
+   {
+    "f": 0.8,
+    "fade": 0,
+    "clip": 0,
+    "canvasVisibility": "hidden"
+   },
+   {
+    "f": 0.9,
+    "fade": 0,
+    "clip": 0,
+    "canvasVisibility": "hidden"
+   },
+   {
+    "f": 0.96,
+    "fade": 0,
+    "clip": 569,
+    "canvasVisibility": "hidden"
+   },
+   {
+    "f": 1,
+    "fade": 0,
+    "clip": 1138,
+    "canvasVisibility": "hidden"
+   }
+  ],
+  "errors": 0,
+  "warnings": 0
+ },
+ "perf390x4": {
+  "mode": "live",
+  "reason": "",
+  "dpr": 1.5,
+  "frameP95": 18.3,
+  "frames": 1157,
+  "contexts": 1,
+  "textureBytes": 4561888,
+  "textureMB": 4.35,
+  "phoneTier": true,
+  "longMax": 0,
+  "longTotal": 0,
+  "errors": 0,
+  "warnings": 0
+ },
+ "watchdogIndex": {
+  "sequence": [
+   "live//dpr1.5",
+   "live/watchdog-dpr1/dpr1",
+   "no-world/watchdog-slow/dpr1"
+  ],
+  "final": "no-world:watchdog-slow",
+  "classNoWorld": true,
+  "errors": 0,
+  "warnings": 0
+ }
+}

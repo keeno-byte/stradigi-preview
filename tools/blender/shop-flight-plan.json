@@ -1,0 +1,8566 @@
+{
+"390": [
+{
+"n": 0,
+"f": 0,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 1,
+"f": 0.352941,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 2,
+"f": 0.705882,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 3,
+"f": 1.058824,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 4,
+"f": 1.411765,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 5,
+"f": 1.764706,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 6,
+"f": 2.117647,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 7,
+"f": 2.470588,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 8,
+"f": 2.823529,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 9,
+"f": 3.176471,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 10,
+"f": 3.529412,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 11,
+"f": 3.882353,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 12,
+"f": 4.235294,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 13,
+"f": 4.588235,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 14,
+"f": 4.941176,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 15,
+"f": 5.294118,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 16,
+"f": 5.647059,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 17,
+"f": 6.0,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 18,
+"f": 6.352941,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 19,
+"f": 6.705882,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 20,
+"f": 7.058824,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 21,
+"f": 7.411765,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 22,
+"f": 7.764706,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 23,
+"f": 8.117647,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 24,
+"f": 8.470588,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 25,
+"f": 8.823529,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 26,
+"f": 9.176471,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 27,
+"f": 9.529412,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 28,
+"f": 9.882353,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 29,
+"f": 10.235294,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 30,
+"f": 10.588235,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 31,
+"f": 10.941176,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 32,
+"f": 11.294118,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 33,
+"f": 11.647059,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 34,
+"f": 12,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 35,
+"f": 13,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 36,
+"f": 14,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 37,
+"f": 15,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 38,
+"f": 16,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 39,
+"f": 17,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 40,
+"f": 18,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 41,
+"f": 19,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 42,
+"f": 20,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 43,
+"f": 21,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 44,
+"f": 22,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 45,
+"f": 23,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 46,
+"f": 24,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 47,
+"f": 25,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 48,
+"f": 26,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 49,
+"f": 27,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 50,
+"f": 28,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 51,
+"f": 29,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 52,
+"f": 30,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 53,
+"f": 31,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 54,
+"f": 32,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 55,
+"f": 33,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 56,
+"f": 34,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 57,
+"f": 35,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 58,
+"f": 36,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 59,
+"f": 36.352941,
+"kind": "travel",
+"station": 2,
+"lin": 2.04,
+"lext": 1.0,
+"lgl": 1.208,
+"keep": false
+},
+{
+"n": 60,
+"f": 36.705882,
+"kind": "travel",
+"station": 2,
+"lin": 2.472,
+"lext": 1.0,
+"lgl": 1.294,
+"keep": false
+},
+{
+"n": 61,
+"f": 37.058824,
+"kind": "travel",
+"station": 2,
+"lin": 2.994,
+"lext": 1.0,
+"lgl": 1.399,
+"keep": false
+},
+{
+"n": 62,
+"f": 37.411765,
+"kind": "travel",
+"station": 2,
+"lin": 3.587,
+"lext": 1.0,
+"lgl": 1.517,
+"keep": false
+},
+{
+"n": 63,
+"f": 37.764706,
+"kind": "travel",
+"station": 2,
+"lin": 4.214,
+"lext": 1.0,
+"lgl": 1.643,
+"keep": false
+},
+{
+"n": 64,
+"f": 38.117647,
+"kind": "travel",
+"station": 2,
+"lin": 4.825,
+"lext": 1.0,
+"lgl": 1.765,
+"keep": false
+},
+{
+"n": 65,
+"f": 38.470588,
+"kind": "travel",
+"station": 2,
+"lin": 5.358,
+"lext": 1.0,
+"lgl": 1.872,
+"keep": false
+},
+{
+"n": 66,
+"f": 38.823529,
+"kind": "travel",
+"station": 2,
+"lin": 5.756,
+"lext": 1.0,
+"lgl": 1.951,
+"keep": false
+},
+{
+"n": 67,
+"f": 39.176471,
+"kind": "travel",
+"station": 2,
+"lin": 5.971,
+"lext": 1.0,
+"lgl": 1.994,
+"keep": false
+},
+{
+"n": 68,
+"f": 39.529412,
+"kind": "travel",
+"station": 2,
+"lin": 5.975,
+"lext": 1.0,
+"lgl": 1.995,
+"keep": false
+},
+{
+"n": 69,
+"f": 39.882353,
+"kind": "travel",
+"station": 2,
+"lin": 5.769,
+"lext": 1.0,
+"lgl": 1.954,
+"keep": false
+},
+{
+"n": 70,
+"f": 40.235294,
+"kind": "travel",
+"station": 2,
+"lin": 5.377,
+"lext": 1.0,
+"lgl": 1.875,
+"keep": false
+},
+{
+"n": 71,
+"f": 40.588235,
+"kind": "travel",
+"station": 2,
+"lin": 4.848,
+"lext": 1.0,
+"lgl": 1.77,
+"keep": false
+},
+{
+"n": 72,
+"f": 40.941176,
+"kind": "travel",
+"station": 2,
+"lin": 4.239,
+"lext": 1.0,
+"lgl": 1.648,
+"keep": false
+},
+{
+"n": 73,
+"f": 41.294118,
+"kind": "travel",
+"station": 2,
+"lin": 3.612,
+"lext": 1.0,
+"lgl": 1.522,
+"keep": false
+},
+{
+"n": 74,
+"f": 41.647059,
+"kind": "travel",
+"station": 2,
+"lin": 3.016,
+"lext": 1.0,
+"lgl": 1.403,
+"keep": false
+},
+{
+"n": 75,
+"f": 42.0,
+"kind": "travel",
+"station": 2,
+"lin": 2.491,
+"lext": 1.0,
+"lgl": 1.298,
+"keep": false
+},
+{
+"n": 76,
+"f": 42.352941,
+"kind": "travel",
+"station": 2,
+"lin": 2.056,
+"lext": 1.0,
+"lgl": 1.211,
+"keep": false
+},
+{
+"n": 77,
+"f": 42.705882,
+"kind": "travel",
+"station": 2,
+"lin": 1.716,
+"lext": 1.0,
+"lgl": 1.143,
+"keep": false
+},
+{
+"n": 78,
+"f": 43.058824,
+"kind": "travel",
+"station": 2,
+"lin": 1.465,
+"lext": 1.0,
+"lgl": 1.093,
+"keep": false
+},
+{
+"n": 79,
+"f": 43.411765,
+"kind": "travel",
+"station": 2,
+"lin": 1.289,
+"lext": 1.0,
+"lgl": 1.058,
+"keep": false
+},
+{
+"n": 80,
+"f": 43.764706,
+"kind": "travel",
+"station": 2,
+"lin": 1.172,
+"lext": 1.0,
+"lgl": 1.034,
+"keep": false
+},
+{
+"n": 81,
+"f": 44.117647,
+"kind": "travel",
+"station": 2,
+"lin": 1.098,
+"lext": 1.0,
+"lgl": 1.02,
+"keep": false
+},
+{
+"n": 82,
+"f": 44.470588,
+"kind": "travel",
+"station": 2,
+"lin": 1.054,
+"lext": 1.0,
+"lgl": 1.011,
+"keep": false
+},
+{
+"n": 83,
+"f": 44.823529,
+"kind": "travel",
+"station": 2,
+"lin": 1.028,
+"lext": 1.0,
+"lgl": 1.006,
+"keep": false
+},
+{
+"n": 84,
+"f": 45.176471,
+"kind": "travel",
+"station": 2,
+"lin": 1.014,
+"lext": 1.0,
+"lgl": 1.003,
+"keep": false
+},
+{
+"n": 85,
+"f": 45.529412,
+"kind": "travel",
+"station": 2,
+"lin": 1.007,
+"lext": 1.0,
+"lgl": 1.001,
+"keep": false
+},
+{
+"n": 86,
+"f": 45.882353,
+"kind": "travel",
+"station": 2,
+"lin": 1.003,
+"lext": 1.0,
+"lgl": 1.001,
+"keep": false
+},
+{
+"n": 87,
+"f": 46.235294,
+"kind": "travel",
+"station": 2,
+"lin": 1.001,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 88,
+"f": 46.588235,
+"kind": "travel",
+"station": 2,
+"lin": 1.001,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 89,
+"f": 46.941176,
+"kind": "travel",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 90,
+"f": 47.294118,
+"kind": "travel",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 91,
+"f": 47.647059,
+"kind": "travel",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 92,
+"f": 48,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 93,
+"f": 49,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 94,
+"f": 50,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 95,
+"f": 51,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 96,
+"f": 52,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 97,
+"f": 53,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 98,
+"f": 54,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 99,
+"f": 55,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 100,
+"f": 56,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 101,
+"f": 57,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 102,
+"f": 58,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 103,
+"f": 59,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 104,
+"f": 60,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 105,
+"f": 61,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 106,
+"f": 62,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 107,
+"f": 63,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 108,
+"f": 64,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 109,
+"f": 65,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 110,
+"f": 66,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 111,
+"f": 67,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 112,
+"f": 68,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 113,
+"f": 69,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 114,
+"f": 70,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 115,
+"f": 71,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 116,
+"f": 72,
+"kind": "dwell",
+"station": 2,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 117,
+"f": 72.352941,
+"kind": "travel",
+"station": 3,
+"lin": 1.395,
+"lext": 1.0,
+"lgl": 1.079,
+"keep": false
+},
+{
+"n": 118,
+"f": 72.705882,
+"kind": "travel",
+"station": 3,
+"lin": 1.835,
+"lext": 1.0,
+"lgl": 1.167,
+"keep": false
+},
+{
+"n": 119,
+"f": 73.058824,
+"kind": "travel",
+"station": 3,
+"lin": 2.314,
+"lext": 1.0,
+"lgl": 1.263,
+"keep": false
+},
+{
+"n": 120,
+"f": 73.411765,
+"kind": "travel",
+"station": 3,
+"lin": 2.828,
+"lext": 1.0,
+"lgl": 1.366,
+"keep": false
+},
+{
+"n": 121,
+"f": 73.764706,
+"kind": "travel",
+"station": 3,
+"lin": 3.368,
+"lext": 1.0,
+"lgl": 1.474,
+"keep": false
+},
+{
+"n": 122,
+"f": 74.117647,
+"kind": "travel",
+"station": 3,
+"lin": 3.93,
+"lext": 1.0,
+"lgl": 1.586,
+"keep": false
+},
+{
+"n": 123,
+"f": 74.470588,
+"kind": "travel",
+"station": 3,
+"lin": 4.508,
+"lext": 1.0,
+"lgl": 1.702,
+"keep": false
+},
+{
+"n": 124,
+"f": 74.823529,
+"kind": "travel",
+"station": 3,
+"lin": 5.095,
+"lext": 1.0,
+"lgl": 1.819,
+"keep": false
+},
+{
+"n": 125,
+"f": 75.176471,
+"kind": "travel",
+"station": 3,
+"lin": 5.687,
+"lext": 1.0,
+"lgl": 1.937,
+"keep": false
+},
+{
+"n": 126,
+"f": 75.529412,
+"kind": "travel",
+"station": 3,
+"lin": 6.278,
+"lext": 1.0,
+"lgl": 2.056,
+"keep": false
+},
+{
+"n": 127,
+"f": 75.882353,
+"kind": "travel",
+"station": 3,
+"lin": 6.864,
+"lext": 1.0,
+"lgl": 2.173,
+"keep": false
+},
+{
+"n": 128,
+"f": 76.235294,
+"kind": "travel",
+"station": 3,
+"lin": 7.438,
+"lext": 1.0,
+"lgl": 2.288,
+"keep": false
+},
+{
+"n": 129,
+"f": 76.588235,
+"kind": "travel",
+"station": 3,
+"lin": 7.998,
+"lext": 1.0,
+"lgl": 2.4,
+"keep": false
+},
+{
+"n": 130,
+"f": 76.941176,
+"kind": "travel",
+"station": 3,
+"lin": 8.538,
+"lext": 1.0,
+"lgl": 2.508,
+"keep": false
+},
+{
+"n": 131,
+"f": 77.294118,
+"kind": "travel",
+"station": 3,
+"lin": 9.054,
+"lext": 1.0,
+"lgl": 2.611,
+"keep": false
+},
+{
+"n": 132,
+"f": 77.647059,
+"kind": "travel",
+"station": 3,
+"lin": 9.542,
+"lext": 1.0,
+"lgl": 2.708,
+"keep": false
+},
+{
+"n": 133,
+"f": 78.0,
+"kind": "travel",
+"station": 3,
+"lin": 10.0,
+"lext": 1.0,
+"lgl": 2.8,
+"keep": false
+},
+{
+"n": 134,
+"f": 78.352941,
+"kind": "travel",
+"station": 3,
+"lin": 10.424,
+"lext": 1.0,
+"lgl": 2.885,
+"keep": false
+},
+{
+"n": 135,
+"f": 78.705882,
+"kind": "travel",
+"station": 3,
+"lin": 10.81,
+"lext": 1.0,
+"lgl": 2.962,
+"keep": false
+},
+{
+"n": 136,
+"f": 79.058824,
+"kind": "travel",
+"station": 3,
+"lin": 11.157,
+"lext": 1.0,
+"lgl": 3.031,
+"keep": false
+},
+{
+"n": 137,
+"f": 79.411765,
+"kind": "travel",
+"station": 3,
+"lin": 11.462,
+"lext": 1.0,
+"lgl": 3.092,
+"keep": false
+},
+{
+"n": 138,
+"f": 79.764706,
+"kind": "travel",
+"station": 3,
+"lin": 11.723,
+"lext": 1.0,
+"lgl": 3.145,
+"keep": false
+},
+{
+"n": 139,
+"f": 80.117647,
+"kind": "travel",
+"station": 3,
+"lin": 11.938,
+"lext": 1.0,
+"lgl": 3.188,
+"keep": false
+},
+{
+"n": 140,
+"f": 80.470588,
+"kind": "travel",
+"station": 3,
+"lin": 12.106,
+"lext": 1.0,
+"lgl": 3.221,
+"keep": false
+},
+{
+"n": 141,
+"f": 80.823529,
+"kind": "travel",
+"station": 3,
+"lin": 12.225,
+"lext": 1.0,
+"lgl": 3.245,
+"keep": false
+},
+{
+"n": 142,
+"f": 81.176471,
+"kind": "travel",
+"station": 3,
+"lin": 12.294,
+"lext": 1.0,
+"lgl": 3.259,
+"keep": false
+},
+{
+"n": 143,
+"f": 81.529412,
+"kind": "travel",
+"station": 3,
+"lin": 12.313,
+"lext": 1.0,
+"lgl": 3.263,
+"keep": false
+},
+{
+"n": 144,
+"f": 81.882353,
+"kind": "travel",
+"station": 3,
+"lin": 12.281,
+"lext": 1.0,
+"lgl": 3.256,
+"keep": false
+},
+{
+"n": 145,
+"f": 82.235294,
+"kind": "travel",
+"station": 3,
+"lin": 12.198,
+"lext": 1.0,
+"lgl": 3.24,
+"keep": false
+},
+{
+"n": 146,
+"f": 82.588235,
+"kind": "travel",
+"station": 3,
+"lin": 12.062,
+"lext": 1.0,
+"lgl": 3.212,
+"keep": false
+},
+{
+"n": 147,
+"f": 82.941176,
+"kind": "travel",
+"station": 3,
+"lin": 11.875,
+"lext": 1.0,
+"lgl": 3.175,
+"keep": false
+},
+{
+"n": 148,
+"f": 83.294118,
+"kind": "travel",
+"station": 3,
+"lin": 11.635,
+"lext": 1.0,
+"lgl": 3.127,
+"keep": false
+},
+{
+"n": 149,
+"f": 83.647059,
+"kind": "travel",
+"station": 3,
+"lin": 11.344,
+"lext": 1.0,
+"lgl": 3.069,
+"keep": false
+},
+{
+"n": 150,
+"f": 84,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 151,
+"f": 85,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 152,
+"f": 86,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 153,
+"f": 87,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 154,
+"f": 88,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 155,
+"f": 89,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 156,
+"f": 90,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 157,
+"f": 91,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 158,
+"f": 92,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 159,
+"f": 93,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 160,
+"f": 94,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 161,
+"f": 95,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 162,
+"f": 96,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 163,
+"f": 97,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 164,
+"f": 98,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 165,
+"f": 99,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 166,
+"f": 100,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 167,
+"f": 101,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 168,
+"f": 102,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 169,
+"f": 103,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 170,
+"f": 104,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 171,
+"f": 105,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 172,
+"f": 106,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 173,
+"f": 107,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 174,
+"f": 108,
+"kind": "dwell",
+"station": 3,
+"lin": 11.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 175,
+"f": 108.352941,
+"kind": "travel",
+"station": 4,
+"lin": 11.073,
+"lext": 1.0,
+"lgl": 3.015,
+"keep": false
+},
+{
+"n": 176,
+"f": 108.705882,
+"kind": "travel",
+"station": 4,
+"lin": 11.109,
+"lext": 1.0,
+"lgl": 3.022,
+"keep": false
+},
+{
+"n": 177,
+"f": 109.058824,
+"kind": "travel",
+"station": 4,
+"lin": 11.109,
+"lext": 1.0,
+"lgl": 3.022,
+"keep": false
+},
+{
+"n": 178,
+"f": 109.411765,
+"kind": "travel",
+"station": 4,
+"lin": 11.074,
+"lext": 1.0,
+"lgl": 3.015,
+"keep": false
+},
+{
+"n": 179,
+"f": 109.764706,
+"kind": "travel",
+"station": 4,
+"lin": 11.007,
+"lext": 1.0,
+"lgl": 3.001,
+"keep": false
+},
+{
+"n": 180,
+"f": 110.117647,
+"kind": "travel",
+"station": 4,
+"lin": 10.908,
+"lext": 1.0,
+"lgl": 2.982,
+"keep": false
+},
+{
+"n": 181,
+"f": 110.470588,
+"kind": "travel",
+"station": 4,
+"lin": 10.78,
+"lext": 1.0,
+"lgl": 2.956,
+"keep": false
+},
+{
+"n": 182,
+"f": 110.823529,
+"kind": "travel",
+"station": 4,
+"lin": 10.623,
+"lext": 1.0,
+"lgl": 2.925,
+"keep": false
+},
+{
+"n": 183,
+"f": 111.176471,
+"kind": "travel",
+"station": 4,
+"lin": 10.441,
+"lext": 1.0,
+"lgl": 2.888,
+"keep": false
+},
+{
+"n": 184,
+"f": 111.529412,
+"kind": "travel",
+"station": 4,
+"lin": 10.233,
+"lext": 1.0,
+"lgl": 2.847,
+"keep": false
+},
+{
+"n": 185,
+"f": 111.882353,
+"kind": "travel",
+"station": 4,
+"lin": 10.003,
+"lext": 1.0,
+"lgl": 2.801,
+"keep": false
+},
+{
+"n": 186,
+"f": 112.235294,
+"kind": "travel",
+"station": 4,
+"lin": 9.752,
+"lext": 1.0,
+"lgl": 2.75,
+"keep": false
+},
+{
+"n": 187,
+"f": 112.588235,
+"kind": "travel",
+"station": 4,
+"lin": 9.482,
+"lext": 1.0,
+"lgl": 2.696,
+"keep": false
+},
+{
+"n": 188,
+"f": 112.941176,
+"kind": "travel",
+"station": 4,
+"lin": 9.194,
+"lext": 1.0,
+"lgl": 2.639,
+"keep": false
+},
+{
+"n": 189,
+"f": 113.294118,
+"kind": "travel",
+"station": 4,
+"lin": 8.892,
+"lext": 1.0,
+"lgl": 2.578,
+"keep": false
+},
+{
+"n": 190,
+"f": 113.647059,
+"kind": "travel",
+"station": 4,
+"lin": 8.576,
+"lext": 1.0,
+"lgl": 2.515,
+"keep": false
+},
+{
+"n": 191,
+"f": 114.0,
+"kind": "travel",
+"station": 4,
+"lin": 8.25,
+"lext": 1.0,
+"lgl": 2.45,
+"keep": false
+},
+{
+"n": 192,
+"f": 114.352941,
+"kind": "travel",
+"station": 4,
+"lin": 7.915,
+"lext": 1.0,
+"lgl": 2.383,
+"keep": false
+},
+{
+"n": 193,
+"f": 114.705882,
+"kind": "travel",
+"station": 4,
+"lin": 7.574,
+"lext": 1.0,
+"lgl": 2.315,
+"keep": false
+},
+{
+"n": 194,
+"f": 115.058824,
+"kind": "travel",
+"station": 4,
+"lin": 7.229,
+"lext": 1.0,
+"lgl": 2.246,
+"keep": false
+},
+{
+"n": 195,
+"f": 115.411765,
+"kind": "travel",
+"station": 4,
+"lin": 6.883,
+"lext": 1.0,
+"lgl": 2.177,
+"keep": false
+},
+{
+"n": 196,
+"f": 115.764706,
+"kind": "travel",
+"station": 4,
+"lin": 6.538,
+"lext": 1.0,
+"lgl": 2.108,
+"keep": false
+},
+{
+"n": 197,
+"f": 116.117647,
+"kind": "travel",
+"station": 4,
+"lin": 6.197,
+"lext": 1.0,
+"lgl": 2.039,
+"keep": false
+},
+{
+"n": 198,
+"f": 116.470588,
+"kind": "travel",
+"station": 4,
+"lin": 5.863,
+"lext": 1.0,
+"lgl": 1.973,
+"keep": false
+},
+{
+"n": 199,
+"f": 116.823529,
+"kind": "travel",
+"station": 4,
+"lin": 5.537,
+"lext": 1.0,
+"lgl": 1.907,
+"keep": false
+},
+{
+"n": 200,
+"f": 117.176471,
+"kind": "travel",
+"station": 4,
+"lin": 5.224,
+"lext": 1.0,
+"lgl": 1.845,
+"keep": false
+},
+{
+"n": 201,
+"f": 117.529412,
+"kind": "travel",
+"station": 4,
+"lin": 4.925,
+"lext": 1.0,
+"lgl": 1.785,
+"keep": false
+},
+{
+"n": 202,
+"f": 117.882353,
+"kind": "travel",
+"station": 4,
+"lin": 4.645,
+"lext": 1.0,
+"lgl": 1.729,
+"keep": false
+},
+{
+"n": 203,
+"f": 118.235294,
+"kind": "travel",
+"station": 4,
+"lin": 4.385,
+"lext": 1.0,
+"lgl": 1.677,
+"keep": false
+},
+{
+"n": 204,
+"f": 118.588235,
+"kind": "travel",
+"station": 4,
+"lin": 4.148,
+"lext": 1.0,
+"lgl": 1.63,
+"keep": false
+},
+{
+"n": 205,
+"f": 118.941176,
+"kind": "travel",
+"station": 4,
+"lin": 3.939,
+"lext": 1.0,
+"lgl": 1.588,
+"keep": false
+},
+{
+"n": 206,
+"f": 119.294118,
+"kind": "travel",
+"station": 4,
+"lin": 3.759,
+"lext": 1.0,
+"lgl": 1.552,
+"keep": false
+},
+{
+"n": 207,
+"f": 119.647059,
+"kind": "travel",
+"station": 4,
+"lin": 3.611,
+"lext": 1.0,
+"lgl": 1.522,
+"keep": false
+},
+{
+"n": 208,
+"f": 120,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 209,
+"f": 121,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 210,
+"f": 122,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 211,
+"f": 123,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 212,
+"f": 124,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 213,
+"f": 125,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 214,
+"f": 126,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 215,
+"f": 127,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 216,
+"f": 128,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 217,
+"f": 129,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 218,
+"f": 130,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 219,
+"f": 131,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 220,
+"f": 132,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 221,
+"f": 133,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 222,
+"f": 134,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 223,
+"f": 135,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 224,
+"f": 136,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 225,
+"f": 137,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 226,
+"f": 138,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 227,
+"f": 139,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 228,
+"f": 140,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 229,
+"f": 141,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 230,
+"f": 142,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 231,
+"f": 143,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 232,
+"f": 144,
+"kind": "dwell",
+"station": 4,
+"lin": 3.5,
+"lext": 1.0,
+"lgl": 1.5,
+"keep": false
+},
+{
+"n": 233,
+"f": 144.352941,
+"kind": "travel",
+"station": 5,
+"lin": 3.645,
+"lext": 1.0,
+"lgl": 1.529,
+"keep": false
+},
+{
+"n": 234,
+"f": 144.705882,
+"kind": "travel",
+"station": 5,
+"lin": 3.801,
+"lext": 1.0,
+"lgl": 1.56,
+"keep": false
+},
+{
+"n": 235,
+"f": 145.058824,
+"kind": "travel",
+"station": 5,
+"lin": 3.965,
+"lext": 1.0,
+"lgl": 1.593,
+"keep": false
+},
+{
+"n": 236,
+"f": 145.411765,
+"kind": "travel",
+"station": 5,
+"lin": 4.138,
+"lext": 1.0,
+"lgl": 1.628,
+"keep": false
+},
+{
+"n": 237,
+"f": 145.764706,
+"kind": "travel",
+"station": 5,
+"lin": 4.315,
+"lext": 1.0,
+"lgl": 1.663,
+"keep": false
+},
+{
+"n": 238,
+"f": 146.117647,
+"kind": "travel",
+"station": 5,
+"lin": 4.496,
+"lext": 1.0,
+"lgl": 1.699,
+"keep": false
+},
+{
+"n": 239,
+"f": 146.470588,
+"kind": "travel",
+"station": 5,
+"lin": 4.678,
+"lext": 1.0,
+"lgl": 1.736,
+"keep": false
+},
+{
+"n": 240,
+"f": 146.823529,
+"kind": "travel",
+"station": 5,
+"lin": 4.861,
+"lext": 1.0,
+"lgl": 1.772,
+"keep": false
+},
+{
+"n": 241,
+"f": 147.176471,
+"kind": "travel",
+"station": 5,
+"lin": 5.041,
+"lext": 1.0,
+"lgl": 1.808,
+"keep": false
+},
+{
+"n": 242,
+"f": 147.529412,
+"kind": "travel",
+"station": 5,
+"lin": 5.219,
+"lext": 1.0,
+"lgl": 1.844,
+"keep": false
+},
+{
+"n": 243,
+"f": 147.882353,
+"kind": "travel",
+"station": 5,
+"lin": 5.391,
+"lext": 1.0,
+"lgl": 1.878,
+"keep": false
+},
+{
+"n": 244,
+"f": 148.235294,
+"kind": "travel",
+"station": 5,
+"lin": 5.557,
+"lext": 1.0,
+"lgl": 1.911,
+"keep": false
+},
+{
+"n": 245,
+"f": 148.588235,
+"kind": "travel",
+"station": 5,
+"lin": 5.716,
+"lext": 1.0,
+"lgl": 1.943,
+"keep": false
+},
+{
+"n": 246,
+"f": 148.941176,
+"kind": "travel",
+"station": 5,
+"lin": 5.865,
+"lext": 1.0,
+"lgl": 1.973,
+"keep": false
+},
+{
+"n": 247,
+"f": 149.294118,
+"kind": "travel",
+"station": 5,
+"lin": 6.005,
+"lext": 1.0,
+"lgl": 2.001,
+"keep": false
+},
+{
+"n": 248,
+"f": 149.647059,
+"kind": "travel",
+"station": 5,
+"lin": 6.133,
+"lext": 1.0,
+"lgl": 2.027,
+"keep": false
+},
+{
+"n": 249,
+"f": 150.0,
+"kind": "travel",
+"station": 5,
+"lin": 6.25,
+"lext": 1.0,
+"lgl": 2.05,
+"keep": false
+},
+{
+"n": 250,
+"f": 150.352941,
+"kind": "travel",
+"station": 5,
+"lin": 6.354,
+"lext": 1.0,
+"lgl": 2.071,
+"keep": false
+},
+{
+"n": 251,
+"f": 150.705882,
+"kind": "travel",
+"station": 5,
+"lin": 6.444,
+"lext": 1.0,
+"lgl": 2.089,
+"keep": false
+},
+{
+"n": 252,
+"f": 151.058824,
+"kind": "travel",
+"station": 5,
+"lin": 6.52,
+"lext": 1.0,
+"lgl": 2.104,
+"keep": false
+},
+{
+"n": 253,
+"f": 151.411765,
+"kind": "travel",
+"station": 5,
+"lin": 6.582,
+"lext": 1.0,
+"lgl": 2.116,
+"keep": false
+},
+{
+"n": 254,
+"f": 151.764706,
+"kind": "travel",
+"station": 5,
+"lin": 6.628,
+"lext": 1.0,
+"lgl": 2.126,
+"keep": false
+},
+{
+"n": 255,
+"f": 152.117647,
+"kind": "travel",
+"station": 5,
+"lin": 6.66,
+"lext": 1.0,
+"lgl": 2.132,
+"keep": false
+},
+{
+"n": 256,
+"f": 152.470588,
+"kind": "travel",
+"station": 5,
+"lin": 6.675,
+"lext": 1.0,
+"lgl": 2.135,
+"keep": false
+},
+{
+"n": 257,
+"f": 152.823529,
+"kind": "travel",
+"station": 5,
+"lin": 6.676,
+"lext": 1.0,
+"lgl": 2.135,
+"keep": false
+},
+{
+"n": 258,
+"f": 153.176471,
+"kind": "travel",
+"station": 5,
+"lin": 6.66,
+"lext": 1.0,
+"lgl": 2.132,
+"keep": false
+},
+{
+"n": 259,
+"f": 153.529412,
+"kind": "travel",
+"station": 5,
+"lin": 6.63,
+"lext": 1.0,
+"lgl": 2.126,
+"keep": false
+},
+{
+"n": 260,
+"f": 153.882353,
+"kind": "travel",
+"station": 5,
+"lin": 6.584,
+"lext": 1.0,
+"lgl": 2.117,
+"keep": false
+},
+{
+"n": 261,
+"f": 154.235294,
+"kind": "travel",
+"station": 5,
+"lin": 6.522,
+"lext": 1.0,
+"lgl": 2.104,
+"keep": false
+},
+{
+"n": 262,
+"f": 154.588235,
+"kind": "travel",
+"station": 5,
+"lin": 6.446,
+"lext": 1.0,
+"lgl": 2.089,
+"keep": false
+},
+{
+"n": 263,
+"f": 154.941176,
+"kind": "travel",
+"station": 5,
+"lin": 6.356,
+"lext": 1.0,
+"lgl": 2.071,
+"keep": false
+},
+{
+"n": 264,
+"f": 155.294118,
+"kind": "travel",
+"station": 5,
+"lin": 6.251,
+"lext": 1.0,
+"lgl": 2.05,
+"keep": false
+},
+{
+"n": 265,
+"f": 155.647059,
+"kind": "travel",
+"station": 5,
+"lin": 6.132,
+"lext": 1.0,
+"lgl": 2.026,
+"keep": false
+},
+{
+"n": 266,
+"f": 156,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 267,
+"f": 157,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 268,
+"f": 158,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 269,
+"f": 159,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 270,
+"f": 160,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 271,
+"f": 161,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 272,
+"f": 162,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 273,
+"f": 163,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 274,
+"f": 164,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 275,
+"f": 165,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 276,
+"f": 166,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 277,
+"f": 167,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 278,
+"f": 168,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 279,
+"f": 169,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 280,
+"f": 170,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 281,
+"f": 171,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 282,
+"f": 172,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 283,
+"f": 173,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 284,
+"f": 174,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 285,
+"f": 175,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 286,
+"f": 176,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 287,
+"f": 177,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 288,
+"f": 178,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 289,
+"f": 179,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 290,
+"f": 180,
+"kind": "dwell",
+"station": 5,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 2.0,
+"keep": false
+},
+{
+"n": 291,
+"f": 180.352941,
+"kind": "travel",
+"station": 6,
+"lin": 6.133,
+"lext": 1.0,
+"lgl": 2.027,
+"keep": false
+},
+{
+"n": 292,
+"f": 180.705882,
+"kind": "travel",
+"station": 6,
+"lin": 6.256,
+"lext": 1.0,
+"lgl": 2.051,
+"keep": false
+},
+{
+"n": 293,
+"f": 181.058824,
+"kind": "travel",
+"station": 6,
+"lin": 6.367,
+"lext": 1.0,
+"lgl": 2.073,
+"keep": false
+},
+{
+"n": 294,
+"f": 181.411765,
+"kind": "travel",
+"station": 6,
+"lin": 6.465,
+"lext": 1.0,
+"lgl": 2.093,
+"keep": false
+},
+{
+"n": 295,
+"f": 181.764706,
+"kind": "travel",
+"station": 6,
+"lin": 6.552,
+"lext": 1.0,
+"lgl": 2.11,
+"keep": false
+},
+{
+"n": 296,
+"f": 182.117647,
+"kind": "travel",
+"station": 6,
+"lin": 6.625,
+"lext": 1.0,
+"lgl": 2.125,
+"keep": false
+},
+{
+"n": 297,
+"f": 182.470588,
+"kind": "travel",
+"station": 6,
+"lin": 6.685,
+"lext": 1.0,
+"lgl": 2.137,
+"keep": false
+},
+{
+"n": 298,
+"f": 182.823529,
+"kind": "travel",
+"station": 6,
+"lin": 6.73,
+"lext": 1.0,
+"lgl": 2.146,
+"keep": false
+},
+{
+"n": 299,
+"f": 183.176471,
+"kind": "travel",
+"station": 6,
+"lin": 6.762,
+"lext": 1.0,
+"lgl": 2.152,
+"keep": false
+},
+{
+"n": 300,
+"f": 183.529412,
+"kind": "travel",
+"station": 6,
+"lin": 6.78,
+"lext": 1.0,
+"lgl": 2.156,
+"keep": false
+},
+{
+"n": 301,
+"f": 183.882353,
+"kind": "travel",
+"station": 6,
+"lin": 6.783,
+"lext": 1.0,
+"lgl": 2.157,
+"keep": false
+},
+{
+"n": 302,
+"f": 184.235294,
+"kind": "travel",
+"station": 6,
+"lin": 6.771,
+"lext": 1.0,
+"lgl": 2.154,
+"keep": false
+},
+{
+"n": 303,
+"f": 184.588235,
+"kind": "travel",
+"station": 6,
+"lin": 6.745,
+"lext": 1.0,
+"lgl": 2.149,
+"keep": false
+},
+{
+"n": 304,
+"f": 184.941176,
+"kind": "travel",
+"station": 6,
+"lin": 6.705,
+"lext": 1.0,
+"lgl": 2.141,
+"keep": false
+},
+{
+"n": 305,
+"f": 185.294118,
+"kind": "travel",
+"station": 6,
+"lin": 6.65,
+"lext": 1.0,
+"lgl": 2.13,
+"keep": false
+},
+{
+"n": 306,
+"f": 185.647059,
+"kind": "travel",
+"station": 6,
+"lin": 6.582,
+"lext": 1.0,
+"lgl": 2.116,
+"keep": false
+},
+{
+"n": 307,
+"f": 186.0,
+"kind": "travel",
+"station": 6,
+"lin": 6.5,
+"lext": 1.0,
+"lgl": 2.1,
+"keep": false
+},
+{
+"n": 308,
+"f": 186.352941,
+"kind": "travel",
+"station": 6,
+"lin": 6.405,
+"lext": 1.0,
+"lgl": 2.081,
+"keep": false
+},
+{
+"n": 309,
+"f": 186.705882,
+"kind": "travel",
+"station": 6,
+"lin": 6.299,
+"lext": 1.0,
+"lgl": 2.06,
+"keep": false
+},
+{
+"n": 310,
+"f": 187.058824,
+"kind": "travel",
+"station": 6,
+"lin": 6.181,
+"lext": 1.0,
+"lgl": 2.036,
+"keep": false
+},
+{
+"n": 311,
+"f": 187.411765,
+"kind": "travel",
+"station": 6,
+"lin": 6.052,
+"lext": 1.0,
+"lgl": 2.01,
+"keep": false
+},
+{
+"n": 312,
+"f": 187.764706,
+"kind": "travel",
+"station": 6,
+"lin": 5.914,
+"lext": 1.0,
+"lgl": 1.983,
+"keep": false
+},
+{
+"n": 313,
+"f": 188.117647,
+"kind": "travel",
+"station": 6,
+"lin": 5.768,
+"lext": 1.0,
+"lgl": 1.954,
+"keep": false
+},
+{
+"n": 314,
+"f": 188.470588,
+"kind": "travel",
+"station": 6,
+"lin": 5.614,
+"lext": 1.0,
+"lgl": 1.923,
+"keep": false
+},
+{
+"n": 315,
+"f": 188.823529,
+"kind": "travel",
+"station": 6,
+"lin": 5.455,
+"lext": 1.0,
+"lgl": 1.891,
+"keep": false
+},
+{
+"n": 316,
+"f": 189.176471,
+"kind": "travel",
+"station": 6,
+"lin": 5.291,
+"lext": 1.0,
+"lgl": 1.858,
+"keep": false
+},
+{
+"n": 317,
+"f": 189.529412,
+"kind": "travel",
+"station": 6,
+"lin": 5.123,
+"lext": 1.0,
+"lgl": 1.825,
+"keep": false
+},
+{
+"n": 318,
+"f": 189.882353,
+"kind": "travel",
+"station": 6,
+"lin": 4.955,
+"lext": 1.0,
+"lgl": 1.791,
+"keep": false
+},
+{
+"n": 319,
+"f": 190.235294,
+"kind": "travel",
+"station": 6,
+"lin": 4.786,
+"lext": 1.0,
+"lgl": 1.757,
+"keep": false
+},
+{
+"n": 320,
+"f": 190.588235,
+"kind": "travel",
+"station": 6,
+"lin": 4.618,
+"lext": 1.0,
+"lgl": 1.724,
+"keep": false
+},
+{
+"n": 321,
+"f": 190.941176,
+"kind": "travel",
+"station": 6,
+"lin": 4.454,
+"lext": 1.0,
+"lgl": 1.691,
+"keep": false
+},
+{
+"n": 322,
+"f": 191.294118,
+"kind": "travel",
+"station": 6,
+"lin": 4.296,
+"lext": 1.0,
+"lgl": 1.659,
+"keep": false
+},
+{
+"n": 323,
+"f": 191.647059,
+"kind": "travel",
+"station": 6,
+"lin": 4.143,
+"lext": 1.0,
+"lgl": 1.629,
+"keep": false
+},
+{
+"n": 324,
+"f": 192,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 325,
+"f": 193,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 326,
+"f": 194,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 327,
+"f": 195,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 328,
+"f": 196,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 329,
+"f": 197,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 330,
+"f": 198,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 331,
+"f": 199,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 332,
+"f": 200,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 333,
+"f": 201,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 334,
+"f": 202,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 335,
+"f": 203,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 336,
+"f": 204,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 337,
+"f": 205,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 338,
+"f": 206,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 339,
+"f": 207,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 340,
+"f": 208,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 341,
+"f": 209,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 342,
+"f": 210,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 343,
+"f": 211,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 344,
+"f": 212,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 345,
+"f": 213,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 346,
+"f": 214,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 347,
+"f": 215,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 348,
+"f": 216,
+"kind": "dwell",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 349,
+"f": 216.333333,
+"kind": "travel",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 350,
+"f": 216.666667,
+"kind": "travel",
+"station": 6,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 351,
+"f": 217.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.999,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 352,
+"f": 217.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.998,
+"lext": 1.0,
+"lgl": 1.6,
+"keep": false
+},
+{
+"n": 353,
+"f": 217.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.997,
+"lext": 1.0,
+"lgl": 1.599,
+"keep": false
+},
+{
+"n": 354,
+"f": 218.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.996,
+"lext": 1.0,
+"lgl": 1.599,
+"keep": false
+},
+{
+"n": 355,
+"f": 218.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.995,
+"lext": 1.0,
+"lgl": 1.599,
+"keep": false
+},
+{
+"n": 356,
+"f": 218.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.993,
+"lext": 1.0,
+"lgl": 1.599,
+"keep": false
+},
+{
+"n": 357,
+"f": 219.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.991,
+"lext": 1.0,
+"lgl": 1.598,
+"keep": false
+},
+{
+"n": 358,
+"f": 219.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.989,
+"lext": 1.0,
+"lgl": 1.598,
+"keep": false
+},
+{
+"n": 359,
+"f": 219.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.987,
+"lext": 1.0,
+"lgl": 1.597,
+"keep": false
+},
+{
+"n": 360,
+"f": 220.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.985,
+"lext": 1.0,
+"lgl": 1.597,
+"keep": false
+},
+{
+"n": 361,
+"f": 220.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.983,
+"lext": 1.0,
+"lgl": 1.597,
+"keep": false
+},
+{
+"n": 362,
+"f": 220.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.98,
+"lext": 1.0,
+"lgl": 1.596,
+"keep": false
+},
+{
+"n": 363,
+"f": 221.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.978,
+"lext": 1.0,
+"lgl": 1.596,
+"keep": false
+},
+{
+"n": 364,
+"f": 221.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.975,
+"lext": 1.0,
+"lgl": 1.595,
+"keep": false
+},
+{
+"n": 365,
+"f": 221.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.972,
+"lext": 1.0,
+"lgl": 1.594,
+"keep": false
+},
+{
+"n": 366,
+"f": 222.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.969,
+"lext": 1.0,
+"lgl": 1.594,
+"keep": false
+},
+{
+"n": 367,
+"f": 222.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.966,
+"lext": 1.0,
+"lgl": 1.593,
+"keep": false
+},
+{
+"n": 368,
+"f": 222.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.962,
+"lext": 1.0,
+"lgl": 1.592,
+"keep": false
+},
+{
+"n": 369,
+"f": 223.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.959,
+"lext": 1.0,
+"lgl": 1.592,
+"keep": false
+},
+{
+"n": 370,
+"f": 223.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.955,
+"lext": 1.0,
+"lgl": 1.591,
+"keep": false
+},
+{
+"n": 371,
+"f": 223.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.952,
+"lext": 1.0,
+"lgl": 1.59,
+"keep": false
+},
+{
+"n": 372,
+"f": 224.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.948,
+"lext": 1.0,
+"lgl": 1.59,
+"keep": false
+},
+{
+"n": 373,
+"f": 224.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.944,
+"lext": 1.0,
+"lgl": 1.589,
+"keep": false
+},
+{
+"n": 374,
+"f": 224.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.941,
+"lext": 1.0,
+"lgl": 1.588,
+"keep": false
+},
+{
+"n": 375,
+"f": 225.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.937,
+"lext": 1.0,
+"lgl": 1.587,
+"keep": false
+},
+{
+"n": 376,
+"f": 225.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.933,
+"lext": 1.0,
+"lgl": 1.587,
+"keep": false
+},
+{
+"n": 377,
+"f": 225.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.929,
+"lext": 1.0,
+"lgl": 1.586,
+"keep": false
+},
+{
+"n": 378,
+"f": 226.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.925,
+"lext": 1.0,
+"lgl": 1.585,
+"keep": false
+},
+{
+"n": 379,
+"f": 226.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.921,
+"lext": 1.0,
+"lgl": 1.584,
+"keep": false
+},
+{
+"n": 380,
+"f": 226.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.917,
+"lext": 1.0,
+"lgl": 1.583,
+"keep": false
+},
+{
+"n": 381,
+"f": 227.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.912,
+"lext": 1.0,
+"lgl": 1.582,
+"keep": false
+},
+{
+"n": 382,
+"f": 227.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.908,
+"lext": 1.0,
+"lgl": 1.582,
+"keep": false
+},
+{
+"n": 383,
+"f": 227.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.904,
+"lext": 1.0,
+"lgl": 1.581,
+"keep": false
+},
+{
+"n": 384,
+"f": 228.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.9,
+"lext": 1.0,
+"lgl": 1.58,
+"keep": false
+},
+{
+"n": 385,
+"f": 228.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.896,
+"lext": 1.0,
+"lgl": 1.579,
+"keep": false
+},
+{
+"n": 386,
+"f": 228.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.892,
+"lext": 1.0,
+"lgl": 1.578,
+"keep": false
+},
+{
+"n": 387,
+"f": 229.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.888,
+"lext": 1.0,
+"lgl": 1.578,
+"keep": false
+},
+{
+"n": 388,
+"f": 229.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.883,
+"lext": 1.001,
+"lgl": 1.577,
+"keep": false
+},
+{
+"n": 389,
+"f": 229.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.879,
+"lext": 1.016,
+"lgl": 1.576,
+"keep": false
+},
+{
+"n": 390,
+"f": 230.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.875,
+"lext": 1.047,
+"lgl": 1.575,
+"keep": false
+},
+{
+"n": 391,
+"f": 230.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.871,
+"lext": 1.092,
+"lgl": 1.574,
+"keep": false
+},
+{
+"n": 392,
+"f": 230.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.867,
+"lext": 1.151,
+"lgl": 1.573,
+"keep": false
+},
+{
+"n": 393,
+"f": 231.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.863,
+"lext": 1.222,
+"lgl": 1.573,
+"keep": false
+},
+{
+"n": 394,
+"f": 231.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.859,
+"lext": 1.305,
+"lgl": 1.572,
+"keep": false
+},
+{
+"n": 395,
+"f": 231.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.856,
+"lext": 1.398,
+"lgl": 1.571,
+"keep": false
+},
+{
+"n": 396,
+"f": 232.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.852,
+"lext": 1.5,
+"lgl": 1.57,
+"keep": false
+},
+{
+"n": 397,
+"f": 232.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.848,
+"lext": 1.611,
+"lgl": 1.57,
+"keep": false
+},
+{
+"n": 398,
+"f": 232.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.845,
+"lext": 1.729,
+"lgl": 1.569,
+"keep": false
+},
+{
+"n": 399,
+"f": 233.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.841,
+"lext": 1.853,
+"lgl": 1.568,
+"keep": false
+},
+{
+"n": 400,
+"f": 233.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.838,
+"lext": 1.982,
+"lgl": 1.568,
+"keep": false
+},
+{
+"n": 401,
+"f": 233.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.834,
+"lext": 2.115,
+"lgl": 1.567,
+"keep": false
+},
+{
+"n": 402,
+"f": 234.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.831,
+"lext": 2.251,
+"lgl": 1.566,
+"keep": false
+},
+{
+"n": 403,
+"f": 234.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.828,
+"lext": 2.389,
+"lgl": 1.566,
+"keep": false
+},
+{
+"n": 404,
+"f": 234.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.825,
+"lext": 2.528,
+"lgl": 1.565,
+"keep": false
+},
+{
+"n": 405,
+"f": 235.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.822,
+"lext": 2.666,
+"lgl": 1.564,
+"keep": false
+},
+{
+"n": 406,
+"f": 235.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.82,
+"lext": 2.804,
+"lgl": 1.564,
+"keep": false
+},
+{
+"n": 407,
+"f": 235.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.817,
+"lext": 2.939,
+"lgl": 1.563,
+"keep": false
+},
+{
+"n": 408,
+"f": 236.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.815,
+"lext": 3.07,
+"lgl": 1.563,
+"keep": false
+},
+{
+"n": 409,
+"f": 236.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.813,
+"lext": 3.197,
+"lgl": 1.563,
+"keep": false
+},
+{
+"n": 410,
+"f": 236.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.811,
+"lext": 3.319,
+"lgl": 1.562,
+"keep": false
+},
+{
+"n": 411,
+"f": 237.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.809,
+"lext": 3.434,
+"lgl": 1.562,
+"keep": false
+},
+{
+"n": 412,
+"f": 237.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.807,
+"lext": 3.542,
+"lgl": 1.561,
+"keep": false
+},
+{
+"n": 413,
+"f": 237.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.805,
+"lext": 3.64,
+"lgl": 1.561,
+"keep": false
+},
+{
+"n": 414,
+"f": 238.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.804,
+"lext": 3.729,
+"lgl": 1.561,
+"keep": false
+},
+{
+"n": 415,
+"f": 238.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.803,
+"lext": 3.808,
+"lgl": 1.561,
+"keep": false
+},
+{
+"n": 416,
+"f": 238.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.802,
+"lext": 3.874,
+"lgl": 1.56,
+"keep": false
+},
+{
+"n": 417,
+"f": 239.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.801,
+"lext": 3.928,
+"lgl": 1.56,
+"keep": false
+},
+{
+"n": 418,
+"f": 239.333333,
+"kind": "travel",
+"station": 6,
+"lin": 3.8,
+"lext": 3.967,
+"lgl": 1.56,
+"keep": false
+},
+{
+"n": 419,
+"f": 239.666667,
+"kind": "travel",
+"station": 6,
+"lin": 3.8,
+"lext": 3.992,
+"lgl": 1.56,
+"keep": false
+},
+{
+"n": 420,
+"f": 240.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.8,
+"lext": 4.0,
+"lgl": 1.56,
+"keep": false
+}
+],
+"1280": [
+{
+"n": 0,
+"f": 0,
+"kind": "travel",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 1,
+"f": 0.352941,
+"kind": "travel",
+"station": 1,
+"lin": 1.185,
+"lext": 2.2,
+"lgl": 1.074,
+"keep": false
+},
+{
+"n": 2,
+"f": 0.705882,
+"kind": "travel",
+"station": 1,
+"lin": 1.367,
+"lext": 2.2,
+"lgl": 1.147,
+"keep": false
+},
+{
+"n": 3,
+"f": 1.058824,
+"kind": "travel",
+"station": 1,
+"lin": 1.547,
+"lext": 2.2,
+"lgl": 1.219,
+"keep": false
+},
+{
+"n": 4,
+"f": 1.411765,
+"kind": "travel",
+"station": 1,
+"lin": 1.722,
+"lext": 2.2,
+"lgl": 1.289,
+"keep": false
+},
+{
+"n": 5,
+"f": 1.764706,
+"kind": "travel",
+"station": 1,
+"lin": 1.891,
+"lext": 2.2,
+"lgl": 1.357,
+"keep": false
+},
+{
+"n": 6,
+"f": 2.117647,
+"kind": "travel",
+"station": 1,
+"lin": 2.053,
+"lext": 2.2,
+"lgl": 1.421,
+"keep": false
+},
+{
+"n": 7,
+"f": 2.470588,
+"kind": "travel",
+"station": 1,
+"lin": 2.205,
+"lext": 2.2,
+"lgl": 1.482,
+"keep": false
+},
+{
+"n": 8,
+"f": 2.823529,
+"kind": "travel",
+"station": 1,
+"lin": 2.347,
+"lext": 2.2,
+"lgl": 1.539,
+"keep": false
+},
+{
+"n": 9,
+"f": 3.176471,
+"kind": "travel",
+"station": 1,
+"lin": 2.478,
+"lext": 2.2,
+"lgl": 1.591,
+"keep": false
+},
+{
+"n": 10,
+"f": 3.529412,
+"kind": "travel",
+"station": 1,
+"lin": 2.596,
+"lext": 2.2,
+"lgl": 1.638,
+"keep": false
+},
+{
+"n": 11,
+"f": 3.882353,
+"kind": "travel",
+"station": 1,
+"lin": 2.7,
+"lext": 2.2,
+"lgl": 1.68,
+"keep": false
+},
+{
+"n": 12,
+"f": 4.235294,
+"kind": "travel",
+"station": 1,
+"lin": 2.79,
+"lext": 2.2,
+"lgl": 1.716,
+"keep": false
+},
+{
+"n": 13,
+"f": 4.588235,
+"kind": "travel",
+"station": 1,
+"lin": 2.865,
+"lext": 2.2,
+"lgl": 1.746,
+"keep": false
+},
+{
+"n": 14,
+"f": 4.941176,
+"kind": "travel",
+"station": 1,
+"lin": 2.924,
+"lext": 2.2,
+"lgl": 1.769,
+"keep": false
+},
+{
+"n": 15,
+"f": 5.294118,
+"kind": "travel",
+"station": 1,
+"lin": 2.966,
+"lext": 2.2,
+"lgl": 1.786,
+"keep": false
+},
+{
+"n": 16,
+"f": 5.647059,
+"kind": "travel",
+"station": 1,
+"lin": 2.991,
+"lext": 2.2,
+"lgl": 1.797,
+"keep": false
+},
+{
+"n": 17,
+"f": 6.0,
+"kind": "travel",
+"station": 1,
+"lin": 3.0,
+"lext": 2.2,
+"lgl": 1.8,
+"keep": false
+},
+{
+"n": 18,
+"f": 6.352941,
+"kind": "travel",
+"station": 1,
+"lin": 2.991,
+"lext": 2.2,
+"lgl": 1.797,
+"keep": false
+},
+{
+"n": 19,
+"f": 6.705882,
+"kind": "travel",
+"station": 1,
+"lin": 2.966,
+"lext": 2.2,
+"lgl": 1.786,
+"keep": false
+},
+{
+"n": 20,
+"f": 7.058824,
+"kind": "travel",
+"station": 1,
+"lin": 2.924,
+"lext": 2.2,
+"lgl": 1.769,
+"keep": false
+},
+{
+"n": 21,
+"f": 7.411765,
+"kind": "travel",
+"station": 1,
+"lin": 2.865,
+"lext": 2.2,
+"lgl": 1.746,
+"keep": false
+},
+{
+"n": 22,
+"f": 7.764706,
+"kind": "travel",
+"station": 1,
+"lin": 2.79,
+"lext": 2.2,
+"lgl": 1.716,
+"keep": false
+},
+{
+"n": 23,
+"f": 8.117647,
+"kind": "travel",
+"station": 1,
+"lin": 2.7,
+"lext": 2.2,
+"lgl": 1.68,
+"keep": false
+},
+{
+"n": 24,
+"f": 8.470588,
+"kind": "travel",
+"station": 1,
+"lin": 2.596,
+"lext": 2.2,
+"lgl": 1.638,
+"keep": false
+},
+{
+"n": 25,
+"f": 8.823529,
+"kind": "travel",
+"station": 1,
+"lin": 2.478,
+"lext": 2.2,
+"lgl": 1.591,
+"keep": false
+},
+{
+"n": 26,
+"f": 9.176471,
+"kind": "travel",
+"station": 1,
+"lin": 2.347,
+"lext": 2.2,
+"lgl": 1.539,
+"keep": false
+},
+{
+"n": 27,
+"f": 9.529412,
+"kind": "travel",
+"station": 1,
+"lin": 2.205,
+"lext": 2.2,
+"lgl": 1.482,
+"keep": false
+},
+{
+"n": 28,
+"f": 9.882353,
+"kind": "travel",
+"station": 1,
+"lin": 2.053,
+"lext": 2.2,
+"lgl": 1.421,
+"keep": false
+},
+{
+"n": 29,
+"f": 10.235294,
+"kind": "travel",
+"station": 1,
+"lin": 1.891,
+"lext": 2.2,
+"lgl": 1.357,
+"keep": false
+},
+{
+"n": 30,
+"f": 10.588235,
+"kind": "travel",
+"station": 1,
+"lin": 1.722,
+"lext": 2.2,
+"lgl": 1.289,
+"keep": false
+},
+{
+"n": 31,
+"f": 10.941176,
+"kind": "travel",
+"station": 1,
+"lin": 1.547,
+"lext": 2.2,
+"lgl": 1.219,
+"keep": false
+},
+{
+"n": 32,
+"f": 11.294118,
+"kind": "travel",
+"station": 1,
+"lin": 1.367,
+"lext": 2.2,
+"lgl": 1.147,
+"keep": false
+},
+{
+"n": 33,
+"f": 11.647059,
+"kind": "travel",
+"station": 1,
+"lin": 1.185,
+"lext": 2.2,
+"lgl": 1.074,
+"keep": false
+},
+{
+"n": 34,
+"f": 12,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 35,
+"f": 13,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 36,
+"f": 14,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 37,
+"f": 15,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 38,
+"f": 16,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 39,
+"f": 17,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 40,
+"f": 18,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 41,
+"f": 19,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 42,
+"f": 20,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 43,
+"f": 21,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 44,
+"f": 22,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 45,
+"f": 23,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 46,
+"f": 24,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 47,
+"f": 25,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 48,
+"f": 26,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 49,
+"f": 27,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 50,
+"f": 28,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 51,
+"f": 29,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 52,
+"f": 30,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 53,
+"f": 31,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 54,
+"f": 32,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 55,
+"f": 33,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 56,
+"f": 34,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 57,
+"f": 35,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 58,
+"f": 36,
+"kind": "dwell",
+"station": 1,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 59,
+"f": 36.352941,
+"kind": "travel",
+"station": 2,
+"lin": 2.282,
+"lext": 1.0,
+"lgl": 1.513,
+"keep": false
+},
+{
+"n": 60,
+"f": 36.705882,
+"kind": "travel",
+"station": 2,
+"lin": 2.581,
+"lext": 1.0,
+"lgl": 1.633,
+"keep": false
+},
+{
+"n": 61,
+"f": 37.058824,
+"kind": "travel",
+"station": 2,
+"lin": 2.917,
+"lext": 1.0,
+"lgl": 1.767,
+"keep": false
+},
+{
+"n": 62,
+"f": 37.411765,
+"kind": "travel",
+"station": 2,
+"lin": 3.28,
+"lext": 1.0,
+"lgl": 1.912,
+"keep": false
+},
+{
+"n": 63,
+"f": 37.764706,
+"kind": "travel",
+"station": 2,
+"lin": 3.66,
+"lext": 1.0,
+"lgl": 2.064,
+"keep": false
+},
+{
+"n": 64,
+"f": 38.117647,
+"kind": "travel",
+"station": 2,
+"lin": 4.044,
+"lext": 1.0,
+"lgl": 2.218,
+"keep": false
+},
+{
+"n": 65,
+"f": 38.470588,
+"kind": "travel",
+"station": 2,
+"lin": 4.417,
+"lext": 1.0,
+"lgl": 2.367,
+"keep": false
+},
+{
+"n": 66,
+"f": 38.823529,
+"kind": "travel",
+"station": 2,
+"lin": 4.764,
+"lext": 1.0,
+"lgl": 2.506,
+"keep": false
+},
+{
+"n": 67,
+"f": 39.176471,
+"kind": "travel",
+"station": 2,
+"lin": 5.07,
+"lext": 1.0,
+"lgl": 2.628,
+"keep": false
+},
+{
+"n": 68,
+"f": 39.529412,
+"kind": "travel",
+"station": 2,
+"lin": 5.323,
+"lext": 1.0,
+"lgl": 2.729,
+"keep": false
+},
+{
+"n": 69,
+"f": 39.882353,
+"kind": "travel",
+"station": 2,
+"lin": 5.511,
+"lext": 1.0,
+"lgl": 2.804,
+"keep": false
+},
+{
+"n": 70,
+"f": 40.235294,
+"kind": "travel",
+"station": 2,
+"lin": 5.628,
+"lext": 1.0,
+"lgl": 2.851,
+"keep": false
+},
+{
+"n": 71,
+"f": 40.588235,
+"kind": "travel",
+"station": 2,
+"lin": 5.673,
+"lext": 1.0,
+"lgl": 2.869,
+"keep": false
+},
+{
+"n": 72,
+"f": 40.941176,
+"kind": "travel",
+"station": 2,
+"lin": 5.646,
+"lext": 1.0,
+"lgl": 2.858,
+"keep": false
+},
+{
+"n": 73,
+"f": 41.294118,
+"kind": "travel",
+"station": 2,
+"lin": 5.554,
+"lext": 1.0,
+"lgl": 2.822,
+"keep": false
+},
+{
+"n": 74,
+"f": 41.647059,
+"kind": "travel",
+"station": 2,
+"lin": 5.406,
+"lext": 1.0,
+"lgl": 2.763,
+"keep": false
+},
+{
+"n": 75,
+"f": 42.0,
+"kind": "travel",
+"station": 2,
+"lin": 5.215,
+"lext": 1.0,
+"lgl": 2.686,
+"keep": false
+},
+{
+"n": 76,
+"f": 42.352941,
+"kind": "travel",
+"station": 2,
+"lin": 4.994,
+"lext": 1.0,
+"lgl": 2.598,
+"keep": false
+},
+{
+"n": 77,
+"f": 42.705882,
+"kind": "travel",
+"station": 2,
+"lin": 4.757,
+"lext": 1.0,
+"lgl": 2.503,
+"keep": false
+},
+{
+"n": 78,
+"f": 43.058824,
+"kind": "travel",
+"station": 2,
+"lin": 4.517,
+"lext": 1.0,
+"lgl": 2.407,
+"keep": false
+},
+{
+"n": 79,
+"f": 43.411765,
+"kind": "travel",
+"station": 2,
+"lin": 4.286,
+"lext": 1.0,
+"lgl": 2.314,
+"keep": false
+},
+{
+"n": 80,
+"f": 43.764706,
+"kind": "travel",
+"station": 2,
+"lin": 4.072,
+"lext": 1.0,
+"lgl": 2.229,
+"keep": false
+},
+{
+"n": 81,
+"f": 44.117647,
+"kind": "travel",
+"station": 2,
+"lin": 3.882,
+"lext": 1.0,
+"lgl": 2.153,
+"keep": false
+},
+{
+"n": 82,
+"f": 44.470588,
+"kind": "travel",
+"station": 2,
+"lin": 3.72,
+"lext": 1.0,
+"lgl": 2.088,
+"keep": false
+},
+{
+"n": 83,
+"f": 44.823529,
+"kind": "travel",
+"station": 2,
+"lin": 3.588,
+"lext": 1.0,
+"lgl": 2.035,
+"keep": false
+},
+{
+"n": 84,
+"f": 45.176471,
+"kind": "travel",
+"station": 2,
+"lin": 3.484,
+"lext": 1.0,
+"lgl": 1.993,
+"keep": false
+},
+{
+"n": 85,
+"f": 45.529412,
+"kind": "travel",
+"station": 2,
+"lin": 3.406,
+"lext": 1.0,
+"lgl": 1.962,
+"keep": false
+},
+{
+"n": 86,
+"f": 45.882353,
+"kind": "travel",
+"station": 2,
+"lin": 3.35,
+"lext": 1.0,
+"lgl": 1.94,
+"keep": false
+},
+{
+"n": 87,
+"f": 46.235294,
+"kind": "travel",
+"station": 2,
+"lin": 3.312,
+"lext": 1.0,
+"lgl": 1.925,
+"keep": false
+},
+{
+"n": 88,
+"f": 46.588235,
+"kind": "travel",
+"station": 2,
+"lin": 3.287,
+"lext": 1.0,
+"lgl": 1.915,
+"keep": false
+},
+{
+"n": 89,
+"f": 46.941176,
+"kind": "travel",
+"station": 2,
+"lin": 3.272,
+"lext": 1.0,
+"lgl": 1.909,
+"keep": false
+},
+{
+"n": 90,
+"f": 47.294118,
+"kind": "travel",
+"station": 2,
+"lin": 3.26,
+"lext": 1.0,
+"lgl": 1.904,
+"keep": false
+},
+{
+"n": 91,
+"f": 47.647059,
+"kind": "travel",
+"station": 2,
+"lin": 3.25,
+"lext": 1.0,
+"lgl": 1.9,
+"keep": false
+},
+{
+"n": 92,
+"f": 48,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 93,
+"f": 49,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 94,
+"f": 50,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 95,
+"f": 51,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 96,
+"f": 52,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 97,
+"f": 53,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 98,
+"f": 54,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 99,
+"f": 55,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 100,
+"f": 56,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 101,
+"f": 57,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 102,
+"f": 58,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 103,
+"f": 59,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 104,
+"f": 60,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 105,
+"f": 61,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 106,
+"f": 62,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 107,
+"f": 63,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 108,
+"f": 64,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 109,
+"f": 65,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 110,
+"f": 66,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 111,
+"f": 67,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 112,
+"f": 68,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 113,
+"f": 69,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 114,
+"f": 70,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 115,
+"f": 71,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 116,
+"f": 72,
+"kind": "dwell",
+"station": 2,
+"lin": 3.2,
+"lext": 1.0,
+"lgl": 1.88,
+"keep": false
+},
+{
+"n": 117,
+"f": 72.352941,
+"kind": "travel",
+"station": 3,
+"lin": 3.333,
+"lext": 1.0,
+"lgl": 1.933,
+"keep": false
+},
+{
+"n": 118,
+"f": 72.705882,
+"kind": "travel",
+"station": 3,
+"lin": 3.454,
+"lext": 1.0,
+"lgl": 1.981,
+"keep": false
+},
+{
+"n": 119,
+"f": 73.058824,
+"kind": "travel",
+"station": 3,
+"lin": 3.562,
+"lext": 1.0,
+"lgl": 2.025,
+"keep": false
+},
+{
+"n": 120,
+"f": 73.411765,
+"kind": "travel",
+"station": 3,
+"lin": 3.658,
+"lext": 1.0,
+"lgl": 2.063,
+"keep": false
+},
+{
+"n": 121,
+"f": 73.764706,
+"kind": "travel",
+"station": 3,
+"lin": 3.74,
+"lext": 1.0,
+"lgl": 2.096,
+"keep": false
+},
+{
+"n": 122,
+"f": 74.117647,
+"kind": "travel",
+"station": 3,
+"lin": 3.808,
+"lext": 1.0,
+"lgl": 2.123,
+"keep": false
+},
+{
+"n": 123,
+"f": 74.470588,
+"kind": "travel",
+"station": 3,
+"lin": 3.863,
+"lext": 1.0,
+"lgl": 2.145,
+"keep": false
+},
+{
+"n": 124,
+"f": 74.823529,
+"kind": "travel",
+"station": 3,
+"lin": 3.902,
+"lext": 1.0,
+"lgl": 2.161,
+"keep": false
+},
+{
+"n": 125,
+"f": 75.176471,
+"kind": "travel",
+"station": 3,
+"lin": 3.928,
+"lext": 1.0,
+"lgl": 2.171,
+"keep": false
+},
+{
+"n": 126,
+"f": 75.529412,
+"kind": "travel",
+"station": 3,
+"lin": 3.938,
+"lext": 1.0,
+"lgl": 2.175,
+"keep": false
+},
+{
+"n": 127,
+"f": 75.882353,
+"kind": "travel",
+"station": 3,
+"lin": 3.933,
+"lext": 1.0,
+"lgl": 2.173,
+"keep": false
+},
+{
+"n": 128,
+"f": 76.235294,
+"kind": "travel",
+"station": 3,
+"lin": 3.914,
+"lext": 1.0,
+"lgl": 2.166,
+"keep": false
+},
+{
+"n": 129,
+"f": 76.588235,
+"kind": "travel",
+"station": 3,
+"lin": 3.88,
+"lext": 1.0,
+"lgl": 2.152,
+"keep": false
+},
+{
+"n": 130,
+"f": 76.941176,
+"kind": "travel",
+"station": 3,
+"lin": 3.831,
+"lext": 1.0,
+"lgl": 2.132,
+"keep": false
+},
+{
+"n": 131,
+"f": 77.294118,
+"kind": "travel",
+"station": 3,
+"lin": 3.768,
+"lext": 1.0,
+"lgl": 2.107,
+"keep": false
+},
+{
+"n": 132,
+"f": 77.647059,
+"kind": "travel",
+"station": 3,
+"lin": 3.691,
+"lext": 1.0,
+"lgl": 2.076,
+"keep": false
+},
+{
+"n": 133,
+"f": 78.0,
+"kind": "travel",
+"station": 3,
+"lin": 3.6,
+"lext": 1.0,
+"lgl": 2.04,
+"keep": false
+},
+{
+"n": 134,
+"f": 78.352941,
+"kind": "travel",
+"station": 3,
+"lin": 3.497,
+"lext": 1.0,
+"lgl": 1.999,
+"keep": false
+},
+{
+"n": 135,
+"f": 78.705882,
+"kind": "travel",
+"station": 3,
+"lin": 3.381,
+"lext": 1.0,
+"lgl": 1.952,
+"keep": false
+},
+{
+"n": 136,
+"f": 79.058824,
+"kind": "travel",
+"station": 3,
+"lin": 3.255,
+"lext": 1.0,
+"lgl": 1.902,
+"keep": false
+},
+{
+"n": 137,
+"f": 79.411765,
+"kind": "travel",
+"station": 3,
+"lin": 3.118,
+"lext": 1.0,
+"lgl": 1.847,
+"keep": false
+},
+{
+"n": 138,
+"f": 79.764706,
+"kind": "travel",
+"station": 3,
+"lin": 2.971,
+"lext": 1.0,
+"lgl": 1.789,
+"keep": false
+},
+{
+"n": 139,
+"f": 80.117647,
+"kind": "travel",
+"station": 3,
+"lin": 2.817,
+"lext": 1.0,
+"lgl": 1.727,
+"keep": false
+},
+{
+"n": 140,
+"f": 80.470588,
+"kind": "travel",
+"station": 3,
+"lin": 2.656,
+"lext": 1.0,
+"lgl": 1.662,
+"keep": false
+},
+{
+"n": 141,
+"f": 80.823529,
+"kind": "travel",
+"station": 3,
+"lin": 2.489,
+"lext": 1.0,
+"lgl": 1.596,
+"keep": false
+},
+{
+"n": 142,
+"f": 81.176471,
+"kind": "travel",
+"station": 3,
+"lin": 2.319,
+"lext": 1.0,
+"lgl": 1.527,
+"keep": false
+},
+{
+"n": 143,
+"f": 81.529412,
+"kind": "travel",
+"station": 3,
+"lin": 2.145,
+"lext": 1.0,
+"lgl": 1.458,
+"keep": false
+},
+{
+"n": 144,
+"f": 81.882353,
+"kind": "travel",
+"station": 3,
+"lin": 1.971,
+"lext": 1.0,
+"lgl": 1.388,
+"keep": false
+},
+{
+"n": 145,
+"f": 82.235294,
+"kind": "travel",
+"station": 3,
+"lin": 1.797,
+"lext": 1.0,
+"lgl": 1.319,
+"keep": false
+},
+{
+"n": 146,
+"f": 82.588235,
+"kind": "travel",
+"station": 3,
+"lin": 1.626,
+"lext": 1.0,
+"lgl": 1.25,
+"keep": false
+},
+{
+"n": 147,
+"f": 82.941176,
+"kind": "travel",
+"station": 3,
+"lin": 1.459,
+"lext": 1.0,
+"lgl": 1.184,
+"keep": false
+},
+{
+"n": 148,
+"f": 83.294118,
+"kind": "travel",
+"station": 3,
+"lin": 1.298,
+"lext": 1.0,
+"lgl": 1.119,
+"keep": false
+},
+{
+"n": 149,
+"f": 83.647059,
+"kind": "travel",
+"station": 3,
+"lin": 1.144,
+"lext": 1.0,
+"lgl": 1.058,
+"keep": false
+},
+{
+"n": 150,
+"f": 84,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 151,
+"f": 85,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 152,
+"f": 86,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 153,
+"f": 87,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 154,
+"f": 88,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 155,
+"f": 89,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 156,
+"f": 90,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 157,
+"f": 91,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 158,
+"f": 92,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 159,
+"f": 93,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 160,
+"f": 94,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 161,
+"f": 95,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 162,
+"f": 96,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 163,
+"f": 97,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 164,
+"f": 98,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 165,
+"f": 99,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 166,
+"f": 100,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 167,
+"f": 101,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 168,
+"f": 102,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 169,
+"f": 103,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 170,
+"f": 104,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 171,
+"f": 105,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 172,
+"f": 106,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 173,
+"f": 107,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 174,
+"f": 108,
+"kind": "dwell",
+"station": 3,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 175,
+"f": 108.352941,
+"kind": "travel",
+"station": 4,
+"lin": 2.1,
+"lext": 1.0,
+"lgl": 1.44,
+"keep": false
+},
+{
+"n": 176,
+"f": 108.705882,
+"kind": "travel",
+"station": 4,
+"lin": 2.422,
+"lext": 1.0,
+"lgl": 1.569,
+"keep": false
+},
+{
+"n": 177,
+"f": 109.058824,
+"kind": "travel",
+"station": 4,
+"lin": 2.808,
+"lext": 1.0,
+"lgl": 1.723,
+"keep": false
+},
+{
+"n": 178,
+"f": 109.411765,
+"kind": "travel",
+"station": 4,
+"lin": 3.253,
+"lext": 1.0,
+"lgl": 1.901,
+"keep": false
+},
+{
+"n": 179,
+"f": 109.764706,
+"kind": "travel",
+"station": 4,
+"lin": 3.749,
+"lext": 1.0,
+"lgl": 2.099,
+"keep": false
+},
+{
+"n": 180,
+"f": 110.117647,
+"kind": "travel",
+"station": 4,
+"lin": 4.282,
+"lext": 1.0,
+"lgl": 2.313,
+"keep": false
+},
+{
+"n": 181,
+"f": 110.470588,
+"kind": "travel",
+"station": 4,
+"lin": 4.838,
+"lext": 1.0,
+"lgl": 2.535,
+"keep": false
+},
+{
+"n": 182,
+"f": 110.823529,
+"kind": "travel",
+"station": 4,
+"lin": 5.399,
+"lext": 1.0,
+"lgl": 2.76,
+"keep": false
+},
+{
+"n": 183,
+"f": 111.176471,
+"kind": "travel",
+"station": 4,
+"lin": 5.945,
+"lext": 1.0,
+"lgl": 2.978,
+"keep": false
+},
+{
+"n": 184,
+"f": 111.529412,
+"kind": "travel",
+"station": 4,
+"lin": 6.458,
+"lext": 1.0,
+"lgl": 3.183,
+"keep": false
+},
+{
+"n": 185,
+"f": 111.882353,
+"kind": "travel",
+"station": 4,
+"lin": 6.917,
+"lext": 1.0,
+"lgl": 3.367,
+"keep": false
+},
+{
+"n": 186,
+"f": 112.235294,
+"kind": "travel",
+"station": 4,
+"lin": 7.307,
+"lext": 1.0,
+"lgl": 3.523,
+"keep": false
+},
+{
+"n": 187,
+"f": 112.588235,
+"kind": "travel",
+"station": 4,
+"lin": 7.617,
+"lext": 1.0,
+"lgl": 3.647,
+"keep": false
+},
+{
+"n": 188,
+"f": 112.941176,
+"kind": "travel",
+"station": 4,
+"lin": 7.837,
+"lext": 1.0,
+"lgl": 3.735,
+"keep": false
+},
+{
+"n": 189,
+"f": 113.294118,
+"kind": "travel",
+"station": 4,
+"lin": 7.968,
+"lext": 1.0,
+"lgl": 3.787,
+"keep": false
+},
+{
+"n": 190,
+"f": 113.647059,
+"kind": "travel",
+"station": 4,
+"lin": 8.01,
+"lext": 1.0,
+"lgl": 3.804,
+"keep": false
+},
+{
+"n": 191,
+"f": 114.0,
+"kind": "travel",
+"station": 4,
+"lin": 7.974,
+"lext": 1.0,
+"lgl": 3.79,
+"keep": false
+},
+{
+"n": 192,
+"f": 114.352941,
+"kind": "travel",
+"station": 4,
+"lin": 7.871,
+"lext": 1.0,
+"lgl": 3.749,
+"keep": false
+},
+{
+"n": 193,
+"f": 114.705882,
+"kind": "travel",
+"station": 4,
+"lin": 7.717,
+"lext": 1.0,
+"lgl": 3.687,
+"keep": false
+},
+{
+"n": 194,
+"f": 115.058824,
+"kind": "travel",
+"station": 4,
+"lin": 7.528,
+"lext": 1.0,
+"lgl": 3.611,
+"keep": false
+},
+{
+"n": 195,
+"f": 115.411765,
+"kind": "travel",
+"station": 4,
+"lin": 7.32,
+"lext": 1.0,
+"lgl": 3.528,
+"keep": false
+},
+{
+"n": 196,
+"f": 115.764706,
+"kind": "travel",
+"station": 4,
+"lin": 7.109,
+"lext": 1.0,
+"lgl": 3.444,
+"keep": false
+},
+{
+"n": 197,
+"f": 116.117647,
+"kind": "travel",
+"station": 4,
+"lin": 6.907,
+"lext": 1.0,
+"lgl": 3.363,
+"keep": false
+},
+{
+"n": 198,
+"f": 116.470588,
+"kind": "travel",
+"station": 4,
+"lin": 6.725,
+"lext": 1.0,
+"lgl": 3.29,
+"keep": false
+},
+{
+"n": 199,
+"f": 116.823529,
+"kind": "travel",
+"station": 4,
+"lin": 6.568,
+"lext": 1.0,
+"lgl": 3.227,
+"keep": false
+},
+{
+"n": 200,
+"f": 117.176471,
+"kind": "travel",
+"station": 4,
+"lin": 6.44,
+"lext": 1.0,
+"lgl": 3.176,
+"keep": false
+},
+{
+"n": 201,
+"f": 117.529412,
+"kind": "travel",
+"station": 4,
+"lin": 6.342,
+"lext": 1.0,
+"lgl": 3.137,
+"keep": false
+},
+{
+"n": 202,
+"f": 117.882353,
+"kind": "travel",
+"station": 4,
+"lin": 6.269,
+"lext": 1.0,
+"lgl": 3.108,
+"keep": false
+},
+{
+"n": 203,
+"f": 118.235294,
+"kind": "travel",
+"station": 4,
+"lin": 6.219,
+"lext": 1.0,
+"lgl": 3.088,
+"keep": false
+},
+{
+"n": 204,
+"f": 118.588235,
+"kind": "travel",
+"station": 4,
+"lin": 6.186,
+"lext": 1.0,
+"lgl": 3.074,
+"keep": false
+},
+{
+"n": 205,
+"f": 118.941176,
+"kind": "travel",
+"station": 4,
+"lin": 6.162,
+"lext": 1.0,
+"lgl": 3.065,
+"keep": false
+},
+{
+"n": 206,
+"f": 119.294118,
+"kind": "travel",
+"station": 4,
+"lin": 6.143,
+"lext": 1.0,
+"lgl": 3.057,
+"keep": false
+},
+{
+"n": 207,
+"f": 119.647059,
+"kind": "travel",
+"station": 4,
+"lin": 6.122,
+"lext": 1.0,
+"lgl": 3.049,
+"keep": false
+},
+{
+"n": 208,
+"f": 120,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 209,
+"f": 121,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 210,
+"f": 122,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 211,
+"f": 123,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 212,
+"f": 124,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 213,
+"f": 125,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 214,
+"f": 126,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 215,
+"f": 127,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 216,
+"f": 128,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 217,
+"f": 129,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 218,
+"f": 130,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 219,
+"f": 131,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 220,
+"f": 132,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 221,
+"f": 133,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 222,
+"f": 134,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 223,
+"f": 135,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 224,
+"f": 136,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 225,
+"f": 137,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 226,
+"f": 138,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 227,
+"f": 139,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 228,
+"f": 140,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 229,
+"f": 141,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 230,
+"f": 142,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 231,
+"f": 143,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 232,
+"f": 144,
+"kind": "dwell",
+"station": 4,
+"lin": 6.0,
+"lext": 1.0,
+"lgl": 3.0,
+"keep": false
+},
+{
+"n": 233,
+"f": 144.352941,
+"kind": "travel",
+"station": 5,
+"lin": 6.033,
+"lext": 1.0,
+"lgl": 3.013,
+"keep": false
+},
+{
+"n": 234,
+"f": 144.705882,
+"kind": "travel",
+"station": 5,
+"lin": 6.042,
+"lext": 1.0,
+"lgl": 3.017,
+"keep": false
+},
+{
+"n": 235,
+"f": 145.058824,
+"kind": "travel",
+"station": 5,
+"lin": 6.027,
+"lext": 1.0,
+"lgl": 3.011,
+"keep": false
+},
+{
+"n": 236,
+"f": 145.411765,
+"kind": "travel",
+"station": 5,
+"lin": 5.989,
+"lext": 1.0,
+"lgl": 2.996,
+"keep": false
+},
+{
+"n": 237,
+"f": 145.764706,
+"kind": "travel",
+"station": 5,
+"lin": 5.93,
+"lext": 1.0,
+"lgl": 2.972,
+"keep": false
+},
+{
+"n": 238,
+"f": 146.117647,
+"kind": "travel",
+"station": 5,
+"lin": 5.851,
+"lext": 1.0,
+"lgl": 2.94,
+"keep": false
+},
+{
+"n": 239,
+"f": 146.470588,
+"kind": "travel",
+"station": 5,
+"lin": 5.753,
+"lext": 1.0,
+"lgl": 2.901,
+"keep": false
+},
+{
+"n": 240,
+"f": 146.823529,
+"kind": "travel",
+"station": 5,
+"lin": 5.637,
+"lext": 1.0,
+"lgl": 2.855,
+"keep": false
+},
+{
+"n": 241,
+"f": 147.176471,
+"kind": "travel",
+"station": 5,
+"lin": 5.504,
+"lext": 1.0,
+"lgl": 2.802,
+"keep": false
+},
+{
+"n": 242,
+"f": 147.529412,
+"kind": "travel",
+"station": 5,
+"lin": 5.356,
+"lext": 1.0,
+"lgl": 2.742,
+"keep": false
+},
+{
+"n": 243,
+"f": 147.882353,
+"kind": "travel",
+"station": 5,
+"lin": 5.194,
+"lext": 1.0,
+"lgl": 2.677,
+"keep": false
+},
+{
+"n": 244,
+"f": 148.235294,
+"kind": "travel",
+"station": 5,
+"lin": 5.019,
+"lext": 1.0,
+"lgl": 2.607,
+"keep": false
+},
+{
+"n": 245,
+"f": 148.588235,
+"kind": "travel",
+"station": 5,
+"lin": 4.832,
+"lext": 1.0,
+"lgl": 2.533,
+"keep": false
+},
+{
+"n": 246,
+"f": 148.941176,
+"kind": "travel",
+"station": 5,
+"lin": 4.636,
+"lext": 1.0,
+"lgl": 2.454,
+"keep": false
+},
+{
+"n": 247,
+"f": 149.294118,
+"kind": "travel",
+"station": 5,
+"lin": 4.431,
+"lext": 1.0,
+"lgl": 2.372,
+"keep": false
+},
+{
+"n": 248,
+"f": 149.647059,
+"kind": "travel",
+"station": 5,
+"lin": 4.218,
+"lext": 1.0,
+"lgl": 2.287,
+"keep": false
+},
+{
+"n": 249,
+"f": 150.0,
+"kind": "travel",
+"station": 5,
+"lin": 4.0,
+"lext": 1.0,
+"lgl": 2.2,
+"keep": false
+},
+{
+"n": 250,
+"f": 150.352941,
+"kind": "travel",
+"station": 5,
+"lin": 3.778,
+"lext": 1.0,
+"lgl": 2.111,
+"keep": false
+},
+{
+"n": 251,
+"f": 150.705882,
+"kind": "travel",
+"station": 5,
+"lin": 3.552,
+"lext": 1.0,
+"lgl": 2.021,
+"keep": false
+},
+{
+"n": 252,
+"f": 151.058824,
+"kind": "travel",
+"station": 5,
+"lin": 3.326,
+"lext": 1.0,
+"lgl": 1.93,
+"keep": false
+},
+{
+"n": 253,
+"f": 151.411765,
+"kind": "travel",
+"station": 5,
+"lin": 3.1,
+"lext": 1.0,
+"lgl": 1.84,
+"keep": false
+},
+{
+"n": 254,
+"f": 151.764706,
+"kind": "travel",
+"station": 5,
+"lin": 2.876,
+"lext": 1.0,
+"lgl": 1.751,
+"keep": false
+},
+{
+"n": 255,
+"f": 152.117647,
+"kind": "travel",
+"station": 5,
+"lin": 2.657,
+"lext": 1.0,
+"lgl": 1.663,
+"keep": false
+},
+{
+"n": 256,
+"f": 152.470588,
+"kind": "travel",
+"station": 5,
+"lin": 2.442,
+"lext": 1.0,
+"lgl": 1.577,
+"keep": false
+},
+{
+"n": 257,
+"f": 152.823529,
+"kind": "travel",
+"station": 5,
+"lin": 2.235,
+"lext": 1.0,
+"lgl": 1.494,
+"keep": false
+},
+{
+"n": 258,
+"f": 153.176471,
+"kind": "travel",
+"station": 5,
+"lin": 2.037,
+"lext": 1.0,
+"lgl": 1.415,
+"keep": false
+},
+{
+"n": 259,
+"f": 153.529412,
+"kind": "travel",
+"station": 5,
+"lin": 1.85,
+"lext": 1.0,
+"lgl": 1.34,
+"keep": false
+},
+{
+"n": 260,
+"f": 153.882353,
+"kind": "travel",
+"station": 5,
+"lin": 1.675,
+"lext": 1.0,
+"lgl": 1.27,
+"keep": false
+},
+{
+"n": 261,
+"f": 154.235294,
+"kind": "travel",
+"station": 5,
+"lin": 1.515,
+"lext": 1.0,
+"lgl": 1.206,
+"keep": false
+},
+{
+"n": 262,
+"f": 154.588235,
+"kind": "travel",
+"station": 5,
+"lin": 1.372,
+"lext": 1.0,
+"lgl": 1.149,
+"keep": false
+},
+{
+"n": 263,
+"f": 154.941176,
+"kind": "travel",
+"station": 5,
+"lin": 1.247,
+"lext": 1.0,
+"lgl": 1.099,
+"keep": false
+},
+{
+"n": 264,
+"f": 155.294118,
+"kind": "travel",
+"station": 5,
+"lin": 1.142,
+"lext": 1.0,
+"lgl": 1.057,
+"keep": false
+},
+{
+"n": 265,
+"f": 155.647059,
+"kind": "travel",
+"station": 5,
+"lin": 1.059,
+"lext": 1.0,
+"lgl": 1.024,
+"keep": false
+},
+{
+"n": 266,
+"f": 156,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 267,
+"f": 157,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 268,
+"f": 158,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 269,
+"f": 159,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 270,
+"f": 160,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 271,
+"f": 161,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 272,
+"f": 162,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 273,
+"f": 163,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 274,
+"f": 164,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 275,
+"f": 165,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 276,
+"f": 166,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 277,
+"f": 167,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 278,
+"f": 168,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 279,
+"f": 169,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 280,
+"f": 170,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 281,
+"f": 171,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 282,
+"f": 172,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 283,
+"f": 173,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 284,
+"f": 174,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 285,
+"f": 175,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 286,
+"f": 176,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 287,
+"f": 177,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 288,
+"f": 178,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 289,
+"f": 179,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 290,
+"f": 180,
+"kind": "dwell",
+"station": 5,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 291,
+"f": 180.352941,
+"kind": "travel",
+"station": 6,
+"lin": 1.323,
+"lext": 1.0,
+"lgl": 1.129,
+"keep": false
+},
+{
+"n": 292,
+"f": 180.705882,
+"kind": "travel",
+"station": 6,
+"lin": 1.545,
+"lext": 1.0,
+"lgl": 1.218,
+"keep": false
+},
+{
+"n": 293,
+"f": 181.058824,
+"kind": "travel",
+"station": 6,
+"lin": 1.88,
+"lext": 1.0,
+"lgl": 1.352,
+"keep": false
+},
+{
+"n": 294,
+"f": 181.411765,
+"kind": "travel",
+"station": 6,
+"lin": 2.363,
+"lext": 1.0,
+"lgl": 1.545,
+"keep": false
+},
+{
+"n": 295,
+"f": 181.764706,
+"kind": "travel",
+"station": 6,
+"lin": 3.02,
+"lext": 1.0,
+"lgl": 1.808,
+"keep": false
+},
+{
+"n": 296,
+"f": 182.117647,
+"kind": "travel",
+"station": 6,
+"lin": 3.868,
+"lext": 1.0,
+"lgl": 2.147,
+"keep": false
+},
+{
+"n": 297,
+"f": 182.470588,
+"kind": "travel",
+"station": 6,
+"lin": 4.898,
+"lext": 1.0,
+"lgl": 2.559,
+"keep": false
+},
+{
+"n": 298,
+"f": 182.823529,
+"kind": "travel",
+"station": 6,
+"lin": 6.075,
+"lext": 1.0,
+"lgl": 3.03,
+"keep": false
+},
+{
+"n": 299,
+"f": 183.176471,
+"kind": "travel",
+"station": 6,
+"lin": 7.328,
+"lext": 1.0,
+"lgl": 3.531,
+"keep": false
+},
+{
+"n": 300,
+"f": 183.529412,
+"kind": "travel",
+"station": 6,
+"lin": 8.556,
+"lext": 1.0,
+"lgl": 4.022,
+"keep": false
+},
+{
+"n": 301,
+"f": 183.882353,
+"kind": "travel",
+"station": 6,
+"lin": 9.64,
+"lext": 1.0,
+"lgl": 4.456,
+"keep": false
+},
+{
+"n": 302,
+"f": 184.235294,
+"kind": "travel",
+"station": 6,
+"lin": 10.461,
+"lext": 1.0,
+"lgl": 4.785,
+"keep": false
+},
+{
+"n": 303,
+"f": 184.588235,
+"kind": "travel",
+"station": 6,
+"lin": 10.922,
+"lext": 1.0,
+"lgl": 4.969,
+"keep": false
+},
+{
+"n": 304,
+"f": 184.941176,
+"kind": "travel",
+"station": 6,
+"lin": 10.965,
+"lext": 1.0,
+"lgl": 4.986,
+"keep": false
+},
+{
+"n": 305,
+"f": 185.294118,
+"kind": "travel",
+"station": 6,
+"lin": 10.585,
+"lext": 1.0,
+"lgl": 4.834,
+"keep": false
+},
+{
+"n": 306,
+"f": 185.647059,
+"kind": "travel",
+"station": 6,
+"lin": 9.829,
+"lext": 1.0,
+"lgl": 4.532,
+"keep": false
+},
+{
+"n": 307,
+"f": 186.0,
+"kind": "travel",
+"station": 6,
+"lin": 8.788,
+"lext": 1.0,
+"lgl": 4.115,
+"keep": false
+},
+{
+"n": 308,
+"f": 186.352941,
+"kind": "travel",
+"station": 6,
+"lin": 7.579,
+"lext": 1.0,
+"lgl": 3.632,
+"keep": false
+},
+{
+"n": 309,
+"f": 186.705882,
+"kind": "travel",
+"station": 6,
+"lin": 6.323,
+"lext": 1.0,
+"lgl": 3.129,
+"keep": false
+},
+{
+"n": 310,
+"f": 187.058824,
+"kind": "travel",
+"station": 6,
+"lin": 5.124,
+"lext": 1.0,
+"lgl": 2.65,
+"keep": false
+},
+{
+"n": 311,
+"f": 187.411765,
+"kind": "travel",
+"station": 6,
+"lin": 4.06,
+"lext": 1.0,
+"lgl": 2.224,
+"keep": false
+},
+{
+"n": 312,
+"f": 187.764706,
+"kind": "travel",
+"station": 6,
+"lin": 3.174,
+"lext": 1.0,
+"lgl": 1.87,
+"keep": false
+},
+{
+"n": 313,
+"f": 188.117647,
+"kind": "travel",
+"station": 6,
+"lin": 2.479,
+"lext": 1.0,
+"lgl": 1.592,
+"keep": false
+},
+{
+"n": 314,
+"f": 188.470588,
+"kind": "travel",
+"station": 6,
+"lin": 1.964,
+"lext": 1.0,
+"lgl": 1.386,
+"keep": false
+},
+{
+"n": 315,
+"f": 188.823529,
+"kind": "travel",
+"station": 6,
+"lin": 1.602,
+"lext": 1.0,
+"lgl": 1.241,
+"keep": false
+},
+{
+"n": 316,
+"f": 189.176471,
+"kind": "travel",
+"station": 6,
+"lin": 1.36,
+"lext": 1.0,
+"lgl": 1.144,
+"keep": false
+},
+{
+"n": 317,
+"f": 189.529412,
+"kind": "travel",
+"station": 6,
+"lin": 1.206,
+"lext": 1.0,
+"lgl": 1.082,
+"keep": false
+},
+{
+"n": 318,
+"f": 189.882353,
+"kind": "travel",
+"station": 6,
+"lin": 1.113,
+"lext": 1.0,
+"lgl": 1.045,
+"keep": false
+},
+{
+"n": 319,
+"f": 190.235294,
+"kind": "travel",
+"station": 6,
+"lin": 1.059,
+"lext": 1.0,
+"lgl": 1.024,
+"keep": false
+},
+{
+"n": 320,
+"f": 190.588235,
+"kind": "travel",
+"station": 6,
+"lin": 1.03,
+"lext": 1.0,
+"lgl": 1.012,
+"keep": false
+},
+{
+"n": 321,
+"f": 190.941176,
+"kind": "travel",
+"station": 6,
+"lin": 1.014,
+"lext": 1.0,
+"lgl": 1.006,
+"keep": false
+},
+{
+"n": 322,
+"f": 191.294118,
+"kind": "travel",
+"station": 6,
+"lin": 1.007,
+"lext": 1.0,
+"lgl": 1.003,
+"keep": false
+},
+{
+"n": 323,
+"f": 191.647059,
+"kind": "travel",
+"station": 6,
+"lin": 1.003,
+"lext": 1.0,
+"lgl": 1.001,
+"keep": false
+},
+{
+"n": 324,
+"f": 192,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 325,
+"f": 193,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 326,
+"f": 194,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 327,
+"f": 195,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 328,
+"f": 196,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 329,
+"f": 197,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 330,
+"f": 198,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 331,
+"f": 199,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 332,
+"f": 200,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 333,
+"f": 201,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 334,
+"f": 202,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 335,
+"f": 203,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 336,
+"f": 204,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 337,
+"f": 205,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 338,
+"f": 206,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 339,
+"f": 207,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 340,
+"f": 208,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 341,
+"f": 209,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 342,
+"f": 210,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 343,
+"f": 211,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 344,
+"f": 212,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 345,
+"f": 213,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 346,
+"f": 214,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 347,
+"f": 215,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 348,
+"f": 216,
+"kind": "dwell",
+"station": 6,
+"lin": 1.0,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": true
+},
+{
+"n": 349,
+"f": 216.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.001,
+"lext": 1.0,
+"lgl": 1.0,
+"keep": false
+},
+{
+"n": 350,
+"f": 216.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.005,
+"lext": 1.0,
+"lgl": 1.002,
+"keep": false
+},
+{
+"n": 351,
+"f": 217.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.01,
+"lext": 1.0,
+"lgl": 1.004,
+"keep": false
+},
+{
+"n": 352,
+"f": 217.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.018,
+"lext": 1.0,
+"lgl": 1.007,
+"keep": false
+},
+{
+"n": 353,
+"f": 217.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.028,
+"lext": 1.0,
+"lgl": 1.011,
+"keep": false
+},
+{
+"n": 354,
+"f": 218.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.039,
+"lext": 1.0,
+"lgl": 1.016,
+"keep": false
+},
+{
+"n": 355,
+"f": 218.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.053,
+"lext": 1.0,
+"lgl": 1.021,
+"keep": false
+},
+{
+"n": 356,
+"f": 218.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.069,
+"lext": 1.0,
+"lgl": 1.027,
+"keep": false
+},
+{
+"n": 357,
+"f": 219.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.086,
+"lext": 1.0,
+"lgl": 1.034,
+"keep": false
+},
+{
+"n": 358,
+"f": 219.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.105,
+"lext": 1.0,
+"lgl": 1.042,
+"keep": false
+},
+{
+"n": 359,
+"f": 219.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.126,
+"lext": 1.0,
+"lgl": 1.05,
+"keep": false
+},
+{
+"n": 360,
+"f": 220.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.148,
+"lext": 1.0,
+"lgl": 1.059,
+"keep": false
+},
+{
+"n": 361,
+"f": 220.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.172,
+"lext": 1.0,
+"lgl": 1.069,
+"keep": false
+},
+{
+"n": 362,
+"f": 220.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.197,
+"lext": 1.0,
+"lgl": 1.079,
+"keep": false
+},
+{
+"n": 363,
+"f": 221.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.224,
+"lext": 1.0,
+"lgl": 1.09,
+"keep": false
+},
+{
+"n": 364,
+"f": 221.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.252,
+"lext": 1.0,
+"lgl": 1.101,
+"keep": false
+},
+{
+"n": 365,
+"f": 221.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.282,
+"lext": 1.0,
+"lgl": 1.113,
+"keep": false
+},
+{
+"n": 366,
+"f": 222.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.312,
+"lext": 1.0,
+"lgl": 1.125,
+"keep": false
+},
+{
+"n": 367,
+"f": 222.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.344,
+"lext": 1.001,
+"lgl": 1.138,
+"keep": false
+},
+{
+"n": 368,
+"f": 222.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.377,
+"lext": 1.006,
+"lgl": 1.151,
+"keep": false
+},
+{
+"n": 369,
+"f": 223.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.411,
+"lext": 1.012,
+"lgl": 1.164,
+"keep": false
+},
+{
+"n": 370,
+"f": 223.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.446,
+"lext": 1.022,
+"lgl": 1.178,
+"keep": false
+},
+{
+"n": 371,
+"f": 223.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.482,
+"lext": 1.034,
+"lgl": 1.193,
+"keep": false
+},
+{
+"n": 372,
+"f": 224.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.519,
+"lext": 1.048,
+"lgl": 1.207,
+"keep": false
+},
+{
+"n": 373,
+"f": 224.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.556,
+"lext": 1.064,
+"lgl": 1.222,
+"keep": false
+},
+{
+"n": 374,
+"f": 224.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.594,
+"lext": 1.083,
+"lgl": 1.238,
+"keep": false
+},
+{
+"n": 375,
+"f": 225.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.633,
+"lext": 1.104,
+"lgl": 1.253,
+"keep": false
+},
+{
+"n": 376,
+"f": 225.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.672,
+"lext": 1.126,
+"lgl": 1.269,
+"keep": false
+},
+{
+"n": 377,
+"f": 225.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.712,
+"lext": 1.151,
+"lgl": 1.285,
+"keep": false
+},
+{
+"n": 378,
+"f": 226.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.752,
+"lext": 1.177,
+"lgl": 1.301,
+"keep": false
+},
+{
+"n": 379,
+"f": 226.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.793,
+"lext": 1.204,
+"lgl": 1.317,
+"keep": false
+},
+{
+"n": 380,
+"f": 226.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.834,
+"lext": 1.234,
+"lgl": 1.334,
+"keep": false
+},
+{
+"n": 381,
+"f": 227.0,
+"kind": "travel",
+"station": 6,
+"lin": 1.875,
+"lext": 1.264,
+"lgl": 1.35,
+"keep": false
+},
+{
+"n": 382,
+"f": 227.333333,
+"kind": "travel",
+"station": 6,
+"lin": 1.917,
+"lext": 1.296,
+"lgl": 1.367,
+"keep": false
+},
+{
+"n": 383,
+"f": 227.666667,
+"kind": "travel",
+"station": 6,
+"lin": 1.958,
+"lext": 1.329,
+"lgl": 1.383,
+"keep": false
+},
+{
+"n": 384,
+"f": 228.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.0,
+"lext": 1.363,
+"lgl": 1.4,
+"keep": false
+},
+{
+"n": 385,
+"f": 228.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.042,
+"lext": 1.398,
+"lgl": 1.417,
+"keep": false
+},
+{
+"n": 386,
+"f": 228.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.083,
+"lext": 1.434,
+"lgl": 1.433,
+"keep": false
+},
+{
+"n": 387,
+"f": 229.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.125,
+"lext": 1.471,
+"lgl": 1.45,
+"keep": false
+},
+{
+"n": 388,
+"f": 229.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.166,
+"lext": 1.508,
+"lgl": 1.466,
+"keep": false
+},
+{
+"n": 389,
+"f": 229.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.207,
+"lext": 1.546,
+"lgl": 1.483,
+"keep": false
+},
+{
+"n": 390,
+"f": 230.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.248,
+"lext": 1.584,
+"lgl": 1.499,
+"keep": false
+},
+{
+"n": 391,
+"f": 230.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.288,
+"lext": 1.622,
+"lgl": 1.515,
+"keep": false
+},
+{
+"n": 392,
+"f": 230.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.328,
+"lext": 1.661,
+"lgl": 1.531,
+"keep": false
+},
+{
+"n": 393,
+"f": 231.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.367,
+"lext": 1.7,
+"lgl": 1.547,
+"keep": false
+},
+{
+"n": 394,
+"f": 231.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.406,
+"lext": 1.739,
+"lgl": 1.562,
+"keep": false
+},
+{
+"n": 395,
+"f": 231.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.444,
+"lext": 1.778,
+"lgl": 1.578,
+"keep": false
+},
+{
+"n": 396,
+"f": 232.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.481,
+"lext": 1.816,
+"lgl": 1.593,
+"keep": false
+},
+{
+"n": 397,
+"f": 232.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.518,
+"lext": 1.854,
+"lgl": 1.607,
+"keep": false
+},
+{
+"n": 398,
+"f": 232.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.554,
+"lext": 1.892,
+"lgl": 1.622,
+"keep": false
+},
+{
+"n": 399,
+"f": 233.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.589,
+"lext": 1.929,
+"lgl": 1.636,
+"keep": false
+},
+{
+"n": 400,
+"f": 233.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.623,
+"lext": 1.966,
+"lgl": 1.649,
+"keep": false
+},
+{
+"n": 401,
+"f": 233.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.656,
+"lext": 2.002,
+"lgl": 1.662,
+"keep": false
+},
+{
+"n": 402,
+"f": 234.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.688,
+"lext": 2.037,
+"lgl": 1.675,
+"keep": false
+},
+{
+"n": 403,
+"f": 234.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.718,
+"lext": 2.071,
+"lgl": 1.687,
+"keep": false
+},
+{
+"n": 404,
+"f": 234.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.748,
+"lext": 2.104,
+"lgl": 1.699,
+"keep": false
+},
+{
+"n": 405,
+"f": 235.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.776,
+"lext": 2.136,
+"lgl": 1.71,
+"keep": false
+},
+{
+"n": 406,
+"f": 235.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.803,
+"lext": 2.166,
+"lgl": 1.721,
+"keep": false
+},
+{
+"n": 407,
+"f": 235.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.828,
+"lext": 2.196,
+"lgl": 1.731,
+"keep": false
+},
+{
+"n": 408,
+"f": 236.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.852,
+"lext": 2.223,
+"lgl": 1.741,
+"keep": false
+},
+{
+"n": 409,
+"f": 236.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.874,
+"lext": 2.249,
+"lgl": 1.75,
+"keep": false
+},
+{
+"n": 410,
+"f": 236.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.895,
+"lext": 2.274,
+"lgl": 1.758,
+"keep": false
+},
+{
+"n": 411,
+"f": 237.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.914,
+"lext": 2.296,
+"lgl": 1.766,
+"keep": false
+},
+{
+"n": 412,
+"f": 237.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.931,
+"lext": 2.317,
+"lgl": 1.773,
+"keep": false
+},
+{
+"n": 413,
+"f": 237.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.947,
+"lext": 2.336,
+"lgl": 1.779,
+"keep": false
+},
+{
+"n": 414,
+"f": 238.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.961,
+"lext": 2.352,
+"lgl": 1.784,
+"keep": false
+},
+{
+"n": 415,
+"f": 238.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.972,
+"lext": 2.366,
+"lgl": 1.789,
+"keep": false
+},
+{
+"n": 416,
+"f": 238.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.982,
+"lext": 2.378,
+"lgl": 1.793,
+"keep": false
+},
+{
+"n": 417,
+"f": 239.0,
+"kind": "travel",
+"station": 6,
+"lin": 2.99,
+"lext": 2.388,
+"lgl": 1.796,
+"keep": false
+},
+{
+"n": 418,
+"f": 239.333333,
+"kind": "travel",
+"station": 6,
+"lin": 2.995,
+"lext": 2.394,
+"lgl": 1.798,
+"keep": false
+},
+{
+"n": 419,
+"f": 239.666667,
+"kind": "travel",
+"station": 6,
+"lin": 2.999,
+"lext": 2.399,
+"lgl": 1.8,
+"keep": false
+},
+{
+"n": 420,
+"f": 240.0,
+"kind": "travel",
+"station": 6,
+"lin": 3.0,
+"lext": 2.4,
+"lgl": 1.8,
+"keep": false
+}
+],
+"keys": {
+"frames": 421,
+"dwell": {
+"smart-automation": [
+34,
+58
+],
+"authority-builder": [
+92,
+116
+],
+"business-engine": [
+150,
+174
+],
+"financial-clarity": [
+208,
+232
+],
+"productivity-powerhouse": [
+266,
+290
+],
+"growth-mentorship": [
+324,
+348
+]
+},
+"travel": [
+[
+0,
+33
+],
+[
+59,
+91
+],
+[
+117,
+149
+],
+[
+175,
+207
+],
+[
+233,
+265
+],
+[
+291,
+323
+],
+[
+349,
+420
+]
+],
+"segments": [
+{
+"kind": "travel",
+"from": 0,
+"to": 33,
+"station": 1
+},
+{
+"kind": "dwell",
+"from": 34,
+"to": 58,
+"station": 1
+},
+{
+"kind": "travel",
+"from": 59,
+"to": 91,
+"station": 2
+},
+{
+"kind": "dwell",
+"from": 92,
+"to": 116,
+"station": 2
+},
+{
+"kind": "travel",
+"from": 117,
+"to": 149,
+"station": 3
+},
+{
+"kind": "dwell",
+"from": 150,
+"to": 174,
+"station": 3
+},
+{
+"kind": "travel",
+"from": 175,
+"to": 207,
+"station": 4
+},
+{
+"kind": "dwell",
+"from": 208,
+"to": 232,
+"station": 4
+},
+{
+"kind": "travel",
+"from": 233,
+"to": 265,
+"station": 5
+},
+{
+"kind": "dwell",
+"from": 266,
+"to": 290,
+"station": 5
+},
+{
+"kind": "travel",
+"from": 291,
+"to": 323,
+"station": 6
+},
+{
+"kind": "dwell",
+"from": 324,
+"to": 348,
+"station": 6
+},
+{
+"kind": "travel",
+"from": 349,
+"to": 420,
+"station": 6,
+"exit": true
+}
+]
+}
+}

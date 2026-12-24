@@ -1,0 +1,68 @@
+name: wild-proof
+# Round 6 proof for the wild Stradigi website, off the Mac (2ndPrime needs it). Runs on a push to wild-int6* branches only.
+on:
+  push:
+    branches: ['wild-int6*']
+  workflow_dispatch:
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { tag: m320,  jobs: '[[320,true,"m320",{}]]' }
+          - { tag: m390,  jobs: '[[390,true,"m390",{"throttle":4,"early":true}]]' }
+          - { tag: m430,  jobs: '[[430,true,"m430",{}]]' }
+          - { tag: t768,  jobs: '[[768,true,"t768",{}]]' }
+          - { tag: d1280, jobs: '[[1280,false,"d1280",{"early":true}]]' }
+          - { tag: d1440, jobs: '[[1440,false,"d1440",{}]]' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install Playwright
+        run: |
+          [ -f package.json ] || echo '{"name":"proof","private":true}' > package.json
+          npm i --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Live proof at one width
+        env:
+          JOBS: ${{ matrix.jobs }}
+        run: node tools/ci/proof-live.mjs "$GITHUB_WORKSPACE" proof-out full 2>&1 | tail -30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wild-proof-${{ matrix.tag }}
+          path: proof-out
+          retention-days: 7
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install Playwright and Lighthouse
+        run: |
+          [ -f package.json ] || echo '{"name":"proof","private":true}' > package.json
+          npm i --no-save --no-audit --no-fund playwright@1.49.1 lighthouse@12.2.1
+          npx playwright install --with-deps chromium
+      - name: Lighthouse phone and desktop
+        run: |
+          mkdir -p proof-out
+          CH=$(node -e "console.log(require('playwright').chromium.executablePath())")
+          export CHROME_PATH="$CH"
+          python3 -m http.server 4311 --bind 127.0.0.1 >/dev/null 2>&1 &
+          sleep 2
+          npx lighthouse http://127.0.0.1:4311/index.html --chrome-flags="--headless=new --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=proof-out/lh-phone.json || true
+          npx lighthouse http://127.0.0.1:4311/index.html --preset=desktop --chrome-flags="--headless=new --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=proof-out/lh-desktop.json || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wild-proof-lighthouse
+          path: proof-out
+          retention-days: 7

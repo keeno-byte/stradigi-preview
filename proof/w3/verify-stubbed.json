@@ -1,0 +1,202 @@
+{
+ "js-360": {
+  "w": 360,
+  "overflowTop": 0,
+  "scroll": {
+   "mode": "touch",
+   "steps": 29,
+   "stuck": 0,
+   "reachedBottom": true,
+   "H": 14455
+  },
+  "overflowMax": 0,
+  "rail": [
+   "#smart-automation",
+   "#business-engine",
+   "#growth-mentorship"
+  ],
+  "dotLands": 0,
+  "skipLands": 0,
+  "targets": 44,
+  "railVisible": true,
+  "unreached": [],
+  "keyboard": {
+   "visibleFocusables": 32,
+   "reached": 32,
+   "railDots": 6,
+   "skip": true,
+   "stationLinks": 6,
+   "noRing": 0
+  },
+  "consoleErrors": [],
+  "expectedAbsent404": 0
+ },
+ "js-390": {
+  "w": 390,
+  "overflowTop": 0,
+  "scroll": {
+   "mode": "touch",
+   "steps": 28,
+   "stuck": 0,
+   "reachedBottom": true,
+   "H": 14089
+  },
+  "overflowMax": 0,
+  "rail": [
+   "#smart-automation",
+   "#business-engine",
+   "#growth-mentorship"
+  ],
+  "dotLands": 0,
+  "skipLands": 0,
+  "targets": 44,
+  "railVisible": true,
+  "unreached": [],
+  "keyboard": {
+   "visibleFocusables": 32,
+   "reached": 32,
+   "railDots": 6,
+   "skip": true,
+   "stationLinks": 6,
+   "noRing": 0
+  },
+  "consoleErrors": [],
+  "expectedAbsent404": 0
+ },
+ "js-768": {
+  "w": 768,
+  "overflowTop": 0,
+  "scroll": {
+   "mode": "wheel",
+   "steps": 27,
+   "stuck": 0,
+   "reachedBottom": true,
+   "H": 12866
+  },
+  "overflowMax": 0,
+  "rail": [
+   "#smart-automation",
+   "#business-engine",
+   "#growth-mentorship"
+  ],
+  "dotLands": 0,
+  "skipLands": 0,
+  "keys": {
+   "spaceMoved": 8061,
+   "endGapToBottom": 0
+  },
+  "targets": 44,
+  "railVisible": true,
+  "unreached": [],
+  "keyboard": {
+   "visibleFocusables": 32,
+   "reached": 31,
+   "railDots": 6,
+   "skip": true,
+   "stationLinks": 6,
+   "noRing": 0
+  },
+  "consoleErrors": [],
+  "expectedAbsent404": 0
+ },
+ "js-1280": {
+  "w": 1280,
+  "overflowTop": 0,
+  "scroll": {
+   "mode": "wheel",
+   "steps": 22,
+   "stuck": 0,
+   "reachedBottom": true,
+   "H": 10372
+  },
+  "overflowMax": 0,
+  "rail": [
+   "none",
+   "#business-engine",
+   "#growth-mentorship"
+  ],
+  "dotLands": 0,
+  "skipLands": 0,
+  "keys": {
+   "spaceMoved": 6370,
+   "endGapToBottom": 0
+  },
+  "targets": 44,
+  "railVisible": true,
+  "unreached": [],
+  "keyboard": {
+   "visibleFocusables": 38,
+   "reached": 32,
+   "railDots": 6,
+   "skip": true,
+   "stationLinks": 6,
+   "noRing": 0
+  },
+  "consoleErrors": [],
+  "expectedAbsent404": 0
+ },
+ "js-1920": {
+  "w": 1920,
+  "overflowTop": 0,
+  "scroll": {
+   "mode": "wheel",
+   "steps": 26,
+   "stuck": 0,
+   "reachedBottom": true,
+   "H": 12170
+  },
+  "overflowMax": 0,
+  "rail": [
+   "#smart-automation",
+   "#business-engine",
+   "#growth-mentorship"
+  ],
+  "dotLands": 0,
+  "skipLands": 0,
+  "keys": {
+   "spaceMoved": 7744,
+   "endGapToBottom": 0
+  },
+  "targets": 44,
+  "railVisible": true,
+  "unreached": [],
+  "keyboard": {
+   "visibleFocusables": 38,
+   "reached": 32,
+   "railDots": 6,
+   "skip": true,
+   "stationLinks": 6,
+   "noRing": 0
+  },
+  "consoleErrors": [],
+  "expectedAbsent404": 0
+ },
+ "reduced-390": {
+  "missing": [],
+  "stillOn": true,
+  "worldHidden": true,
+  "systemLinks": 15,
+  "consoleErrors": 1
+ },
+ "reduced-1280": {
+  "missing": [],
+  "stillOn": true,
+  "worldHidden": true,
+  "systemLinks": 15,
+  "consoleErrors": 2
+ },
+ "nojs-390": {
+  "missing": [],
+  "stillOn": true,
+  "worldHidden": true,
+  "systemLinks": 15,
+  "consoleErrors": 1
+ },
+ "nojs-1280": {
+  "missing": [],
+  "stillOn": true,
+  "worldHidden": true,
+  "systemLinks": 15,
+  "consoleErrors": 2
+ }
+}

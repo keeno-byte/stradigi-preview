@@ -1,0 +1,2365 @@
+{
+ "contrast": [
+  {
+   "tag": "hero 390 live",
+   "el": "p.glass-eyebrow",
+   "text": "Work on your business. Not in your busin",
+   "fs": 12,
+   "worst": 10.07,
+   "p95": 10.78,
+   "median": 11.69
+  },
+  {
+   "tag": "hero 390 live",
+   "el": "span.",
+   "text": "Not in your business.",
+   "fs": 12,
+   "worst": 11.93,
+   "p95": 12.97,
+   "median": 13.05
+  },
+  {
+   "tag": "hero 390 live",
+   "el": "h1.glass-title",
+   "text": "One standard, not a stack of software.",
+   "fs": 40,
+   "worst": 14.98,
+   "p95": 16.78,
+   "median": 17.77
+  },
+  {
+   "tag": "hero 390 live",
+   "el": "p.glass-body",
+   "text": "The Stradigi Success System™ connects gr",
+   "fs": 16,
+   "worst": 12.89,
+   "p95": 12.95,
+   "median": 13.05
+  },
+  {
+   "tag": "hero 390 live",
+   "el": "a.btn.btn-primary",
+   "text": "Book a free session",
+   "fs": 15.2,
+   "worst": 6.1,
+   "p95": 6.1,
+   "median": 6.1
+  },
+  {
+   "tag": "hero 390 live",
+   "el": "a.btn.btn-secondary",
+   "text": "See the six systems",
+   "fs": 15.2,
+   "worst": 14.82,
+   "p95": 14.97,
+   "median": 17.58
+  },
+  {
+   "tag": "station smart-automation 390 live",
+   "el": "p.station-kicker",
+   "text": "The phone on the counter",
+   "fs": 13,
+   "worst": 8.26,
+   "p95": 10.84,
+   "median": 11.61
+  },
+  {
+   "tag": "station smart-automation 390 live",
+   "el": "h2.",
+   "text": "Smart Automation™",
+   "fs": 38.4,
+   "worst": 15.98,
+   "p95": 16.39,
+   "median": 17.55
+  },
+  {
+   "tag": "station smart-automation 390 live",
+   "el": "p.station-tagline",
+   "text": "Save time and grow faster with AI-powere",
+   "fs": 18.4,
+   "worst": 16.83,
+   "p95": 16.96,
+   "median": 17.33
+  },
+  {
+   "tag": "station smart-automation 390 live",
+   "el": "a.station-link",
+   "text": "Open Smart Automation™ →",
+   "fs": 17,
+   "worst": 17.09,
+   "p95": 17.09,
+   "median": 17.21
+  },
+  {
+   "tag": "station smart-automation 390 live",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 12.53,
+   "p95": 12.53,
+   "median": 12.61
+  },
+  {
+   "tag": "station authority-builder 390 live",
+   "el": "p.station-kicker",
+   "text": "The sign in the window",
+   "fs": 13,
+   "worst": 8.26,
+   "p95": 11.38,
+   "median": 11.53
+  },
+  {
+   "tag": "station authority-builder 390 live",
+   "el": "h2.",
+   "text": "Authority Builder™",
+   "fs": 38.4,
+   "worst": 12.57,
+   "p95": 15.53,
+   "median": 17.65
+  },
+  {
+   "tag": "station authority-builder 390 live",
+   "el": "p.station-tagline",
+   "text": "Be the business everyone finds and trust",
+   "fs": 18.4,
+   "worst": 17.34,
+   "p95": 17.44,
+   "median": 17.75
+  },
+  {
+   "tag": "station authority-builder 390 live",
+   "el": "a.station-link",
+   "text": "Open Authority Builder™ →",
+   "fs": 17,
+   "worst": 17.21,
+   "p95": 17.22,
+   "median": 17.75
+  },
+  {
+   "tag": "station authority-builder 390 live",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 13.03,
+   "p95": 13.08,
+   "median": 13.28
+  },
+  {
+   "tag": "station financial-clarity-system 390 live",
+   "el": "p.station-kicker",
+   "text": "The ledger",
+   "fs": 13,
+   "worst": 11.6,
+   "p95": 11.6,
+   "median": 11.62
+  },
+  {
+   "tag": "station financial-clarity-system 390 live",
+   "el": "h2.",
+   "text": "Financial Clarity System™",
+   "fs": 38.4,
+   "worst": 17.59,
+   "p95": 17.67,
+   "median": 17.77
+  },
+  {
+   "tag": "station financial-clarity-system 390 live",
+   "el": "p.station-tagline",
+   "text": "Know your numbers. Grow your business.",
+   "fs": 18.4,
+   "worst": 17.48,
+   "p95": 17.56,
+   "median": 17.9
+  },
+  {
+   "tag": "station financial-clarity-system 390 live",
+   "el": "a.station-link",
+   "text": "Open Financial Clarity System™ →",
+   "fs": 17,
+   "worst": 17.45,
+   "p95": 17.47,
+   "median": 17.87
+  },
+  {
+   "tag": "station financial-clarity-system 390 live",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 13.05,
+   "p95": 13.05,
+   "median": 13.05
+  },
+  {
+   "tag": "station growth-mentorship 390 live",
+   "el": "p.station-kicker",
+   "text": "The second chair",
+   "fs": 13,
+   "worst": 9.86,
+   "p95": 9.86,
+   "median": 11.89
+  },
+  {
+   "tag": "station growth-mentorship 390 live",
+   "el": "h2.",
+   "text": "Growth Mentorship™",
+   "fs": 38.4,
+   "worst": 14.85,
+   "p95": 15.15,
+   "median": 18.11
+  },
+  {
+   "tag": "station growth-mentorship 390 live",
+   "el": "p.station-tagline",
+   "text": "Real-world guidance and accountability t",
+   "fs": 18.4,
+   "worst": 18.11,
+   "p95": 18.11,
+   "median": 18.11
+  },
+  {
+   "tag": "station growth-mentorship 390 live",
+   "el": "a.station-link",
+   "text": "Start here: Growth Mentorship™ →",
+   "fs": 17,
+   "worst": 18.11,
+   "p95": 18.11,
+   "median": 18.11
+  },
+  {
+   "tag": "station growth-mentorship 390 live",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 13.27,
+   "p95": 13.27,
+   "median": 13.27
+  },
+  {
+   "tag": "street #who-we-help 390 live",
+   "el": "h2.",
+   "text": "Who we help",
+   "fs": 33.6,
+   "worst": 17.32,
+   "p95": 17.32,
+   "median": 17.35
+  },
+  {
+   "tag": "street #who-we-help 390 live",
+   "el": "p.",
+   "text": "Built for local entrepreneurs who are se",
+   "fs": 19,
+   "worst": 12.25,
+   "p95": 12.35,
+   "median": 12.65
+  },
+  {
+   "tag": "street #who-we-help 390 live",
+   "el": "h3.",
+   "text": "Home service companies",
+   "fs": 16,
+   "worst": 17.57,
+   "p95": 17.57,
+   "median": 17.59
+  },
+  {
+   "tag": "street #who-we-help 390 live",
+   "el": "p.",
+   "text": "Roofing, remodeling, landscaping, HVAC.",
+   "fs": 15,
+   "worst": 12.86,
+   "p95": 12.88,
+   "median": 12.9
+  },
+  {
+   "tag": "street #who-we-help 390 live",
+   "el": "h3.",
+   "text": "Health & wellness professionals",
+   "fs": 16,
+   "worst": 17.58,
+   "p95": 17.59,
+   "median": 17.68
+  },
+  {
+   "tag": "street #who-we-help 390 live",
+   "el": "p.",
+   "text": "Chiropractors, therapists, studios.",
+   "fs": 15,
+   "worst": 12.81,
+   "p95": 12.87,
+   "median": 12.96
+  },
+  {
+   "tag": "street .trust-spotlight 390 live",
+   "el": "h2.",
+   "text": "Real local businesses. Real results.",
+   "fs": 33.6,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.22
+  },
+  {
+   "tag": "street .trust-spotlight 390 live",
+   "el": "p.",
+   "text": "“Jason helped us double our enrollment a",
+   "fs": 24,
+   "worst": 17.35,
+   "p95": 17.35,
+   "median": 17.35
+  },
+  {
+   "tag": "street #pricing 390 live",
+   "el": "h2.",
+   "text": "Simple, flexible plans",
+   "fs": 33.6,
+   "worst": 17.32,
+   "p95": 17.32,
+   "median": 17.44
+  },
+  {
+   "tag": "street #pricing 390 live",
+   "el": "p.",
+   "text": "No long-term contracts. Adjust or cancel",
+   "fs": 19,
+   "worst": 12.71,
+   "p95": 12.71,
+   "median": 12.8
+  },
+  {
+   "tag": "street #pricing 390 live",
+   "el": "h3.",
+   "text": "Core",
+   "fs": 14,
+   "worst": 11.13,
+   "p95": 11.13,
+   "median": 11.13
+  },
+  {
+   "tag": "street #pricing 390 live",
+   "el": "p.amount",
+   "text": "$197$97 /mo",
+   "fs": 32,
+   "worst": 16.92,
+   "p95": 16.93,
+   "median": 16.96
+  },
+  {
+   "tag": "street #pricing 390 live",
+   "el": "p.desc",
+   "text": "CRM, contact management, unified messagi",
+   "fs": 17,
+   "worst": 12.51,
+   "p95": 12.53,
+   "median": 12.61
+  },
+  {
+   "tag": "street #pricing 390 live",
+   "el": "h3.",
+   "text": "Plus",
+   "fs": 14,
+   "worst": 11.31,
+   "p95": 11.31,
+   "median": 11.31
+  },
+  {
+   "tag": "street #pricing 390 live",
+   "el": "p.amount",
+   "text": "$394$297 /mo",
+   "fs": 32,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.2
+  },
+  {
+   "tag": "street #pricing 390 live",
+   "el": "p.desc",
+   "text": "Core, plus marketing, social media manag",
+   "fs": 17,
+   "worst": 12.61,
+   "p95": 12.62,
+   "median": 12.62
+  },
+  {
+   "tag": "finale 390 live",
+   "el": "p.station-kicker",
+   "text": "One window lit",
+   "fs": 13,
+   "worst": 11.03,
+   "p95": 11.05,
+   "median": 11.12
+  },
+  {
+   "tag": "finale 390 live",
+   "el": "h2.",
+   "text": "One Standard. Six Systems. Unlimited Gro",
+   "fs": 37.26,
+   "worst": 16.39,
+   "p95": 16.64,
+   "median": 16.93
+  },
+  {
+   "tag": "finale 390 live",
+   "el": "span.lit-name",
+   "text": "Smart Automation™",
+   "fs": 14,
+   "worst": 16.97,
+   "p95": 16.97,
+   "median": 17.08
+  },
+  {
+   "tag": "finale 390 live",
+   "el": "span.lit-name",
+   "text": "Authority Builder™",
+   "fs": 14,
+   "worst": 16.97,
+   "p95": 16.97,
+   "median": 17.06
+  },
+  {
+   "tag": "finale 390 live",
+   "el": "span.lit-name",
+   "text": "Business Engine™",
+   "fs": 14,
+   "worst": 16.97,
+   "p95": 16.97,
+   "median": 17.06
+  },
+  {
+   "tag": "finale 390 live",
+   "el": "span.lit-name",
+   "text": "Financial Clarity System™",
+   "fs": 14,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.24
+  },
+  {
+   "tag": "finale 390 live",
+   "el": "span.lit-name",
+   "text": "Productivity Powerhouse™",
+   "fs": 14,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.33
+  },
+  {
+   "tag": "finale 390 live",
+   "el": "span.lit-name",
+   "text": "Growth Mentorship™",
+   "fs": 14,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.33
+  },
+  {
+   "tag": "hero 390 still",
+   "el": "p.glass-eyebrow",
+   "text": "Work on your business. Not in your busin",
+   "fs": 12,
+   "worst": 10.07,
+   "p95": 10.78,
+   "median": 11.69
+  },
+  {
+   "tag": "hero 390 still",
+   "el": "span.",
+   "text": "Not in your business.",
+   "fs": 12,
+   "worst": 11.93,
+   "p95": 12.97,
+   "median": 13.05
+  },
+  {
+   "tag": "hero 390 still",
+   "el": "h1.glass-title",
+   "text": "One standard, not a stack of software.",
+   "fs": 40,
+   "worst": 14.98,
+   "p95": 16.78,
+   "median": 17.77
+  },
+  {
+   "tag": "hero 390 still",
+   "el": "p.glass-body",
+   "text": "The Stradigi Success System™ connects gr",
+   "fs": 16,
+   "worst": 12.89,
+   "p95": 12.95,
+   "median": 13.05
+  },
+  {
+   "tag": "hero 390 still",
+   "el": "a.btn.btn-primary",
+   "text": "Book a free session",
+   "fs": 15.2,
+   "worst": 6.1,
+   "p95": 6.1,
+   "median": 6.1
+  },
+  {
+   "tag": "hero 390 still",
+   "el": "a.btn.btn-secondary",
+   "text": "See the six systems",
+   "fs": 15.2,
+   "worst": 14.82,
+   "p95": 14.97,
+   "median": 17.58
+  },
+  {
+   "tag": "station smart-automation 390 still",
+   "el": "p.station-kicker",
+   "text": "The phone on the counter",
+   "fs": 13,
+   "worst": 9.99,
+   "p95": 11.62,
+   "median": 11.71
+  },
+  {
+   "tag": "station smart-automation 390 still",
+   "el": "h2.",
+   "text": "Smart Automation™",
+   "fs": 38.4,
+   "worst": 15.68,
+   "p95": 16.9,
+   "median": 17.8
+  },
+  {
+   "tag": "station smart-automation 390 still",
+   "el": "p.station-tagline",
+   "text": "Save time and grow faster with AI-powere",
+   "fs": 18.4,
+   "worst": 15.95,
+   "p95": 17.4,
+   "median": 17.82
+  },
+  {
+   "tag": "station smart-automation 390 still",
+   "el": "a.station-link",
+   "text": "Open Smart Automation™ →",
+   "fs": 17,
+   "worst": 17.73,
+   "p95": 17.8,
+   "median": 17.82
+  },
+  {
+   "tag": "station smart-automation 390 still",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 12.62,
+   "p95": 12.8,
+   "median": 13.34
+  },
+  {
+   "tag": "station authority-builder 390 still",
+   "el": "p.station-kicker",
+   "text": "The sign in the window",
+   "fs": 13,
+   "worst": 10.39,
+   "p95": 10.39,
+   "median": 10.41
+  },
+  {
+   "tag": "station authority-builder 390 still",
+   "el": "h2.",
+   "text": "Authority Builder™",
+   "fs": 38.4,
+   "worst": 15.67,
+   "p95": 15.84,
+   "median": 17.6
+  },
+  {
+   "tag": "station authority-builder 390 still",
+   "el": "p.station-tagline",
+   "text": "Be the business everyone finds and trust",
+   "fs": 18.4,
+   "worst": 16.33,
+   "p95": 16.99,
+   "median": 17.7
+  },
+  {
+   "tag": "station authority-builder 390 still",
+   "el": "a.station-link",
+   "text": "Open Authority Builder™ →",
+   "fs": 17,
+   "worst": 16.48,
+   "p95": 17.01,
+   "median": 18.02
+  },
+  {
+   "tag": "station authority-builder 390 still",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 13.15,
+   "p95": 13.15,
+   "median": 13.21
+  },
+  {
+   "tag": "station financial-clarity-system 390 still",
+   "el": "p.station-kicker",
+   "text": "The ledger",
+   "fs": 13,
+   "worst": 11.51,
+   "p95": 11.51,
+   "median": 11.56
+  },
+  {
+   "tag": "station financial-clarity-system 390 still",
+   "el": "h2.",
+   "text": "Financial Clarity System™",
+   "fs": 38.4,
+   "worst": 15.06,
+   "p95": 16.4,
+   "median": 17.74
+  },
+  {
+   "tag": "station financial-clarity-system 390 still",
+   "el": "p.station-tagline",
+   "text": "Know your numbers. Grow your business.",
+   "fs": 18.4,
+   "worst": 15.71,
+   "p95": 16.86,
+   "median": 17.71
+  },
+  {
+   "tag": "station financial-clarity-system 390 still",
+   "el": "a.station-link",
+   "text": "Open Financial Clarity System™ →",
+   "fs": 17,
+   "worst": 16.87,
+   "p95": 17.67,
+   "median": 17.83
+  },
+  {
+   "tag": "station financial-clarity-system 390 still",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 12.13,
+   "p95": 12.23,
+   "median": 12.62
+  },
+  {
+   "tag": "station growth-mentorship 390 still",
+   "el": "p.station-kicker",
+   "text": "The second chair",
+   "fs": 13,
+   "worst": 10.51,
+   "p95": 11.64,
+   "median": 11.69
+  },
+  {
+   "tag": "station growth-mentorship 390 still",
+   "el": "h2.",
+   "text": "Growth Mentorship™",
+   "fs": 38.4,
+   "worst": 14.83,
+   "p95": 16.84,
+   "median": 17.82
+  },
+  {
+   "tag": "station growth-mentorship 390 still",
+   "el": "p.station-tagline",
+   "text": "Real-world guidance and accountability t",
+   "fs": 18.4,
+   "worst": 16.82,
+   "p95": 17.08,
+   "median": 17.79
+  },
+  {
+   "tag": "station growth-mentorship 390 still",
+   "el": "a.station-link",
+   "text": "Start here: Growth Mentorship™ →",
+   "fs": 17,
+   "worst": 17.44,
+   "p95": 17.45,
+   "median": 17.68
+  },
+  {
+   "tag": "station growth-mentorship 390 still",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 12.95,
+   "p95": 12.97,
+   "median": 13.05
+  },
+  {
+   "tag": "street #who-we-help 390 still",
+   "el": "h2.",
+   "text": "Who we help",
+   "fs": 33.6,
+   "worst": 17.32,
+   "p95": 17.32,
+   "median": 17.35
+  },
+  {
+   "tag": "street #who-we-help 390 still",
+   "el": "p.",
+   "text": "Built for local entrepreneurs who are se",
+   "fs": 19,
+   "worst": 12.25,
+   "p95": 12.34,
+   "median": 12.64
+  },
+  {
+   "tag": "street #who-we-help 390 still",
+   "el": "h3.",
+   "text": "Home service companies",
+   "fs": 16,
+   "worst": 17.56,
+   "p95": 17.56,
+   "median": 17.59
+  },
+  {
+   "tag": "street #who-we-help 390 still",
+   "el": "p.",
+   "text": "Roofing, remodeling, landscaping, HVAC.",
+   "fs": 15,
+   "worst": 12.86,
+   "p95": 12.88,
+   "median": 12.9
+  },
+  {
+   "tag": "street #who-we-help 390 still",
+   "el": "h3.",
+   "text": "Health & wellness professionals",
+   "fs": 16,
+   "worst": 17.58,
+   "p95": 17.58,
+   "median": 17.68
+  },
+  {
+   "tag": "street #who-we-help 390 still",
+   "el": "p.",
+   "text": "Chiropractors, therapists, studios.",
+   "fs": 15,
+   "worst": 12.81,
+   "p95": 12.86,
+   "median": 12.95
+  },
+  {
+   "tag": "street .trust-spotlight 390 still",
+   "el": "h2.",
+   "text": "Real local businesses. Real results.",
+   "fs": 33.6,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.22
+  },
+  {
+   "tag": "street .trust-spotlight 390 still",
+   "el": "p.",
+   "text": "“Jason helped us double our enrollment a",
+   "fs": 24,
+   "worst": 17.35,
+   "p95": 17.35,
+   "median": 17.35
+  },
+  {
+   "tag": "street #pricing 390 still",
+   "el": "h2.",
+   "text": "Simple, flexible plans",
+   "fs": 33.6,
+   "worst": 17.32,
+   "p95": 17.32,
+   "median": 17.44
+  },
+  {
+   "tag": "street #pricing 390 still",
+   "el": "p.",
+   "text": "No long-term contracts. Adjust or cancel",
+   "fs": 19,
+   "worst": 12.71,
+   "p95": 12.71,
+   "median": 12.8
+  },
+  {
+   "tag": "street #pricing 390 still",
+   "el": "h3.",
+   "text": "Core",
+   "fs": 14,
+   "worst": 11.13,
+   "p95": 11.13,
+   "median": 11.13
+  },
+  {
+   "tag": "street #pricing 390 still",
+   "el": "p.amount",
+   "text": "$197$97 /mo",
+   "fs": 32,
+   "worst": 16.93,
+   "p95": 16.93,
+   "median": 16.96
+  },
+  {
+   "tag": "street #pricing 390 still",
+   "el": "p.desc",
+   "text": "CRM, contact management, unified messagi",
+   "fs": 17,
+   "worst": 12.51,
+   "p95": 12.51,
+   "median": 12.61
+  },
+  {
+   "tag": "street #pricing 390 still",
+   "el": "h3.",
+   "text": "Plus",
+   "fs": 14,
+   "worst": 11.31,
+   "p95": 11.31,
+   "median": 11.31
+  },
+  {
+   "tag": "street #pricing 390 still",
+   "el": "p.amount",
+   "text": "$394$297 /mo",
+   "fs": 32,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.2
+  },
+  {
+   "tag": "street #pricing 390 still",
+   "el": "p.desc",
+   "text": "Core, plus marketing, social media manag",
+   "fs": 17,
+   "worst": 12.61,
+   "p95": 12.62,
+   "median": 12.62
+  },
+  {
+   "tag": "finale 390 still",
+   "el": "p.station-kicker",
+   "text": "One window lit",
+   "fs": 13,
+   "worst": 10.96,
+   "p95": 11.03,
+   "median": 11.12
+  },
+  {
+   "tag": "finale 390 still",
+   "el": "h2.",
+   "text": "One Standard. Six Systems. Unlimited Gro",
+   "fs": 37.26,
+   "worst": 16.29,
+   "p95": 16.64,
+   "median": 16.93
+  },
+  {
+   "tag": "finale 390 still",
+   "el": "span.lit-name",
+   "text": "Smart Automation™",
+   "fs": 14,
+   "worst": 16.97,
+   "p95": 16.97,
+   "median": 17.06
+  },
+  {
+   "tag": "finale 390 still",
+   "el": "span.lit-name",
+   "text": "Authority Builder™",
+   "fs": 14,
+   "worst": 16.97,
+   "p95": 16.97,
+   "median": 17.06
+  },
+  {
+   "tag": "finale 390 still",
+   "el": "span.lit-name",
+   "text": "Business Engine™",
+   "fs": 14,
+   "worst": 16.97,
+   "p95": 16.97,
+   "median": 17.06
+  },
+  {
+   "tag": "finale 390 still",
+   "el": "span.lit-name",
+   "text": "Financial Clarity System™",
+   "fs": 14,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.33
+  },
+  {
+   "tag": "finale 390 still",
+   "el": "span.lit-name",
+   "text": "Productivity Powerhouse™",
+   "fs": 14,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.33
+  },
+  {
+   "tag": "finale 390 still",
+   "el": "span.lit-name",
+   "text": "Growth Mentorship™",
+   "fs": 14,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.33
+  },
+  {
+   "tag": "hero 1280 live",
+   "el": "p.glass-eyebrow",
+   "text": "Work on your business. Not in your busin",
+   "fs": 13,
+   "worst": 11.14,
+   "p95": 11.28,
+   "median": 11.58
+  },
+  {
+   "tag": "hero 1280 live",
+   "el": "span.",
+   "text": "Not in your business.",
+   "fs": 13,
+   "worst": 12.73,
+   "p95": 12.88,
+   "median": 13.33
+  },
+  {
+   "tag": "hero 1280 live",
+   "el": "h1.glass-title",
+   "text": "One standard, not a stack of software.",
+   "fs": 68.48,
+   "worst": 15.53,
+   "p95": 17.16,
+   "median": 17.82
+  },
+  {
+   "tag": "hero 1280 live",
+   "el": "p.glass-body",
+   "text": "The Stradigi Success System™ connects gr",
+   "fs": 19,
+   "worst": 11.38,
+   "p95": 12.43,
+   "median": 13.13
+  },
+  {
+   "tag": "hero 1280 live",
+   "el": "a.btn.btn-primary",
+   "text": "Book a free session",
+   "fs": 15.2,
+   "worst": 6.1,
+   "p95": 6.1,
+   "median": 6.1
+  },
+  {
+   "tag": "hero 1280 live",
+   "el": "a.btn.btn-secondary",
+   "text": "See the six systems",
+   "fs": 15.2,
+   "worst": 17.81,
+   "p95": 17.89,
+   "median": 17.99
+  },
+  {
+   "tag": "station smart-automation 1280 live",
+   "el": "p.station-kicker",
+   "text": "The phone on the counter",
+   "fs": 13,
+   "worst": 11.53,
+   "p95": 11.54,
+   "median": 11.61
+  },
+  {
+   "tag": "station smart-automation 1280 live",
+   "el": "h2.",
+   "text": "Smart Automation™",
+   "fs": 67.52,
+   "worst": 14.63,
+   "p95": 17.2,
+   "median": 17.73
+  },
+  {
+   "tag": "station smart-automation 1280 live",
+   "el": "p.station-tagline",
+   "text": "Save time and grow faster with AI-powere",
+   "fs": 23.2,
+   "worst": 17.3,
+   "p95": 18.09,
+   "median": 18.12
+  },
+  {
+   "tag": "station smart-automation 1280 live",
+   "el": "a.station-link",
+   "text": "Open Smart Automation™ →",
+   "fs": 17,
+   "worst": 18.09,
+   "p95": 18.09,
+   "median": 18.12
+  },
+  {
+   "tag": "station smart-automation 1280 live",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 13.26,
+   "p95": 13.26,
+   "median": 13.28
+  },
+  {
+   "tag": "station authority-builder 1280 live",
+   "el": "p.station-kicker",
+   "text": "The sign in the window",
+   "fs": 13,
+   "worst": 9.44,
+   "p95": 11.22,
+   "median": 11.81
+  },
+  {
+   "tag": "station authority-builder 1280 live",
+   "el": "h2.",
+   "text": "Authority Builder™",
+   "fs": 67.52,
+   "worst": 12.55,
+   "p95": 16.4,
+   "median": 17.34
+  },
+  {
+   "tag": "station authority-builder 1280 live",
+   "el": "p.station-tagline",
+   "text": "Be the business everyone finds and trust",
+   "fs": 23.2,
+   "worst": 15.82,
+   "p95": 16.82,
+   "median": 18.12
+  },
+  {
+   "tag": "station authority-builder 1280 live",
+   "el": "a.station-link",
+   "text": "Open Authority Builder™ →",
+   "fs": 17,
+   "worst": 17.63,
+   "p95": 18.09,
+   "median": 18.12
+  },
+  {
+   "tag": "station authority-builder 1280 live",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 13.26,
+   "p95": 13.26,
+   "median": 13.28
+  },
+  {
+   "tag": "station financial-clarity-system 1280 live",
+   "el": "p.station-kicker",
+   "text": "The ledger",
+   "fs": 13,
+   "worst": 9.5,
+   "p95": 9.53,
+   "median": 9.71
+  },
+  {
+   "tag": "station financial-clarity-system 1280 live",
+   "el": "h2.",
+   "text": "Financial Clarity System™",
+   "fs": 67.52,
+   "worst": 14.26,
+   "p95": 14.47,
+   "median": 15.06
+  },
+  {
+   "tag": "station financial-clarity-system 1280 live",
+   "el": "p.station-tagline",
+   "text": "Know your numbers. Grow your business.",
+   "fs": 23.2,
+   "worst": 18.08,
+   "p95": 18.08,
+   "median": 18.11
+  },
+  {
+   "tag": "station financial-clarity-system 1280 live",
+   "el": "a.station-link",
+   "text": "Open Financial Clarity System™ →",
+   "fs": 17,
+   "worst": 18.08,
+   "p95": 18.08,
+   "median": 18.11
+  },
+  {
+   "tag": "station financial-clarity-system 1280 live",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 13.26,
+   "p95": 13.26,
+   "median": 13.27
+  },
+  {
+   "tag": "station growth-mentorship 1280 live",
+   "el": "p.station-kicker",
+   "text": "The second chair",
+   "fs": 13,
+   "worst": 9.67,
+   "p95": 9.78,
+   "median": 10.89
+  },
+  {
+   "tag": "station growth-mentorship 1280 live",
+   "el": "h2.",
+   "text": "Growth Mentorship™",
+   "fs": 67.52,
+   "worst": 14.38,
+   "p95": 16.02,
+   "median": 17.21
+  },
+  {
+   "tag": "station growth-mentorship 1280 live",
+   "el": "p.station-tagline",
+   "text": "Real-world guidance and accountability t",
+   "fs": 23.2,
+   "worst": 15.37,
+   "p95": 16.83,
+   "median": 17.45
+  },
+  {
+   "tag": "station growth-mentorship 1280 live",
+   "el": "a.station-link",
+   "text": "Start here: Growth Mentorship™ →",
+   "fs": 17,
+   "worst": 16.27,
+   "p95": 17.25,
+   "median": 17.47
+  },
+  {
+   "tag": "station growth-mentorship 1280 live",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 12.62,
+   "p95": 12.81,
+   "median": 12.87
+  },
+  {
+   "tag": "station growth-mentorship 1280 live",
+   "el": "h2.",
+   "text": "How it works",
+   "fs": 48,
+   "worst": 14.34,
+   "p95": 14.51,
+   "median": 15.04
+  },
+  {
+   "tag": "street #who-we-help 1280 live",
+   "el": "h2.",
+   "text": "Who we help",
+   "fs": 48,
+   "worst": 16.84,
+   "p95": 16.94,
+   "median": 17.46
+  },
+  {
+   "tag": "street #who-we-help 1280 live",
+   "el": "p.",
+   "text": "Built for local entrepreneurs who are se",
+   "fs": 19,
+   "worst": 12.35,
+   "p95": 12.43,
+   "median": 12.53
+  },
+  {
+   "tag": "street #who-we-help 1280 live",
+   "el": "h3.",
+   "text": "Home service companies",
+   "fs": 19.2,
+   "worst": 17.69,
+   "p95": 17.69,
+   "median": 17.69
+  },
+  {
+   "tag": "street #who-we-help 1280 live",
+   "el": "p.",
+   "text": "Roofing, remodeling, landscaping, HVAC.",
+   "fs": 15,
+   "worst": 12.97,
+   "p95": 12.97,
+   "median": 12.97
+  },
+  {
+   "tag": "street #who-we-help 1280 live",
+   "el": "h3.",
+   "text": "Health & wellness professionals",
+   "fs": 19.2,
+   "worst": 17.6,
+   "p95": 17.68,
+   "median": 17.69
+  },
+  {
+   "tag": "street #who-we-help 1280 live",
+   "el": "p.",
+   "text": "Chiropractors, therapists, studios.",
+   "fs": 15,
+   "worst": 12.96,
+   "p95": 12.96,
+   "median": 12.96
+  },
+  {
+   "tag": "street #who-we-help 1280 live",
+   "el": "h3.",
+   "text": "Trades and contractors",
+   "fs": 19.2,
+   "worst": 17.58,
+   "p95": 17.58,
+   "median": 17.68
+  },
+  {
+   "tag": "street #who-we-help 1280 live",
+   "el": "p.",
+   "text": "The people who do the work.",
+   "fs": 15,
+   "worst": 12.96,
+   "p95": 12.96,
+   "median": 12.96
+  },
+  {
+   "tag": "street #who-we-help 1280 live",
+   "el": "h3.",
+   "text": "Professional service firms",
+   "fs": 19.2,
+   "worst": 17.6,
+   "p95": 17.6,
+   "median": 17.68
+  },
+  {
+   "tag": "street #who-we-help 1280 live",
+   "el": "p.",
+   "text": "Law, finance, real estate, marketing.",
+   "fs": 15,
+   "worst": 12.96,
+   "p95": 12.96,
+   "median": 12.96
+  },
+  {
+   "tag": "street .trust-spotlight 1280 live",
+   "el": "h2.",
+   "text": "Real local businesses. Real results.",
+   "fs": 48,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.22
+  },
+  {
+   "tag": "street .trust-spotlight 1280 live",
+   "el": "p.",
+   "text": "“Jason helped us double our enrollment a",
+   "fs": 26.4,
+   "worst": 17.35,
+   "p95": 17.35,
+   "median": 17.35
+  },
+  {
+   "tag": "street .trust-spotlight 1280 live",
+   "el": "cite.",
+   "text": "NM\n              Noah McCracken, Excel M",
+   "fs": 15.2,
+   "worst": 4.02,
+   "p95": 4.02,
+   "median": 12.72
+  },
+  {
+   "tag": "street .trust-spotlight 1280 live",
+   "el": "blockquote.",
+   "text": "\"With Stradigi's systems, I run my chiro",
+   "fs": 17,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.22
+  },
+  {
+   "tag": "street .trust-spotlight 1280 live",
+   "el": "blockquote.",
+   "text": "\"Jason showed us how to track our jobs, ",
+   "fs": 17,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.22
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "h2.",
+   "text": "Simple, flexible plans",
+   "fs": 48,
+   "worst": 16.84,
+   "p95": 16.84,
+   "median": 17.11
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "p.",
+   "text": "No long-term contracts. Adjust or cancel",
+   "fs": 19,
+   "worst": 12.44,
+   "p95": 12.44,
+   "median": 12.56
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "h3.",
+   "text": "Core",
+   "fs": 14,
+   "worst": 11.31,
+   "p95": 11.31,
+   "median": 11.31
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "p.amount",
+   "text": "$197$97 /mo",
+   "fs": 44,
+   "worst": 17.21,
+   "p95": 17.21,
+   "median": 17.21
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "p.desc",
+   "text": "CRM, contact management, unified messagi",
+   "fs": 17,
+   "worst": 12.62,
+   "p95": 12.62,
+   "median": 12.62
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "h3.",
+   "text": "Plus",
+   "fs": 14,
+   "worst": 11.31,
+   "p95": 11.31,
+   "median": 11.31
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "p.amount",
+   "text": "$394$297 /mo",
+   "fs": 44,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.21
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "p.desc",
+   "text": "Core, plus marketing, social media manag",
+   "fs": 17,
+   "worst": 12.6,
+   "p95": 12.61,
+   "median": 12.62
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "h3.",
+   "text": "Pro",
+   "fs": 14,
+   "worst": 11.31,
+   "p95": 11.31,
+   "median": 11.31
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "p.amount",
+   "text": "$528$397 /mo",
+   "fs": 44,
+   "worst": 17.21,
+   "p95": 17.21,
+   "median": 17.21
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "p.desc",
+   "text": "Plus, plus sites, funnels, websites, sto",
+   "fs": 17,
+   "worst": 12.62,
+   "p95": 12.62,
+   "median": 12.62
+  },
+  {
+   "tag": "street #pricing 1280 live",
+   "el": "p.section-note",
+   "text": "AI-Voice Agent and AI-Chat Agent add-ons",
+   "fs": 15.2,
+   "worst": 12.87,
+   "p95": 12.89,
+   "median": 12.97
+  },
+  {
+   "tag": "finale 1280 live",
+   "el": "p.station-kicker",
+   "text": "One window lit",
+   "fs": 13,
+   "worst": 11.41,
+   "p95": 11.48,
+   "median": 11.55
+  },
+  {
+   "tag": "finale 1280 live",
+   "el": "h2.",
+   "text": "One Standard. Six Systems. Unlimited Gro",
+   "fs": 67.52,
+   "worst": 14.33,
+   "p95": 14.95,
+   "median": 15.68
+  },
+  {
+   "tag": "finale 1280 live",
+   "el": "span.lit-name",
+   "text": "Smart Automation™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.22
+  },
+  {
+   "tag": "finale 1280 live",
+   "el": "span.lit-name",
+   "text": "Authority Builder™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.22
+  },
+  {
+   "tag": "finale 1280 live",
+   "el": "span.lit-name",
+   "text": "Business Engine™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.22
+  },
+  {
+   "tag": "finale 1280 live",
+   "el": "span.lit-name",
+   "text": "Financial Clarity System™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.24
+  },
+  {
+   "tag": "finale 1280 live",
+   "el": "span.lit-name",
+   "text": "Productivity Powerhouse™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.22,
+   "median": 17.24
+  },
+  {
+   "tag": "finale 1280 live",
+   "el": "span.lit-name",
+   "text": "Growth Mentorship™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.22
+  },
+  {
+   "tag": "finale 1280 live",
+   "el": "p.finale-lede",
+   "text": "Simplify, automate, and grow with confid",
+   "fs": 17,
+   "worst": 12.12,
+   "p95": 12.42,
+   "median": 13.03
+  },
+  {
+   "tag": "hero 1280 still",
+   "el": "p.glass-eyebrow",
+   "text": "Work on your business. Not in your busin",
+   "fs": 13,
+   "worst": 11.14,
+   "p95": 11.26,
+   "median": 11.58
+  },
+  {
+   "tag": "hero 1280 still",
+   "el": "span.",
+   "text": "Not in your business.",
+   "fs": 13,
+   "worst": 12.73,
+   "p95": 12.88,
+   "median": 13.3
+  },
+  {
+   "tag": "hero 1280 still",
+   "el": "h1.glass-title",
+   "text": "One standard, not a stack of software.",
+   "fs": 68.48,
+   "worst": 15.54,
+   "p95": 17.16,
+   "median": 17.82
+  },
+  {
+   "tag": "hero 1280 still",
+   "el": "p.glass-body",
+   "text": "The Stradigi Success System™ connects gr",
+   "fs": 19,
+   "worst": 11.28,
+   "p95": 12.45,
+   "median": 13.13
+  },
+  {
+   "tag": "hero 1280 still",
+   "el": "a.btn.btn-primary",
+   "text": "Book a free session",
+   "fs": 15.2,
+   "worst": 6.1,
+   "p95": 6.1,
+   "median": 6.1
+  },
+  {
+   "tag": "hero 1280 still",
+   "el": "a.btn.btn-secondary",
+   "text": "See the six systems",
+   "fs": 15.2,
+   "worst": 17.81,
+   "p95": 17.89,
+   "median": 17.99
+  },
+  {
+   "tag": "station smart-automation 1280 still",
+   "el": "p.station-kicker",
+   "text": "The phone on the counter",
+   "fs": 13,
+   "worst": 9.97,
+   "p95": 10.66,
+   "median": 11.7
+  },
+  {
+   "tag": "station smart-automation 1280 still",
+   "el": "h2.",
+   "text": "Smart Automation™",
+   "fs": 67.52,
+   "worst": 15.2,
+   "p95": 16.57,
+   "median": 17.71
+  },
+  {
+   "tag": "station smart-automation 1280 still",
+   "el": "p.station-tagline",
+   "text": "Save time and grow faster with AI-powere",
+   "fs": 23.2,
+   "worst": 15.41,
+   "p95": 17.26,
+   "median": 17.83
+  },
+  {
+   "tag": "station smart-automation 1280 still",
+   "el": "a.station-link",
+   "text": "Open Smart Automation™ →",
+   "fs": 17,
+   "worst": 16.84,
+   "p95": 17.32,
+   "median": 18.2
+  },
+  {
+   "tag": "station smart-automation 1280 still",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 12.62,
+   "p95": 12.68,
+   "median": 12.78
+  },
+  {
+   "tag": "station authority-builder 1280 still",
+   "el": "p.station-kicker",
+   "text": "The sign in the window",
+   "fs": 13,
+   "worst": 11.38,
+   "p95": 11.47,
+   "median": 11.62
+  },
+  {
+   "tag": "station authority-builder 1280 still",
+   "el": "h2.",
+   "text": "Authority Builder™",
+   "fs": 67.52,
+   "worst": 16.27,
+   "p95": 16.99,
+   "median": 17.92
+  },
+  {
+   "tag": "station authority-builder 1280 still",
+   "el": "p.station-tagline",
+   "text": "Be the business everyone finds and trust",
+   "fs": 23.2,
+   "worst": 15.84,
+   "p95": 16.33,
+   "median": 17.94
+  },
+  {
+   "tag": "station authority-builder 1280 still",
+   "el": "a.station-link",
+   "text": "Open Authority Builder™ →",
+   "fs": 17,
+   "worst": 17.69,
+   "p95": 17.8,
+   "median": 17.92
+  },
+  {
+   "tag": "station authority-builder 1280 still",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 12.98,
+   "p95": 13.05,
+   "median": 13.13
+  },
+  {
+   "tag": "station financial-clarity-system 1280 still",
+   "el": "p.station-kicker",
+   "text": "The ledger",
+   "fs": 13,
+   "worst": 10.9,
+   "p95": 11.32,
+   "median": 11.64
+  },
+  {
+   "tag": "station financial-clarity-system 1280 still",
+   "el": "h2.",
+   "text": "Financial Clarity System™",
+   "fs": 67.52,
+   "worst": 16.09,
+   "p95": 17.51,
+   "median": 17.73
+  },
+  {
+   "tag": "station financial-clarity-system 1280 still",
+   "el": "p.station-tagline",
+   "text": "Know your numbers. Grow your business.",
+   "fs": 23.2,
+   "worst": 14.47,
+   "p95": 15.33,
+   "median": 17.74
+  },
+  {
+   "tag": "station financial-clarity-system 1280 still",
+   "el": "a.station-link",
+   "text": "Open Financial Clarity System™ →",
+   "fs": 17,
+   "worst": 17.89,
+   "p95": 18.02,
+   "median": 18.2
+  },
+  {
+   "tag": "station financial-clarity-system 1280 still",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 12.38,
+   "p95": 12.41,
+   "median": 12.43
+  },
+  {
+   "tag": "station growth-mentorship 1280 still",
+   "el": "p.station-kicker",
+   "text": "The second chair",
+   "fs": 13,
+   "worst": 11.06,
+   "p95": 11.24,
+   "median": 11.75
+  },
+  {
+   "tag": "station growth-mentorship 1280 still",
+   "el": "h2.",
+   "text": "Growth Mentorship™",
+   "fs": 67.52,
+   "worst": 16.68,
+   "p95": 17.2,
+   "median": 17.92
+  },
+  {
+   "tag": "station growth-mentorship 1280 still",
+   "el": "p.station-tagline",
+   "text": "Real-world guidance and accountability t",
+   "fs": 23.2,
+   "worst": 17.35,
+   "p95": 17.45,
+   "median": 17.5
+  },
+  {
+   "tag": "station growth-mentorship 1280 still",
+   "el": "a.station-link",
+   "text": "Start here: Growth Mentorship™ →",
+   "fs": 17,
+   "worst": 17.38,
+   "p95": 17.47,
+   "median": 17.59
+  },
+  {
+   "tag": "station growth-mentorship 1280 still",
+   "el": "summary.",
+   "text": "What’s included",
+   "fs": 14,
+   "worst": 12.81,
+   "p95": 12.87,
+   "median": 13.2
+  },
+  {
+   "tag": "street #who-we-help 1280 still",
+   "el": "h2.",
+   "text": "Who we help",
+   "fs": 48,
+   "worst": 16.84,
+   "p95": 16.94,
+   "median": 17.46
+  },
+  {
+   "tag": "street #who-we-help 1280 still",
+   "el": "p.",
+   "text": "Built for local entrepreneurs who are se",
+   "fs": 19,
+   "worst": 12.35,
+   "p95": 12.43,
+   "median": 12.53
+  },
+  {
+   "tag": "street #who-we-help 1280 still",
+   "el": "h3.",
+   "text": "Home service companies",
+   "fs": 19.2,
+   "worst": 17.69,
+   "p95": 17.69,
+   "median": 17.69
+  },
+  {
+   "tag": "street #who-we-help 1280 still",
+   "el": "p.",
+   "text": "Roofing, remodeling, landscaping, HVAC.",
+   "fs": 15,
+   "worst": 12.97,
+   "p95": 12.97,
+   "median": 12.97
+  },
+  {
+   "tag": "street #who-we-help 1280 still",
+   "el": "h3.",
+   "text": "Health & wellness professionals",
+   "fs": 19.2,
+   "worst": 17.6,
+   "p95": 17.68,
+   "median": 17.69
+  },
+  {
+   "tag": "street #who-we-help 1280 still",
+   "el": "p.",
+   "text": "Chiropractors, therapists, studios.",
+   "fs": 15,
+   "worst": 12.96,
+   "p95": 12.96,
+   "median": 12.96
+  },
+  {
+   "tag": "street #who-we-help 1280 still",
+   "el": "h3.",
+   "text": "Trades and contractors",
+   "fs": 19.2,
+   "worst": 17.58,
+   "p95": 17.58,
+   "median": 17.68
+  },
+  {
+   "tag": "street #who-we-help 1280 still",
+   "el": "p.",
+   "text": "The people who do the work.",
+   "fs": 15,
+   "worst": 12.96,
+   "p95": 12.96,
+   "median": 12.96
+  },
+  {
+   "tag": "street #who-we-help 1280 still",
+   "el": "h3.",
+   "text": "Professional service firms",
+   "fs": 19.2,
+   "worst": 17.6,
+   "p95": 17.6,
+   "median": 17.68
+  },
+  {
+   "tag": "street #who-we-help 1280 still",
+   "el": "p.",
+   "text": "Law, finance, real estate, marketing.",
+   "fs": 15,
+   "worst": 12.96,
+   "p95": 12.96,
+   "median": 12.96
+  },
+  {
+   "tag": "street .trust-spotlight 1280 still",
+   "el": "h2.",
+   "text": "Real local businesses. Real results.",
+   "fs": 48,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.22
+  },
+  {
+   "tag": "street .trust-spotlight 1280 still",
+   "el": "p.",
+   "text": "“Jason helped us double our enrollment a",
+   "fs": 26.4,
+   "worst": 17.35,
+   "p95": 17.35,
+   "median": 17.35
+  },
+  {
+   "tag": "street .trust-spotlight 1280 still",
+   "el": "cite.",
+   "text": "NM\n              Noah McCracken, Excel M",
+   "fs": 15.2,
+   "worst": 4.02,
+   "p95": 4.02,
+   "median": 12.72
+  },
+  {
+   "tag": "street .trust-spotlight 1280 still",
+   "el": "blockquote.",
+   "text": "\"With Stradigi's systems, I run my chiro",
+   "fs": 17,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.22
+  },
+  {
+   "tag": "street .trust-spotlight 1280 still",
+   "el": "blockquote.",
+   "text": "\"Jason showed us how to track our jobs, ",
+   "fs": 17,
+   "worst": 17.22,
+   "p95": 17.22,
+   "median": 17.22
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "h2.",
+   "text": "Simple, flexible plans",
+   "fs": 48,
+   "worst": 16.84,
+   "p95": 16.84,
+   "median": 17.11
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "p.",
+   "text": "No long-term contracts. Adjust or cancel",
+   "fs": 19,
+   "worst": 12.43,
+   "p95": 12.44,
+   "median": 12.56
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "h3.",
+   "text": "Core",
+   "fs": 14,
+   "worst": 11.31,
+   "p95": 11.31,
+   "median": 11.31
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "p.amount",
+   "text": "$197$97 /mo",
+   "fs": 44,
+   "worst": 17.21,
+   "p95": 17.21,
+   "median": 17.21
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "p.desc",
+   "text": "CRM, contact management, unified messagi",
+   "fs": 17,
+   "worst": 12.62,
+   "p95": 12.62,
+   "median": 12.62
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "h3.",
+   "text": "Plus",
+   "fs": 14,
+   "worst": 11.31,
+   "p95": 11.31,
+   "median": 11.31
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "p.amount",
+   "text": "$394$297 /mo",
+   "fs": 44,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.21
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "p.desc",
+   "text": "Core, plus marketing, social media manag",
+   "fs": 17,
+   "worst": 12.61,
+   "p95": 12.61,
+   "median": 12.62
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "h3.",
+   "text": "Pro",
+   "fs": 14,
+   "worst": 11.31,
+   "p95": 11.31,
+   "median": 11.31
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "p.amount",
+   "text": "$528$397 /mo",
+   "fs": 44,
+   "worst": 17.21,
+   "p95": 17.21,
+   "median": 17.21
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "p.desc",
+   "text": "Plus, plus sites, funnels, websites, sto",
+   "fs": 17,
+   "worst": 12.62,
+   "p95": 12.62,
+   "median": 12.62
+  },
+  {
+   "tag": "street #pricing 1280 still",
+   "el": "p.section-note",
+   "text": "AI-Voice Agent and AI-Chat Agent add-ons",
+   "fs": 15.2,
+   "worst": 12.87,
+   "p95": 12.89,
+   "median": 12.97
+  },
+  {
+   "tag": "finale 1280 still",
+   "el": "p.station-kicker",
+   "text": "One window lit",
+   "fs": 13,
+   "worst": 11.41,
+   "p95": 11.48,
+   "median": 11.55
+  },
+  {
+   "tag": "finale 1280 still",
+   "el": "h2.",
+   "text": "One Standard. Six Systems. Unlimited Gro",
+   "fs": 67.52,
+   "worst": 14.33,
+   "p95": 14.95,
+   "median": 15.68
+  },
+  {
+   "tag": "finale 1280 still",
+   "el": "span.lit-name",
+   "text": "Smart Automation™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.22
+  },
+  {
+   "tag": "finale 1280 still",
+   "el": "span.lit-name",
+   "text": "Authority Builder™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.22
+  },
+  {
+   "tag": "finale 1280 still",
+   "el": "span.lit-name",
+   "text": "Business Engine™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.22
+  },
+  {
+   "tag": "finale 1280 still",
+   "el": "span.lit-name",
+   "text": "Financial Clarity System™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.24
+  },
+  {
+   "tag": "finale 1280 still",
+   "el": "span.lit-name",
+   "text": "Productivity Powerhouse™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.22,
+   "median": 17.24
+  },
+  {
+   "tag": "finale 1280 still",
+   "el": "span.lit-name",
+   "text": "Growth Mentorship™",
+   "fs": 14,
+   "worst": 17.2,
+   "p95": 17.2,
+   "median": 17.22
+  },
+  {
+   "tag": "finale 1280 still",
+   "el": "p.finale-lede",
+   "text": "Simplify, automate, and grow with confid",
+   "fs": 17,
+   "worst": 12.12,
+   "p95": 12.42,
+   "median": 13.03
+  }
+ ],
+ "consoleContrastRuns": {
+  "390-live": [],
+  "390-still": [],
+  "1280-live": [],
+  "1280-still": []
+ },
+ "contrastSummary": {
+  "measured": 225,
+  "worstBelow45": 2,
+  "min": 4.02,
+  "belowList": [
+   "street .trust-spotlight 1280 live | cite. | NM\n              Noah McCracken, Excel M | worst 4.02 p95 4.02 fs 15.2",
+   "street .trust-spotlight 1280 still | cite. | NM\n              Noah McCracken, Excel M | worst 4.02 p95 4.02 fs 15.2"
+  ]
+ },
+ "widths": {
+  "360": {
+   "ctaBottom": 709,
+   "vh": 780,
+   "railTop": 723,
+   "copyTop": 280,
+   "ctaInFirstScreen": true,
+   "overflowMax": 0,
+   "headerLostFrames": 0,
+   "railOverTextHits": 0,
+   "overSamples": [],
+   "errors": []
+  },
+  "390": {
+   "ctaBottom": 773,
+   "vh": 844,
+   "railTop": 787,
+   "copyTop": 371,
+   "ctaInFirstScreen": true,
+   "overflowMax": 0,
+   "headerLostFrames": 0,
+   "railOverTextHits": 0,
+   "overSamples": [],
+   "errors": []
+  },
+  "768": {
+   "ctaBottom": 953.328125,
+   "vh": 1024,
+   "railTop": 967,
+   "copyTop": 618,
+   "ctaInFirstScreen": true,
+   "overflowMax": 0,
+   "headerLostFrames": 0,
+   "railOverTextHits": 0,
+   "overSamples": [],
+   "errors": []
+  },
+  "1024": {
+   "ctaBottom": 715.25,
+   "vh": 768,
+   "railTop": 222,
+   "copyTop": 361,
+   "ctaInFirstScreen": true,
+   "overflowMax": 0,
+   "headerLostFrames": 0,
+   "railOverTextHits": 0,
+   "overSamples": [],
+   "errors": []
+  },
+  "1280": {
+   "ctaBottom": 745,
+   "vh": 800,
+   "railTop": 238,
+   "copyTop": 306,
+   "ctaInFirstScreen": true,
+   "overflowMax": 0,
+   "headerLostFrames": 0,
+   "railOverTextHits": 0,
+   "overSamples": [],
+   "errors": []
+  },
+  "1920": {
+   "ctaBottom": 1005.40625,
+   "vh": 1080,
+   "railTop": 378,
+   "copyTop": 544,
+   "ctaInFirstScreen": true,
+   "overflowMax": 0,
+   "headerLostFrames": 0,
+   "railOverTextHits": 0,
+   "overSamples": [],
+   "errors": []
+  }
+ },
+ "rail": {
+  "360": {
+   "lands": [
+    {
+     "id": "#smart-automation",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#authority-builder",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#business-engine",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#financial-clarity-system",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#productivity-powerhouse",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#growth-mentorship",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    }
+   ],
+   "skip": {
+    "finaleTitleVisible": true
+   },
+   "footerBottomAboveBar": true,
+   "barH": 57,
+   "targets": [
+    44,
+    44,
+    44,
+    44,
+    44,
+    44,
+    44
+   ]
+  },
+  "390": {
+   "lands": [
+    {
+     "id": "#smart-automation",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#authority-builder",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#business-engine",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#financial-clarity-system",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#productivity-powerhouse",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#growth-mentorship",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    }
+   ],
+   "skip": {
+    "finaleTitleVisible": true
+   },
+   "footerBottomAboveBar": true,
+   "barH": 57,
+   "targets": [
+    44,
+    44,
+    44,
+    44,
+    44,
+    44,
+    44
+   ]
+  },
+  "768": {
+   "lands": [
+    {
+     "id": "#smart-automation",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#authority-builder",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#business-engine",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#financial-clarity-system",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#productivity-powerhouse",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    },
+    {
+     "id": "#growth-mentorship",
+     "h2Clear": true,
+     "linkClear": true,
+     "current": "location"
+    }
+   ],
+   "skip": {
+    "finaleTitleVisible": true
+   },
+   "footerBottomAboveBar": true,
+   "barH": 57,
+   "targets": [
+    44,
+    44,
+    44,
+    44,
+    44,
+    44,
+    44
+   ]
+  }
+ },
+ "input": {
+  "390": {
+   "focusables": 44,
+   "reached": 44,
+   "railItems": 7,
+   "noRing": 0,
+   "noRingList": [],
+   "scroll": {
+    "steps": 40,
+    "stuck": 0,
+    "reachedBottom": true
+   },
+   "homeY": 61,
+   "homeCurve": [
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61
+   ],
+   "endY": [
+    14042,
+    14042
+   ],
+   "homeAfterEnd": 0,
+   "errors": []
+  },
+  "1280": {
+   "focusables": 50,
+   "reached": 50,
+   "railItems": 7,
+   "noRing": 0,
+   "noRingList": [],
+   "scroll": {
+    "steps": 27,
+    "stuck": 0,
+    "reachedBottom": true
+   },
+   "homeY": 0,
+   "homeCurve": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "endY": [
+    10661,
+    10661
+   ],
+   "homeAfterEnd": 0,
+   "errors": []
+  }
+ },
+ "fallback": {
+  "390-reduced": {
+   "links": 18,
+   "detailsOpen": 6,
+   "litOff": 0,
+   "world": "js no-world",
+   "errors": []
+  },
+  "390-nojs": {
+   "errors": []
+  },
+  "1280-reduced": {
+   "links": 18,
+   "detailsOpen": 6,
+   "litOff": 0,
+   "world": "js no-world",
+   "errors": []
+  },
+  "1280-nojs": {
+   "errors": []
+  },
+  "linksInMainSource": 18
+ }
+}

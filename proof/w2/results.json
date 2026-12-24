@@ -1,0 +1,251 @@
+[
+  {
+    "width": 390,
+    "opts": {
+      "throttle": 4
+    },
+    "threeBeforeScroll": 0,
+    "modeAfterBoot": "live/",
+    "scroll": {
+      "steps": 34,
+      "trapped": 0,
+      "reachedBottom": true,
+      "max": 6752
+    },
+    "keys": {
+      "home": 52,
+      "end": 6752,
+      "max": 6752
+    },
+    "flick": {
+      "stopY": 3549,
+      "yAfter": 3549,
+      "swingDegEvery250ms": [
+        1.63,
+        3.34,
+        2.47,
+        1.78,
+        1.29,
+        0.93,
+        0.96,
+        0.99,
+        0.69,
+        0.37,
+        0.39,
+        0.36,
+        0.39,
+        0.28,
+        0.15,
+        0.14
+      ]
+    },
+    "reversible": true,
+    "overflow": 0,
+    "marks": [
+      "world:three@927",
+      "world:first-frame@1043",
+      "world:mark@1123"
+    ],
+    "longTasks": [
+      "973:72"
+    ],
+    "debug": {
+      "mode": "live",
+      "reason": "",
+      "dpr": 1.5,
+      "frameP95": 18.3,
+      "frames": 1399,
+      "room": "greybox",
+      "cls": "world-live"
+    },
+    "webglContexts": 1,
+    "canvases": 1,
+    "longTaskMax": 72,
+    "longTaskTotal": 72,
+    "longTaskCount": 1,
+    "consoleErrors": []
+  },
+  {
+    "width": 1280,
+    "opts": {},
+    "threeBeforeScroll": 0,
+    "modeAfterBoot": "live/",
+    "scroll": {
+      "steps": 32,
+      "trapped": 0,
+      "reachedBottom": true,
+      "max": 6400
+    },
+    "keys": {
+      "home": 0,
+      "end": 6400,
+      "max": 6400
+    },
+    "flick": {
+      "stopY": 3600,
+      "yAfter": 3600,
+      "swingDegEvery250ms": [
+        1.64,
+        4.42,
+        3.21,
+        2.49,
+        1.67,
+        1.34,
+        1.33,
+        1.27,
+        0.97,
+        0.54,
+        0.53,
+        0.45,
+        0.5,
+        0.38,
+        0.2,
+        0.2
+      ]
+    },
+    "reversible": true,
+    "overflow": 0,
+    "marks": [
+      "world:three@902",
+      "world:first-frame@938",
+      "world:mark@974"
+    ],
+    "debug": {
+      "mode": "live",
+      "reason": "",
+      "dpr": 1.5,
+      "frameP95": 18.3,
+      "frames": 886,
+      "room": "greybox",
+      "cls": "world-live"
+    },
+    "webglContexts": 1,
+    "canvases": 1,
+    "longTaskMax": 0,
+    "longTaskTotal": 0,
+    "longTaskCount": 0,
+    "consoleErrors": []
+  },
+  {
+    "width": 390,
+    "opts": {
+      "slow": 60
+    },
+    "threeBeforeScroll": 0,
+    "modeAfterBoot": "live/",
+    "trail": [
+      "1.5:live",
+      "1:live",
+      "1:no-world"
+    ],
+    "marks": [
+      "world:three@918",
+      "world:first-frame@1040",
+      "world:mark@1240"
+    ],
+    "longTasks": [
+      "938:102",
+      "1048:61",
+      "1110:60",
+      "1177:60",
+      "1242:60",
+      "1306:60",
+      "1367:60",
+      "1428:60",
+      "1489:60",
+      "1549:60",
+      "1610:60",
+      "1670:60",
+      "1731:60",
+      "1791:60",
+      "1851:60",
+      "1912:60",
+      "1972:60",
+      "2032:60",
+      "2093:60",
+      "3010:60",
+      "3071:60",
+      "3131:60",
+      "3191:60",
+      "3252:60",
+      "3312:60",
+      "3372:60",
+      "3432:60",
+      "3493:60",
+      "3553:60",
+      "3613:60",
+      "3673:60",
+      "3733:60",
+      "3794:60",
+      "3854:60",
+      "3914:60",
+      "3975:60",
+      "4035:60",
+      "4095:60",
+      "4155:60",
+      "4216:60",
+      "4276:60",
+      "4336:60",
+      "4397:60",
+      "4457:60",
+      "4517:60",
+      "4578:62",
+      "4640:120",
+      "4760:120",
+      "4880:120",
+      "5001:120",
+      "5121:120",
+      "5242:120",
+      "5362:120",
+      "5482:120",
+      "5603:120",
+      "5723:120",
+      "5843:120",
+      "5964:120",
+      "6084:120",
+      "6205:121"
+    ],
+    "debug": {
+      "mode": "no-world",
+      "reason": "watchdog-slow",
+      "dpr": 1,
+      "frameP95": 118.2,
+      "frames": 72,
+      "room": "greybox",
+      "cls": "no-world"
+    },
+    "webglContexts": 1,
+    "canvases": 1,
+    "longTaskMax": 121,
+    "longTaskTotal": 4486,
+    "longTaskCount": 60,
+    "consoleErrors": []
+  },
+  {
+    "width": 1280,
+    "opts": {
+      "reduced": true
+    },
+    "threeBeforeScroll": 0,
+    "modeAfterBoot": "no-world/reduced-motion",
+    "trail": [
+      "0:no-world"
+    ],
+    "marks": [],
+    "debug": {
+      "mode": "no-world",
+      "reason": "reduced-motion",
+      "dpr": 0,
+      "frameP95": 0,
+      "frames": 0,
+      "room": "none",
+      "cls": "no-world"
+    },
+    "webglContexts": 0,
+    "canvases": 0,
+    "longTaskMax": 0,
+    "longTaskTotal": 0,
+    "longTaskCount": 0,
+    "consoleErrors": []
+  }
+]

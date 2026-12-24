@@ -1,0 +1,9599 @@
+[
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "vertical-up-slow",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-a-001"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "vertical-up-medium",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-a-002"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "vertical-up-flick",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-a-003"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "vertical-down-slow",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.6
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-a-004"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "vertical-down-medium",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.6
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-a-005"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "diagonal-10deg-up-slow",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-a-006"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "diagonal-30deg-up-slow",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-a-007"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "diagonal-45deg-up-slow",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-a-008"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "reversal-mid-pin",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "id": "F-a-009"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "axis-drift",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-drift",
+  "id": "F-a-010"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "start-control-vertical-up-medium",
+  "startSelectorOrPoint": "#journey .ss-copy[data-from='0'] .ss-title",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-a-011"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "start-container-vertical-up-medium",
+  "startSelectorOrPoint": "#journey .ss-pin",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-a-012"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "start-blank-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.5,
+   "fy": 0.97
+  },
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-a-013"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "start-edge-left-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.01,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-a-014"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "start-edge-right-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.99,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-a-015"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "tap",
+  "startSelectorOrPoint": "#journey .ss-pin",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "tap",
+  "id": "F-a-016"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "long-press-650ms",
+  "startSelectorOrPoint": "#journey .ss-pin",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "long-press",
+  "holdMs": 650,
+  "id": "F-a-017"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "landscape-vertical-up-medium",
+  "startSelectorOrPoint": "#journey .ss-pin",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "viewport": "landscape",
+  "id": "F-a-018"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "toolbar-collapsed-vs-open",
+  "startSelectorOrPoint": "#journey .ss-pin",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [],
+  "expect": "manual",
+  "engine": "manual",
+  "note": "needs Simulator or his phone: Safari toolbar state cannot be driven in Playwright",
+  "id": "F-a-019"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "low-power-mode",
+  "startSelectorOrPoint": "#journey .ss-pin",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0.2
+  },
+  "path": [],
+  "expect": "manual",
+  "engine": "manual",
+  "note": "needs Simulator or his phone: Low Power Mode cannot be set in Playwright",
+  "id": "F-a-020"
+ },
+ {
+  "feature": "F-a",
+  "starred": true,
+  "gesture": "enter-pin-flick-from-above",
+  "startSelectorOrPoint": "#journey .ss-pin",
+  "setup": {
+   "target": "#journey",
+   "travel": 1900,
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-a-021"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "vertical-up-slow",
+  "startSelectorOrPoint": "section.ss-xfade .ss-copy",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-b-022"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "vertical-up-medium",
+  "startSelectorOrPoint": "section.ss-xfade .ss-copy",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-b-023"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "vertical-up-flick",
+  "startSelectorOrPoint": "section.ss-xfade .ss-copy",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-b-024"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "vertical-down-slow",
+  "startSelectorOrPoint": "section.ss-xfade .ss-copy",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.5
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-b-025"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "vertical-down-medium",
+  "startSelectorOrPoint": "section.ss-xfade .ss-copy",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.5
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-b-026"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "diagonal-10deg-up-slow",
+  "startSelectorOrPoint": "section.ss-xfade .ss-copy",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-b-027"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "diagonal-30deg-up-slow",
+  "startSelectorOrPoint": "section.ss-xfade .ss-copy",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-b-028"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "diagonal-45deg-up-slow",
+  "startSelectorOrPoint": "section.ss-xfade .ss-copy",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-b-029"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "reversal-mid-pin",
+  "startSelectorOrPoint": "section.ss-xfade .ss-copy",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "id": "F-b-030"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "axis-drift",
+  "startSelectorOrPoint": "section.ss-xfade .ss-copy",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-drift",
+  "id": "F-b-031"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "start-control-vertical-up-medium",
+  "startSelectorOrPoint": "section.ss-xfade .ss-title",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-b-032"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "start-container-vertical-up-medium",
+  "startSelectorOrPoint": "section.ss-xfade .ss-pin",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-b-033"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "start-blank-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.5,
+   "fy": 0.97
+  },
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-b-034"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "start-edge-left-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.01,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-b-035"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "start-edge-right-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.99,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-b-036"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "tap",
+  "startSelectorOrPoint": "section.ss-xfade .ss-pin",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "tap",
+  "id": "F-b-037"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "long-press-650ms",
+  "startSelectorOrPoint": "section.ss-xfade .ss-pin",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "long-press",
+  "holdMs": 650,
+  "id": "F-b-038"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "landscape-vertical-up-medium",
+  "startSelectorOrPoint": "section.ss-xfade .ss-pin",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "viewport": "landscape",
+  "id": "F-b-039"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "toolbar-collapsed-vs-open",
+  "startSelectorOrPoint": "section.ss-xfade .ss-pin",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [],
+  "expect": "manual",
+  "engine": "manual",
+  "note": "needs Simulator or his phone: Safari toolbar state cannot be driven in Playwright",
+  "id": "F-b-040"
+ },
+ {
+  "feature": "F-b",
+  "starred": true,
+  "gesture": "low-power-mode",
+  "startSelectorOrPoint": "section.ss-xfade .ss-pin",
+  "setup": {
+   "target": "section.ss-xfade",
+   "travel": 620,
+   "frac": 0.1
+  },
+  "path": [],
+  "expect": "manual",
+  "engine": "manual",
+  "note": "needs Simulator or his phone: Low Power Mode cannot be set in Playwright",
+  "id": "F-b-041"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "vertical-up-slow",
+  "startSelectorOrPoint": ".band3d--plane",
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-c-042"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "vertical-up-medium",
+  "startSelectorOrPoint": ".band3d--plane",
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-c-043"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "vertical-up-flick",
+  "startSelectorOrPoint": ".band3d--plane",
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-c-044"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "vertical-down-medium",
+  "startSelectorOrPoint": ".band3d--plane",
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-c-045"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "diagonal-10deg-up-slow",
+  "startSelectorOrPoint": ".band3d--plane",
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-c-046"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "diagonal-30deg-up-slow",
+  "startSelectorOrPoint": ".band3d--plane",
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-c-047"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "diagonal-45deg-up-slow",
+  "startSelectorOrPoint": ".band3d--plane",
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-c-048"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "reversal",
+  "startSelectorOrPoint": ".band3d--plane",
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "id": "F-c-049"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "start-edge-left-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.01,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-c-050"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "tap",
+  "startSelectorOrPoint": ".band3d--plane",
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "tap",
+  "id": "F-c-051"
+ },
+ {
+  "feature": "F-c",
+  "starred": false,
+  "gesture": "long-press-650ms",
+  "startSelectorOrPoint": ".band3d--plane",
+  "setup": {
+   "target": ".band3d--plane",
+   "frac": 0,
+   "offsetVh": -0.6
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "long-press",
+  "holdMs": 650,
+  "id": "F-c-052"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "vertical-up-slow",
+  "startSelectorOrPoint": ".band3d--crane .crane-copy",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-d-053"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "vertical-up-medium",
+  "startSelectorOrPoint": ".band3d--crane .crane-copy",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-d-054"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "vertical-up-flick",
+  "startSelectorOrPoint": ".band3d--crane .crane-copy",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-d-055"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "vertical-down-slow",
+  "startSelectorOrPoint": ".band3d--crane .crane-copy",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.6
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-d-056"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "vertical-down-medium",
+  "startSelectorOrPoint": ".band3d--crane .crane-copy",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.6
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-d-057"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "diagonal-10deg-up-slow",
+  "startSelectorOrPoint": ".band3d--crane .crane-copy",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-d-058"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "diagonal-30deg-up-slow",
+  "startSelectorOrPoint": ".band3d--crane .crane-copy",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-d-059"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "diagonal-45deg-up-slow",
+  "startSelectorOrPoint": ".band3d--crane .crane-copy",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-d-060"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "reversal-mid-pin",
+  "startSelectorOrPoint": ".band3d--crane .crane-copy",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "id": "F-d-061"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "axis-drift",
+  "startSelectorOrPoint": ".band3d--crane .crane-copy",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 12.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 30.0,
+    "dy": 0.0,
+    "dtMs": 75
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-drift",
+  "id": "F-d-062"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "start-control-vertical-up-medium",
+  "startSelectorOrPoint": ".band3d--crane .crane-systems li:nth-child(2)",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-d-063"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "start-container-vertical-up-medium",
+  "startSelectorOrPoint": ".band3d--crane .band3d-pin",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-d-064"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "start-blank-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.5,
+   "fy": 0.97
+  },
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-d-065"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "start-edge-left-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.01,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-d-066"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "start-edge-right-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.99,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-d-067"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "tap-relay-chip",
+  "startSelectorOrPoint": ".band3d--crane .relay-chip",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.9
+  },
+  "path": [],
+  "expect": "static-or-nav",
+  "contact": "tap",
+  "note": "chip is a link; navigation to systems/index.html is a pass",
+  "id": "F-d-068"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "tap",
+  "startSelectorOrPoint": ".band3d--crane .band3d-pin",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "tap",
+  "id": "F-d-069"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "long-press-650ms",
+  "startSelectorOrPoint": ".band3d--crane .band3d-pin",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "long-press",
+  "holdMs": 650,
+  "id": "F-d-070"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "landscape-vertical-up-medium",
+  "startSelectorOrPoint": ".band3d--crane .band3d-pin",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "viewport": "landscape",
+  "id": "F-d-071"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "toolbar-collapsed-vs-open",
+  "startSelectorOrPoint": ".band3d--crane .band3d-pin",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [],
+  "expect": "manual",
+  "engine": "manual",
+  "note": "needs Simulator or his phone: Safari toolbar state cannot be driven in Playwright",
+  "id": "F-d-072"
+ },
+ {
+  "feature": "F-d",
+  "starred": true,
+  "gesture": "low-power-mode",
+  "startSelectorOrPoint": ".band3d--crane .band3d-pin",
+  "setup": {
+   "target": ".band3d--crane",
+   "travel": "1.5vh",
+   "frac": 0.2
+  },
+  "path": [],
+  "expect": "manual",
+  "engine": "manual",
+  "note": "needs Simulator or his phone: Low Power Mode cannot be set in Playwright",
+  "id": "F-d-073"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "who-we-help-vertical-up-slow",
+  "startSelectorOrPoint": ".vertical-card:nth-child(2)",
+  "setup": {
+   "target": ".vertical-grid",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-e-074"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "who-we-help-vertical-up-medium",
+  "startSelectorOrPoint": ".vertical-card:nth-child(2)",
+  "setup": {
+   "target": ".vertical-grid",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-e-075"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "who-we-help-vertical-up-flick",
+  "startSelectorOrPoint": ".vertical-card:nth-child(2)",
+  "setup": {
+   "target": ".vertical-grid",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-e-076"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "who-we-help-reversal",
+  "startSelectorOrPoint": ".vertical-card:nth-child(2)",
+  "setup": {
+   "target": ".vertical-grid",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "id": "F-e-077"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "who-we-help-diagonal-30deg-up-slow",
+  "startSelectorOrPoint": ".vertical-card:nth-child(2)",
+  "setup": {
+   "target": ".vertical-grid",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-e-078"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "steps-vertical-up-slow",
+  "startSelectorOrPoint": ".steps",
+  "setup": {
+   "target": ".steps",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-e-079"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "steps-vertical-up-medium",
+  "startSelectorOrPoint": ".steps",
+  "setup": {
+   "target": ".steps",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-e-080"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "steps-vertical-up-flick",
+  "startSelectorOrPoint": ".steps",
+  "setup": {
+   "target": ".steps",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-e-081"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "steps-reversal",
+  "startSelectorOrPoint": ".steps",
+  "setup": {
+   "target": ".steps",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "id": "F-e-082"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "steps-diagonal-30deg-up-slow",
+  "startSelectorOrPoint": ".steps",
+  "setup": {
+   "target": ".steps",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-e-083"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "bento-vertical-up-slow",
+  "startSelectorOrPoint": ".bento",
+  "setup": {
+   "target": ".bento",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-e-084"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "bento-vertical-up-medium",
+  "startSelectorOrPoint": ".bento",
+  "setup": {
+   "target": ".bento",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-e-085"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "bento-vertical-up-flick",
+  "startSelectorOrPoint": ".bento",
+  "setup": {
+   "target": ".bento",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-e-086"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "bento-reversal",
+  "startSelectorOrPoint": ".bento",
+  "setup": {
+   "target": ".bento",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "id": "F-e-087"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "bento-diagonal-30deg-up-slow",
+  "startSelectorOrPoint": ".bento",
+  "setup": {
+   "target": ".bento",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-e-088"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "operator-vertical-up-slow",
+  "startSelectorOrPoint": ".operator-photo",
+  "setup": {
+   "target": ".operator-band",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-e-089"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "operator-vertical-up-medium",
+  "startSelectorOrPoint": ".operator-photo",
+  "setup": {
+   "target": ".operator-band",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-e-090"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "operator-vertical-up-flick",
+  "startSelectorOrPoint": ".operator-photo",
+  "setup": {
+   "target": ".operator-band",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-e-091"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "operator-reversal",
+  "startSelectorOrPoint": ".operator-photo",
+  "setup": {
+   "target": ".operator-band",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "id": "F-e-092"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "operator-diagonal-30deg-up-slow",
+  "startSelectorOrPoint": ".operator-photo",
+  "setup": {
+   "target": ".operator-band",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-e-093"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "contact-panels-vertical-up-slow",
+  "startSelectorOrPoint": ".split-cta",
+  "setup": {
+   "target": ".split-cta",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-e-094"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "contact-panels-vertical-up-medium",
+  "startSelectorOrPoint": ".split-cta",
+  "setup": {
+   "target": ".split-cta",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-e-095"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "contact-panels-vertical-up-flick",
+  "startSelectorOrPoint": ".split-cta",
+  "setup": {
+   "target": ".split-cta",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-e-096"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "contact-panels-reversal",
+  "startSelectorOrPoint": ".split-cta",
+  "setup": {
+   "target": ".split-cta",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "id": "F-e-097"
+ },
+ {
+  "feature": "F-e",
+  "starred": false,
+  "gesture": "contact-panels-diagonal-30deg-up-slow",
+  "startSelectorOrPoint": ".split-cta",
+  "setup": {
+   "target": ".split-cta",
+   "frac": 0,
+   "offsetVh": -0.7
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-e-098"
+ },
+ {
+  "feature": "F-f",
+  "starred": false,
+  "gesture": "vertical-up-slow-into-prices",
+  "startSelectorOrPoint": ".price-card",
+  "setup": {
+   "target": "#pricing",
+   "frac": 0,
+   "offsetVh": -0.8
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "check": "odometers-read-97-297-397",
+  "id": "F-f-099"
+ },
+ {
+  "feature": "F-f",
+  "starred": false,
+  "gesture": "vertical-up-medium-into-prices",
+  "startSelectorOrPoint": ".price-card",
+  "setup": {
+   "target": "#pricing",
+   "frac": 0,
+   "offsetVh": -0.8
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "check": "odometers-read-97-297-397",
+  "id": "F-f-100"
+ },
+ {
+  "feature": "F-f",
+  "starred": false,
+  "gesture": "vertical-up-flick-into-prices",
+  "startSelectorOrPoint": ".price-card",
+  "setup": {
+   "target": "#pricing",
+   "frac": 0,
+   "offsetVh": -0.8
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "check": "odometers-read-97-297-397",
+  "id": "F-f-101"
+ },
+ {
+  "feature": "F-f",
+  "starred": false,
+  "gesture": "reversal-over-prices",
+  "startSelectorOrPoint": ".price-card",
+  "setup": {
+   "target": "#pricing",
+   "frac": 0,
+   "offsetVh": -0.8
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "check": "odometers-read-97-297-397",
+  "id": "F-f-102"
+ },
+ {
+  "feature": "F-f",
+  "starred": false,
+  "gesture": "tap",
+  "startSelectorOrPoint": ".price-card",
+  "setup": {
+   "target": "#pricing",
+   "frac": 0,
+   "offsetVh": -0.2
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "tap",
+  "id": "F-f-103"
+ },
+ {
+  "feature": "F-f",
+  "starred": false,
+  "gesture": "long-press-650ms",
+  "startSelectorOrPoint": ".price-card",
+  "setup": {
+   "target": "#pricing",
+   "frac": 0,
+   "offsetVh": -0.2
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "long-press",
+  "holdMs": 650,
+  "id": "F-f-104"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "horizontal-right-slow",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "mark-spin-x",
+  "id": "F-g-105"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "horizontal-left-slow",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -16.67,
+    "dy": 0.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "mark-spin-x",
+  "id": "F-g-106"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "vertical-up-slow",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-g-107"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "horizontal-right-medium",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "mark-spin-x",
+  "id": "F-g-108"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "horizontal-left-medium",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": -25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "mark-spin-x",
+  "id": "F-g-109"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "vertical-up-medium",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-g-110"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "horizontal-right-flick",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 50.0,
+    "dy": 0.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 50.0,
+    "dy": 0.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 50.0,
+    "dy": 0.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 50.0,
+    "dy": 0.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "mark-spin-x",
+  "id": "F-g-111"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "horizontal-left-flick",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": -50.0,
+    "dy": 0.0,
+    "dtMs": 22
+   },
+   {
+    "dx": -50.0,
+    "dy": 0.0,
+    "dtMs": 22
+   },
+   {
+    "dx": -50.0,
+    "dy": 0.0,
+    "dtMs": 22
+   },
+   {
+    "dx": -50.0,
+    "dy": 0.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "mark-spin-x",
+  "id": "F-g-112"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "vertical-up-flick",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -75.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "follow-flick",
+  "id": "F-g-113"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "vertical-down-medium",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": 0.3
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-g-114"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "diagonal-10deg-up-slow",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-g-115"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "diagonal-30deg-up-slow",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-g-116"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "diagonal-45deg-up-slow",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-g-117"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "reversal",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 88
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 23.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -20.0,
+    "dtMs": 80
+   }
+  ],
+  "expect": "follow-reversal",
+  "id": "F-g-118"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "axis-drift-horizontal-to-vertical",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 20.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 20.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 20.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 20.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 20.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 20.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-drift",
+  "id": "F-g-119"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "axis-drift-vertical-to-horizontal",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -24.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-drift",
+  "id": "F-g-120"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "start-container-vertical-up-medium",
+  "startSelectorOrPoint": ".mark3d-stage",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-g-121"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "start-container-horizontal-right-medium",
+  "startSelectorOrPoint": ".mark3d-stage",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "mark-or-static",
+  "id": "F-g-122"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "start-blank-vertical-up-medium",
+  "startSelectorOrPoint": ".mark3d-copy",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-g-123"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "start-blank-horizontal-right-medium",
+  "startSelectorOrPoint": ".mark3d-copy",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "mark-or-static",
+  "id": "F-g-124"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "start-edge-left-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.01,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-g-125"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "start-edge-left-horizontal-right-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.01,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow-static-x",
+  "id": "F-g-126"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "start-edge-right-vertical-up-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.99,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-g-127"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "start-edge-right-horizontal-right-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.99,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 25.0,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow-static-x",
+  "id": "F-g-128"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "tap",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "tap",
+  "id": "F-g-129"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "long-press-650ms",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "long-press",
+  "holdMs": 650,
+  "id": "F-g-130"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "landscape-vertical-up-medium",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "viewport": "landscape",
+  "id": "F-g-131"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "toolbar-collapsed-vs-open",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [],
+  "expect": "manual",
+  "engine": "manual",
+  "note": "needs Simulator or his phone: Safari toolbar state cannot be driven in Playwright",
+  "id": "F-g-132"
+ },
+ {
+  "feature": "F-g",
+  "starred": true,
+  "gesture": "low-power-mode",
+  "startSelectorOrPoint": "#mark3d",
+  "setup": {
+   "target": ".mark3d-band",
+   "frac": 0,
+   "offsetVh": -0.1
+  },
+  "path": [],
+  "expect": "manual",
+  "engine": "manual",
+  "note": "needs Simulator or his phone: Low Power Mode cannot be set in Playwright",
+  "id": "F-g-133"
+ },
+ {
+  "feature": "F-h",
+  "starred": false,
+  "gesture": "tap-toggle",
+  "startSelectorOrPoint": ".nav-toggle",
+  "setup": {
+   "target": "body",
+   "frac": 0,
+   "offsetVh": 0
+  },
+  "path": [],
+  "expect": "toggle",
+  "contact": "tap",
+  "id": "F-h-134"
+ },
+ {
+  "feature": "F-h",
+  "starred": false,
+  "gesture": "long-press-toggle",
+  "startSelectorOrPoint": ".nav-toggle",
+  "setup": {
+   "target": "body",
+   "frac": 0,
+   "offsetVh": 0
+  },
+  "path": [],
+  "expect": "toggle-or-static",
+  "contact": "long-press",
+  "holdMs": 650,
+  "id": "F-h-135"
+ },
+ {
+  "feature": "F-h",
+  "starred": false,
+  "gesture": "vertical-up-medium-with-menu-open",
+  "startSelectorOrPoint": "#mobile-menu",
+  "setup": {
+   "target": "body",
+   "frac": 0,
+   "offsetVh": 0
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "pre": "open-menu",
+  "id": "F-h-136"
+ },
+ {
+  "feature": "F-h",
+  "starred": false,
+  "gesture": "vertical-up-slow-on-header",
+  "startSelectorOrPoint": ".site-header",
+  "setup": {
+   "target": "body",
+   "frac": 0,
+   "offsetVh": 0
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "id": "F-h-137"
+ },
+ {
+  "feature": "F-h",
+  "starred": false,
+  "gesture": "sequence-tap-small-scroll-big-scroll-tap",
+  "startSelectorOrPoint": ".nav-toggle",
+  "setup": {
+   "target": "body",
+   "frac": 0,
+   "offsetVh": 0
+  },
+  "path": [],
+  "expect": "sequence-ok",
+  "steps": [
+   {
+    "op": "tap",
+    "target": ".nav-toggle"
+   },
+   {
+    "op": "drag",
+    "path": [
+     {
+      "dx": 0.0,
+      "dy": -20.0,
+      "dtMs": 50
+     },
+     {
+      "dx": 0.0,
+      "dy": -20.0,
+      "dtMs": 50
+     },
+     {
+      "dx": 0.0,
+      "dy": -20.0,
+      "dtMs": 50
+     },
+     {
+      "dx": 0.0,
+      "dy": -20.0,
+      "dtMs": 50
+     },
+     {
+      "dx": 0.0,
+      "dy": -20.0,
+      "dtMs": 50
+     },
+     {
+      "dx": 0.0,
+      "dy": -20.0,
+      "dtMs": 50
+     }
+    ]
+   },
+   {
+    "op": "drag",
+    "path": [
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     },
+     {
+      "dx": 0.0,
+      "dy": -37.5,
+      "dtMs": 40
+     }
+    ]
+   },
+   {
+    "op": "tap",
+    "target": ".nav-toggle"
+   }
+  ],
+  "note": "F20. Home-page nav links leave the page, so the toggle stands in for the nav link; tap a menu link in the Simulator walk.",
+  "id": "F-h-138"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "horizontal-left-slow",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   },
+   {
+    "dx": -18.33,
+    "dy": 0.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "row-x",
+  "id": "F-i-139"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "horizontal-left-medium",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "row-x",
+  "id": "F-i-140"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "horizontal-left-flick",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": -55.0,
+    "dy": 0.0,
+    "dtMs": 22
+   },
+   {
+    "dx": -55.0,
+    "dy": 0.0,
+    "dtMs": 22
+   },
+   {
+    "dx": -55.0,
+    "dy": 0.0,
+    "dtMs": 22
+   },
+   {
+    "dx": -55.0,
+    "dy": 0.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "row-x",
+  "id": "F-i-141"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "horizontal-right-medium-after-left",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:last-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": 27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "row-x",
+  "pre": "row-scroll-end",
+  "id": "F-i-142"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "vertical-up-slow-start-on-card",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "row-still-page-follows",
+  "id": "F-i-143"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "vertical-up-medium-start-on-card",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "row-still-page-follows",
+  "id": "F-i-144"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "diagonal-10deg-up-slow",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 4.41,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-i-145"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "diagonal-30deg-up-slow",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 14.43,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-i-146"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "diagonal-45deg-up-slow",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 25.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-diagonal",
+  "id": "F-i-147"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "axis-drift",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": -20.0,
+    "dy": 0.0,
+    "dtMs": 80
+   },
+   {
+    "dx": -20.0,
+    "dy": 0.0,
+    "dtMs": 80
+   },
+   {
+    "dx": -20.0,
+    "dy": 0.0,
+    "dtMs": 80
+   },
+   {
+    "dx": -20.0,
+    "dy": 0.0,
+    "dtMs": 80
+   },
+   {
+    "dx": -20.0,
+    "dy": 0.0,
+    "dtMs": 80
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -33.33,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow-drift",
+  "id": "F-i-148"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "start-container-horizontal-left-medium",
+  "startSelectorOrPoint": ".testimonial-row",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "row-x-or-static",
+  "id": "F-i-149"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "start-blank-horizontal-left-medium",
+  "startSelectorOrPoint": ".spotlight-pair",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "row-x-or-static",
+  "id": "F-i-150"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "start-edge-left-horizontal-left-medium",
+  "startSelectorOrPoint": {
+   "fx": 0.01,
+   "fy": 0.5
+  },
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "row-x-or-static",
+  "id": "F-i-151"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "start-peeking-card-horizontal-left-medium",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:nth-child(2)",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   },
+   {
+    "dx": -27.5,
+    "dy": 0.0,
+    "dtMs": 40
+   }
+  ],
+  "expect": "row-x",
+  "id": "F-i-152"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "tap",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "tap",
+  "id": "F-i-153"
+ },
+ {
+  "feature": "F-i",
+  "starred": false,
+  "gesture": "long-press-650ms",
+  "startSelectorOrPoint": ".testimonial-row .quote-card:first-child",
+  "setup": {
+   "target": ".testimonial-row",
+   "frac": 0,
+   "offsetVh": -0.5
+  },
+  "path": [],
+  "expect": "static",
+  "contact": "long-press",
+  "holdMs": 650,
+  "id": "F-i-154"
+ },
+ {
+  "feature": "F-j",
+  "starred": false,
+  "gesture": "tap-first-field",
+  "startSelectorOrPoint": "form input, form textarea",
+  "setup": {
+   "target": "form",
+   "frac": 0,
+   "offsetVh": -0.3
+  },
+  "path": [],
+  "expect": "focus",
+  "page": "contact.html",
+  "contact": "tap",
+  "note": "keyboard itself only shows in Simulator/phone; this row proves the tap lands and nothing jumps",
+  "id": "F-j-155"
+ },
+ {
+  "feature": "F-j",
+  "starred": false,
+  "gesture": "vertical-up-slow-with-field-focused",
+  "startSelectorOrPoint": "form",
+  "setup": {
+   "target": "form",
+   "frac": 0,
+   "offsetVh": -0.3
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -25.0,
+    "dtMs": 83
+   }
+  ],
+  "expect": "follow",
+  "page": "contact.html",
+  "pre": "focus-first-field",
+  "id": "F-j-156"
+ },
+ {
+  "feature": "F-j",
+  "starred": false,
+  "gesture": "vertical-down-medium-with-field-focused",
+  "startSelectorOrPoint": "form",
+  "setup": {
+   "target": "form",
+   "frac": 0,
+   "offsetVh": -0.3
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "page": "contact.html",
+  "pre": "focus-first-field",
+  "id": "F-j-157"
+ },
+ {
+  "feature": "F-j",
+  "starred": false,
+  "gesture": "keyboard-open",
+  "startSelectorOrPoint": "form",
+  "setup": {
+   "target": "form",
+   "frac": 0,
+   "offsetVh": -0.3
+  },
+  "path": [],
+  "expect": "manual",
+  "page": "contact.html",
+  "engine": "manual",
+  "note": "needs Simulator or his phone",
+  "id": "F-j-158"
+ },
+ {
+  "feature": "F-k",
+  "starred": false,
+  "gesture": "top-pull-down-medium",
+  "startSelectorOrPoint": "body",
+  "setup": {
+   "scrollY": 0
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 32.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "bounds",
+  "id": "F-k-159"
+ },
+ {
+  "feature": "F-k",
+  "starred": false,
+  "gesture": "top-pull-down-slow",
+  "startSelectorOrPoint": "body",
+  "setup": {
+   "scrollY": 0
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": 21.67,
+    "dtMs": 83
+   }
+  ],
+  "expect": "bounds",
+  "id": "F-k-160"
+ },
+ {
+  "feature": "F-k",
+  "starred": false,
+  "gesture": "top-flick-down",
+  "startSelectorOrPoint": "body",
+  "setup": {
+   "scrollY": 0
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 65.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": 65.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": 65.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": 65.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "bounds",
+  "id": "F-k-161"
+ },
+ {
+  "feature": "F-k",
+  "starred": false,
+  "gesture": "bottom-pull-up-medium",
+  "startSelectorOrPoint": "body",
+  "setup": {
+   "scrollY": "max"
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -32.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "bounds",
+  "id": "F-k-162"
+ },
+ {
+  "feature": "F-k",
+  "starred": false,
+  "gesture": "bottom-pull-up-slow",
+  "startSelectorOrPoint": "body",
+  "setup": {
+   "scrollY": "max"
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   },
+   {
+    "dx": 0.0,
+    "dy": -21.67,
+    "dtMs": 83
+   }
+  ],
+  "expect": "bounds",
+  "id": "F-k-163"
+ },
+ {
+  "feature": "F-k",
+  "starred": false,
+  "gesture": "bottom-flick-up",
+  "startSelectorOrPoint": "body",
+  "setup": {
+   "scrollY": "max"
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": -65.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -65.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -65.0,
+    "dtMs": 22
+   },
+   {
+    "dx": 0.0,
+    "dy": -65.0,
+    "dtMs": 22
+   }
+  ],
+  "expect": "bounds",
+  "id": "F-k-164"
+ },
+ {
+  "feature": "F-k",
+  "starred": false,
+  "gesture": "top-then-immediate-scroll-down",
+  "startSelectorOrPoint": "body",
+  "setup": {
+   "scrollY": 0
+  },
+  "path": [
+   {
+    "dx": 0.0,
+    "dy": 52.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 52.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 52.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 52.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": 52.0,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   },
+   {
+    "dx": 0.0,
+    "dy": -37.5,
+    "dtMs": 40
+   }
+  ],
+  "expect": "follow",
+  "id": "F-k-165"
+ }
+]

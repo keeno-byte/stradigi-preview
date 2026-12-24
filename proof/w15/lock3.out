@@ -1,0 +1,3 @@
+timed out; held by 2ndprime
+fallback: do light work now (orch.sh next <window>), then retry; your queue place is kept while you poll at least every 90s
+lock acquired by stradigi

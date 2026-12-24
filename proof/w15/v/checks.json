@@ -1,0 +1,165 @@
+{
+ "cls": {
+  "390": {
+   "total": 0,
+   "shifts": [],
+   "height": 16158
+  },
+  "1280": {
+   "total": 0.0355,
+   "shifts": [
+    {
+     "v": 0.0353,
+     "t": 1124,
+     "src": [
+      "container glass-copy",
+      "::before"
+     ]
+    },
+    {
+     "v": 0.0002,
+     "t": 1198,
+     "src": [
+      "nav-links",
+      "btn btn-primary nav-cta",
+      "btn btn-secondary"
+     ]
+    }
+   ],
+   "height": 12853
+  }
+ },
+ "perf390x4": {
+  "drawP95": 0.6,
+  "frameP95": 18.4,
+  "frames": 467,
+  "longTasks": 0,
+  "longestTask": 0,
+  "heapMB": 16.8,
+  "swipes": 17,
+  "stuckSwipes": 0,
+  "cachedMax": 60,
+  "errors": []
+ },
+ "keys": {
+  "390": {
+   "space": 680,
+   "wheel": 400,
+   "endAtBottom": true,
+   "homeY": 0,
+   "tabBad": [
+    {
+     "t": "See the six systems",
+     "vis": false,
+     "o": 1,
+     "ring": true,
+     "h": 44,
+     "w": 186
+    }
+   ],
+   "tabBadN": 1,
+   "errors": []
+  },
+  "1280": {
+   "space": 692,
+   "wheel": 400,
+   "endAtBottom": true,
+   "homeY": 0,
+   "rail": [
+    {
+     "o": "1",
+     "f": 37
+    },
+    {
+     "o": "1",
+     "f": 95
+    },
+    {
+     "o": "1",
+     "f": 153
+    },
+    {
+     "o": "1",
+     "f": 211
+    },
+    {
+     "o": "1",
+     "f": 269
+    },
+    {
+     "o": "1",
+     "f": 327
+    }
+   ],
+   "tabBad": [
+    {
+     "t": "See the six systems",
+     "vis": false,
+     "o": 1,
+     "ring": true,
+     "h": 44,
+     "w": 186
+    }
+   ],
+   "tabBadN": 1,
+   "errors": []
+  }
+ },
+ "layout": {
+  "360": {
+   "overflow": 0,
+   "smallTargets": [],
+   "errors": []
+  },
+  "390": {
+   "overflow": 0,
+   "smallTargets": [],
+   "errors": []
+  },
+  "768": {
+   "overflow": 0,
+   "smallTargets": [],
+   "errors": []
+  },
+  "1280": {
+   "overflow": 0,
+   "smallTargets": [],
+   "errors": []
+  },
+  "1920": {
+   "overflow": 0,
+   "smallTargets": [],
+   "errors": []
+  }
+ },
+ "rm": {
+  "words": 898,
+  "links": 38,
+  "stations": [
+   1023,
+   1012,
+   987,
+   1068,
+   985,
+   1017
+  ],
+  "stillShown": 6,
+  "stage": "none",
+  "errors": []
+ },
+ "nojs": {
+  "words": 898,
+  "links": 38,
+  "stations": [
+   1023,
+   1012,
+   987,
+   1068,
+   985,
+   1017
+  ],
+  "stillShown": 6,
+  "stage": "none",
+  "errors": []
+ }
+}

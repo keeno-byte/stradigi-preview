@@ -1,0 +1,399 @@
+{
+ "url": "http://127.0.0.1:8876/index.html",
+ "shots": [
+  {
+   "width": 1280,
+   "f": "0",
+   "file": "idx-w1280-0.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 0,
+    "authority-builder": 0,
+    "business-engine": 0,
+    "financial-clarity": 0,
+    "productivity-powerhouse": 0,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    -0.2,
+    1.45,
+    4.6,
+    -0.4,
+    1.5,
+    -3
+   ]
+  },
+  {
+   "width": 1280,
+   "f": "s1",
+   "file": "idx-w1280-s1.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 0,
+    "business-engine": 0,
+    "financial-clarity": 0,
+    "productivity-powerhouse": 0,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    1.565,
+    1.608,
+    -1.844,
+    0.715,
+    1.078,
+    -3.194
+   ]
+  },
+  {
+   "width": 1280,
+   "f": "s2",
+   "file": "idx-w1280-s2.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 1,
+    "business-engine": 0,
+    "financial-clarity": 0,
+    "productivity-powerhouse": 0,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    -1.55,
+    2.55,
+    -0.29,
+    -1.95,
+    2.45,
+    -1.14
+   ]
+  },
+  {
+   "width": 1280,
+   "f": "s4",
+   "file": "idx-w1280-s4.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 1,
+    "business-engine": 1,
+    "financial-clarity": 1,
+    "productivity-powerhouse": 0,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    0.2,
+    1.776,
+    -2.05,
+    -0.35,
+    1.026,
+    -3.2
+   ]
+  },
+  {
+   "width": 1280,
+   "f": "s6",
+   "file": "idx-w1280-s6.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 1,
+    "business-engine": 1,
+    "financial-clarity": 1,
+    "productivity-powerhouse": 1,
+    "growth-mentorship": 1
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    0.3,
+    1.52,
+    -0.05,
+    1.2,
+    0.67,
+    -1.6
+   ]
+  },
+  {
+   "width": 1280,
+   "f": "s3",
+   "file": "idx-w1280-s3.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 1,
+    "business-engine": 1,
+    "financial-clarity": 0,
+    "productivity-powerhouse": 0,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    -0.9,
+    1.65,
+    -1.75,
+    -3,
+    1.55,
+    -2.3
+   ]
+  },
+  {
+   "width": 1280,
+   "f": "s5",
+   "file": "idx-w1280-s5.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 1,
+    "business-engine": 1,
+    "financial-clarity": 1,
+    "productivity-powerhouse": 1,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    0.959,
+    1.88,
+    -2.596,
+    2.909,
+    2.08,
+    -3.246
+   ]
+  },
+  {
+   "width": 390,
+   "f": "0",
+   "file": "idx-w390-0.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 0,
+    "authority-builder": 0,
+    "business-engine": 0,
+    "financial-clarity": 0,
+    "productivity-powerhouse": 0,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    0,
+    1.5,
+    3.6,
+    -0.4,
+    1.5,
+    -3
+   ]
+  },
+  {
+   "width": 390,
+   "f": "s1",
+   "file": "idx-w390-s1.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 0,
+    "business-engine": 0,
+    "financial-clarity": 0,
+    "productivity-powerhouse": 0,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    1.315,
+    1.558,
+    -2.144,
+    0.715,
+    1.078,
+    -3.194
+   ]
+  },
+  {
+   "width": 390,
+   "f": "s2",
+   "file": "idx-w390-s2.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 1,
+    "business-engine": 0,
+    "financial-clarity": 0,
+    "productivity-powerhouse": 0,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    -1.95,
+    2.45,
+    0.76,
+    -1.95,
+    2.45,
+    -1.14
+   ]
+  },
+  {
+   "width": 390,
+   "f": "s4",
+   "file": "idx-w390-s4.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 1,
+    "business-engine": 1,
+    "financial-clarity": 1,
+    "productivity-powerhouse": 0,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    0.2,
+    1.776,
+    -2.05,
+    -0.35,
+    1.026,
+    -3.2
+   ]
+  },
+  {
+   "width": 390,
+   "f": "s6",
+   "file": "idx-w390-s6.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 1,
+    "business-engine": 1,
+    "financial-clarity": 1,
+    "productivity-powerhouse": 1,
+    "growth-mentorship": 1
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    0.5,
+    1.42,
+    -0.35,
+    1.2,
+    0.67,
+    -1.6
+   ]
+  },
+  {
+   "width": 390,
+   "f": "s3",
+   "file": "idx-w390-s3.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 1,
+    "business-engine": 1,
+    "financial-clarity": 0,
+    "productivity-powerhouse": 0,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    -1.25,
+    1.65,
+    -1.9,
+    -3,
+    1.55,
+    -2.3
+   ]
+  },
+  {
+   "width": 390,
+   "f": "s5",
+   "file": "idx-w390-s5.png",
+   "mode": "live",
+   "reason": "",
+   "room": "glb",
+   "fade": 1,
+   "clip": 0,
+   "on": {
+    "smart-automation": 1,
+    "authority-builder": 1,
+    "business-engine": 1,
+    "financial-clarity": 1,
+    "productivity-powerhouse": 1,
+    "growth-mentorship": 0
+   },
+   "tex": 4561888,
+   "lm": "none",
+   "cam": [
+    1.309,
+    1.93,
+    -2.746,
+    2.909,
+    2.08,
+    -3.246
+   ]
+  }
+ ],
+ "logs1280": [],
+ "logs390": []
+}

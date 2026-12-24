@@ -1,0 +1,3441 @@
+{
+ "tag": "w14",
+ "rest": {
+  "390": {
+   "last": 420,
+   "positions": 48,
+   "oneFrame": 48,
+   "settled": 48,
+   "drawnWithin1OfGoal": 48,
+   "bad": 0,
+   "errors": [],
+   "samples": [
+    {
+     "r": 0.0707,
+     "drawn": [
+      42
+     ],
+     "goal": 42,
+     "cur": 42,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-00-f42.jpg"
+    },
+    {
+     "r": 0.9381,
+     "drawn": [
+      349
+     ],
+     "goal": 349,
+     "cur": 349,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0302,
+     "drawn": [
+      33
+     ],
+     "goal": 33,
+     "cur": 33,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5672,
+     "drawn": [
+      221
+     ],
+     "goal": 221,
+     "cur": 221,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4867,
+     "drawn": [
+      194
+     ],
+     "goal": 194,
+     "cur": 194,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-04-f194.jpg"
+    },
+    {
+     "r": 0.7863,
+     "drawn": [
+      295
+     ],
+     "goal": 295,
+     "cur": 295,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7757,
+     "drawn": [
+      290
+     ],
+     "goal": 290,
+     "cur": 290,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1291,
+     "drawn": [
+      53
+     ],
+     "goal": 53,
+     "cur": 53,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4807,
+     "drawn": [
+      187
+     ],
+     "goal": 187,
+     "cur": 187,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-08-f187.jpg"
+    },
+    {
+     "r": 0.126,
+     "drawn": [
+      53
+     ],
+     "goal": 53,
+     "cur": 53,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4584,
+     "drawn": [
+      173
+     ],
+     "goal": 173,
+     "cur": 173,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.58,
+     "drawn": [
+      224
+     ],
+     "goal": 224,
+     "cur": 224,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.9651,
+     "drawn": [
+      380
+     ],
+     "goal": 380,
+     "cur": 380,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-12-f380.jpg"
+    },
+    {
+     "r": 0.467,
+     "drawn": [
+      174
+     ],
+     "goal": 174,
+     "cur": 174,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1268,
+     "drawn": [
+      53
+     ],
+     "goal": 53,
+     "cur": 53,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0523,
+     "drawn": [
+      38
+     ],
+     "goal": 38,
+     "cur": 38,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0033,
+     "drawn": [
+      0
+     ],
+     "goal": -1,
+     "cur": -1,
+     "resting": true,
+     "hero": 1,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-16-f0.jpg"
+    },
+    {
+     "r": 0.3592,
+     "drawn": [
+      153
+     ],
+     "goal": 153,
+     "cur": 153,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6201,
+     "drawn": [
+      232
+     ],
+     "goal": 232,
+     "cur": 232,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.9108,
+     "drawn": [
+      344
+     ],
+     "goal": 344,
+     "cur": 344,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1203,
+     "drawn": [
+      51
+     ],
+     "goal": 51,
+     "cur": 51,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-20-f51.jpg"
+    },
+    {
+     "r": 0.9049,
+     "drawn": [
+      342
+     ],
+     "goal": 342,
+     "cur": 342,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7525,
+     "drawn": [
+      285
+     ],
+     "goal": 285,
+     "cur": 285,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5511,
+     "drawn": [
+      218
+     ],
+     "goal": 218,
+     "cur": 218,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.395,
+     "drawn": [
+      160
+     ],
+     "goal": 160,
+     "cur": 160,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-24-f160.jpg"
+    },
+    {
+     "r": 0.0132,
+     "drawn": [
+      4
+     ],
+     "goal": 4,
+     "cur": 4,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1636,
+     "drawn": [
+      65
+     ],
+     "goal": 65,
+     "cur": 65,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5846,
+     "drawn": [
+      225
+     ],
+     "goal": 225,
+     "cur": 225,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.654,
+     "drawn": [
+      265
+     ],
+     "goal": 265,
+     "cur": 265,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-28-f265.jpg"
+    },
+    {
+     "r": 0.3733,
+     "drawn": [
+      156
+     ],
+     "goal": 156,
+     "cur": 156,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0479,
+     "drawn": [
+      37
+     ],
+     "goal": 37,
+     "cur": 37,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7704,
+     "drawn": [
+      289
+     ],
+     "goal": 289,
+     "cur": 289,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0158,
+     "drawn": [
+      9
+     ],
+     "goal": 9,
+     "cur": 9,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-32-f9.jpg"
+    },
+    {
+     "r": 0.2236,
+     "drawn": [
+      99
+     ],
+     "goal": 99,
+     "cur": 99,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.8663,
+     "drawn": [
+      335
+     ],
+     "goal": 335,
+     "cur": 335,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7511,
+     "drawn": [
+      285
+     ],
+     "goal": 285,
+     "cur": 285,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.13,
+     "drawn": [
+      53
+     ],
+     "goal": 53,
+     "cur": 53,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-36-f53.jpg"
+    },
+    {
+     "r": 0.5867,
+     "drawn": [
+      225
+     ],
+     "goal": 225,
+     "cur": 225,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0219,
+     "drawn": [
+      19
+     ],
+     "goal": 19,
+     "cur": 19,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0698,
+     "drawn": [
+      42
+     ],
+     "goal": 42,
+     "cur": 42,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5153,
+     "drawn": [
+      211
+     ],
+     "goal": 211,
+     "cur": 211,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-40-f211.jpg"
+    },
+    {
+     "r": 0.205,
+     "drawn": [
+      96
+     ],
+     "goal": 96,
+     "cur": 96,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6972,
+     "drawn": [
+      274
+     ],
+     "goal": 274,
+     "cur": 274,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.551,
+     "drawn": [
+      218
+     ],
+     "goal": 218,
+     "cur": 218,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6305,
+     "drawn": [
+      238
+     ],
+     "goal": 238,
+     "cur": 238,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-390-44-f238.jpg"
+    },
+    {
+     "r": 0.5962,
+     "drawn": [
+      227
+     ],
+     "goal": 227,
+     "cur": 227,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7969,
+     "drawn": [
+      308
+     ],
+     "goal": 308,
+     "cur": 308,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0993,
+     "drawn": [
+      47
+     ],
+     "goal": 47,
+     "cur": 47,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    }
+   ]
+  },
+  "1280": {
+   "last": 420,
+   "positions": 48,
+   "oneFrame": 48,
+   "settled": 48,
+   "drawnWithin1OfGoal": 48,
+   "bad": 0,
+   "errors": [],
+   "samples": [
+    {
+     "r": 0.4777,
+     "drawn": [
+      183
+     ],
+     "goal": 183,
+     "cur": 183,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-00-f183.jpg"
+    },
+    {
+     "r": 0.4602,
+     "drawn": [
+      173
+     ],
+     "goal": 173,
+     "cur": 173,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5166,
+     "drawn": [
+      212
+     ],
+     "goal": 212,
+     "cur": 212,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6137,
+     "drawn": [
+      230
+     ],
+     "goal": 230,
+     "cur": 230,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.2396,
+     "drawn": [
+      102
+     ],
+     "goal": 102,
+     "cur": 102,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-04-f102.jpg"
+    },
+    {
+     "r": 0.3116,
+     "drawn": [
+      116
+     ],
+     "goal": 116,
+     "cur": 116,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.3825,
+     "drawn": [
+      158
+     ],
+     "goal": 158,
+     "cur": 158,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.271,
+     "drawn": [
+      108
+     ],
+     "goal": 108,
+     "cur": 108,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.2304,
+     "drawn": [
+      101
+     ],
+     "goal": 101,
+     "cur": 101,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-08-f101.jpg"
+    },
+    {
+     "r": 0.6181,
+     "drawn": [
+      231
+     ],
+     "goal": 231,
+     "cur": 231,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0406,
+     "drawn": [
+      36
+     ],
+     "goal": 36,
+     "cur": 36,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.639,
+     "drawn": [
+      248
+     ],
+     "goal": 248,
+     "cur": 248,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.9873,
+     "drawn": [
+      405
+     ],
+     "goal": 405,
+     "cur": 405,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-12-f405.jpg"
+    },
+    {
+     "r": 0.4207,
+     "drawn": [
+      165
+     ],
+     "goal": 165,
+     "cur": 165,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.5596,
+     "drawn": [
+      220
+     ],
+     "goal": 220,
+     "cur": 220,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.687,
+     "drawn": [
+      272
+     ],
+     "goal": 272,
+     "cur": 272,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.7263,
+     "drawn": [
+      280
+     ],
+     "goal": 280,
+     "cur": 280,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-16-f280.jpg"
+    },
+    {
+     "r": 0.8548,
+     "drawn": [
+      333
+     ],
+     "goal": 333,
+     "cur": 333,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0792,
+     "drawn": [
+      43
+     ],
+     "goal": 43,
+     "cur": 43,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.225,
+     "drawn": [
+      99
+     ],
+     "goal": 99,
+     "cur": 99,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.227,
+     "drawn": [
+      100
+     ],
+     "goal": 100,
+     "cur": 100,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-20-f100.jpg"
+    },
+    {
+     "r": 0.1567,
+     "drawn": [
+      59
+     ],
+     "goal": 59,
+     "cur": 59,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6706,
+     "drawn": [
+      269
+     ],
+     "goal": 269,
+     "cur": 269,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.8949,
+     "drawn": [
+      340
+     ],
+     "goal": 340,
+     "cur": 340,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.3925,
+     "drawn": [
+      160
+     ],
+     "goal": 160,
+     "cur": 160,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-24-f160.jpg"
+    },
+    {
+     "r": 0.9317,
+     "drawn": [
+      348
+     ],
+     "goal": 348,
+     "cur": 348,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4259,
+     "drawn": [
+      166
+     ],
+     "goal": 166,
+     "cur": 166,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0093,
+     "drawn": [
+      0
+     ],
+     "goal": 0,
+     "cur": 0,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.8062,
+     "drawn": [
+      319
+     ],
+     "goal": 319,
+     "cur": 319,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-28-f319.jpg"
+    },
+    {
+     "r": 0.0386,
+     "drawn": [
+      36
+     ],
+     "goal": 36,
+     "cur": 36,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6474,
+     "drawn": [
+      257
+     ],
+     "goal": 257,
+     "cur": 257,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.2731,
+     "drawn": [
+      109
+     ],
+     "goal": 109,
+     "cur": 109,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.6179,
+     "drawn": [
+      231
+     ],
+     "goal": 231,
+     "cur": 231,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-32-f231.jpg"
+    },
+    {
+     "r": 0.8345,
+     "drawn": [
+      329
+     ],
+     "goal": 329,
+     "cur": 329,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.2191,
+     "drawn": [
+      98
+     ],
+     "goal": 98,
+     "cur": 98,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.519,
+     "drawn": [
+      212
+     ],
+     "goal": 212,
+     "cur": 212,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.2116,
+     "drawn": [
+      97
+     ],
+     "goal": 97,
+     "cur": 97,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-36-f97.jpg"
+    },
+    {
+     "r": 0.6364,
+     "drawn": [
+      245
+     ],
+     "goal": 245,
+     "cur": 245,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.8081,
+     "drawn": [
+      321
+     ],
+     "goal": 321,
+     "cur": 321,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1007,
+     "drawn": [
+      48
+     ],
+     "goal": 48,
+     "cur": 48,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.229,
+     "drawn": [
+      100
+     ],
+     "goal": 100,
+     "cur": 100,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-40-f100.jpg"
+    },
+    {
+     "r": 0.3455,
+     "drawn": [
+      151
+     ],
+     "goal": 151,
+     "cur": 151,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4822,
+     "drawn": [
+      188
+     ],
+     "goal": 188,
+     "cur": 188,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.3098,
+     "drawn": [
+      116
+     ],
+     "goal": 116,
+     "cur": 116,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.0221,
+     "drawn": [
+      19
+     ],
+     "goal": 19,
+     "cur": 19,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true,
+     "still": "rest-w14-1280-44-f19.jpg"
+    },
+    {
+     "r": 0.5251,
+     "drawn": [
+      213
+     ],
+     "goal": 213,
+     "cur": 213,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "scrim": 1,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.4836,
+     "drawn": [
+      190
+     ],
+     "goal": 190,
+     "cur": 190,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    },
+    {
+     "r": 0.1633,
+     "drawn": [
+      65
+     ],
+     "goal": 65,
+     "cur": 65,
+     "resting": true,
+     "hero": 0,
+     "copy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scrim": 0,
+     "ok": true,
+     "near": true
+    }
+   ]
+  }
+ },
+ "contrast": {
+  "390": [
+   {
+    "o": "1",
+    "f": 34,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 311,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 677,
+      "w": 335,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 46,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 311,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 677,
+      "w": 335,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 58,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 311,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 677,
+      "w": 335,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 92,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 291,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 677,
+      "w": 293,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 104,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 291,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 677,
+      "w": 293,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 116,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 291,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 677,
+      "w": 293,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 150,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 277,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 677,
+      "w": 241,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 162,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 277,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 677,
+      "w": 241,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 174,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 277,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 677,
+      "w": 241,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 208,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 350,
+      "h": 59,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 639,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 695,
+      "w": 350,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 220,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 350,
+      "h": 59,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 639,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 695,
+      "w": 350,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 232,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 350,
+      "h": 59,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 639,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 695,
+      "w": 350,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 266,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 350,
+      "h": 59,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 639,
+      "w": 335,
+      "h": 22,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 672,
+      "w": 350,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 278,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 350,
+      "h": 59,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 639,
+      "w": 335,
+      "h": 22,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 672,
+      "w": 350,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 290,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 350,
+      "h": 59,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 639,
+      "w": 335,
+      "h": 22,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 672,
+      "w": 350,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 324,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 133,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 329,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 680,
+      "w": 350,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 336,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 133,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 329,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 680,
+      "w": 350,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 348,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 20,
+      "y": 530,
+      "w": 133,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 20,
+      "y": 571,
+      "w": 329,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 20,
+      "y": 624,
+      "w": 350,
+      "h": 44,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 20,
+      "y": 680,
+      "w": 350,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   }
+  ],
+  "1280": [
+   {
+    "o": "1",
+    "f": 34,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 335,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 46,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 335,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 58,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 335,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 92,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 293,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 104,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 293,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 116,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 293,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 150,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 241,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 162,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 241,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 174,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 241,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 208,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 355,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 220,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 355,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 232,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 455,
+      "w": 355,
+      "h": 44,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 266,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 412,
+      "h": 27,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 430,
+      "w": 424,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 278,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 412,
+      "h": 27,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 430,
+      "w": 424,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 290,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 49,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 412,
+      "h": 27,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 430,
+      "w": 424,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 324,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 133,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 458,
+      "w": 424,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 336,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 133,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 458,
+      "w": 424,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   },
+   {
+    "o": "1",
+    "f": 348,
+    "r": [
+     {
+      "sel": "station-num",
+      "x": 64,
+      "y": 228,
+      "w": 133,
+      "h": 32,
+      "c": "rgb(169, 200, 255)"
+     },
+     {
+      "sel": "station-name",
+      "x": 64,
+      "y": 273,
+      "w": 424,
+      "h": 102,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "station-tagline",
+      "x": 64,
+      "y": 387,
+      "w": 424,
+      "h": 54,
+      "c": "rgb(242, 243, 241)"
+     },
+     {
+      "sel": "SUMMARY",
+      "x": 64,
+      "y": 458,
+      "w": 424,
+      "h": 46,
+      "c": "rgb(204, 210, 221)"
+     }
+    ]
+   }
+  ]
+ }
+}

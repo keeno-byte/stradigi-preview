@@ -1,0 +1,51 @@
+<!doctype html>
+<!-- Harness page for js/world.js over w4's room (assets/3d/shop-room.glb).
+     Not linked from the site and not in sitemap.xml. Text here is station
+     labels only, no client copy, so it carries no facts to trace. Same
+     markup hooks as index.html: data-station, .station--last .station-frame,
+     .station-card for the veil, .site-footer for the clip.
+     Round 3 (w8): the room is the baked GLB only (grey box and placeholder
+     lightmaps retired with the re-lit look); ?room=missing points the room
+     at a file that does not exist (quiet still-tier fallback). -->
+<html lang="en" data-world-room="../assets/3d/shop-room.glb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>world.js test</title>
+<script>
+  if (/[?&]room=missing/.test(location.search)) document.documentElement.setAttribute("data-world-room", "../assets/3d/does-not-exist.glb");
+</script>
+<script type="importmap">{"imports":{"three":"../assets/vendor/three.module.min.js"}}</script>
+<link rel="stylesheet" href="../css/world.css">
+<style>
+  html { background: #07090d; color: #eef2f6; font: 16px/1.5 system-ui, sans-serif; }
+  body { margin: 0; }
+  section { min-height: 100vh; padding: 12vh 6vw; box-sizing: border-box; display: flex; align-items: flex-end; }
+  .station--right { justify-content: flex-end; }
+  .station-frame { min-height: 76vh; display: flex; align-items: flex-end; width: 100%; }
+  .station--right .station-frame { justify-content: flex-end; }
+  .station-card { margin: 0; max-width: 22rem; padding: 14px 18px; color: #ccd2dd; border-left: 3px solid #4da3ff; font-size: clamp(16px, 2vw, 22px); }
+  .closing { min-height: 70vh; background: rgba(8, 16, 34, 0.6); align-items: center; }
+  .site-footer { padding: 48px 6vw 120px; background: #05070b; color: #8b95a5; }
+  html.no-world body::before { content: "no-world: stills tier"; position: fixed; top: 8px; left: 8px; padding: 4px 8px; background: #b33; z-index: 3; }
+</style>
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+<main>
+<section data-station="glass" style="min-height:160vh"><p class="station-card">0 street / 1 glass</p></section>
+<section data-station="1"><p class="station-card">2 counter: phone</p></section>
+<section class="station--right" data-station="2"><p class="station-card">3 sign</p></section>
+<section data-station="3"><p class="station-card">4 switchboard</p></section>
+<section class="station--right" data-station="4"><p class="station-card">5 ledger</p></section>
+<section data-station="5"><p class="station-card">6 breaker</p></section>
+<section class="station--right station--last" data-station="6" style="display:block;min-height:220vh"><div class="station-frame"><p class="station-card">7 chair, then the pull-back through the roof</p></div></section>
+<section class="street" data-world-street style="min-height:120vh"><p class="station-card">8 street (camera parked, dimmed)</p></section>
+<section class="closing"><p class="station-card">closing block</p></section>
+</main>
+<footer class="site-footer">footer</footer>
+<script type="module" src="../js/world.js"></script>
+</body>
+</html>

@@ -82,6 +82,43 @@
     return;
   }
 
+  // Phone: the roll is bound to the thumb instead of firing once on its
+  // own timer. Each strip's position is a pure function of where the
+  // meter sits on screen: zero as it enters at the bottom edge, the real
+  // value by the time it reaches 70 percent of the screen height, and
+  // unrolled again on the way back down. Above that line it always reads
+  // the real price, so a phone never parks on a wrong number.
+  if (window.matchMedia("(hover: none) and (pointer: coarse)").matches) {
+    var strips = [];
+    Array.prototype.forEach.call(hosts, function (host) {
+      Array.prototype.forEach.call(host.querySelectorAll(".odo-strip"), function (strip, i) {
+        strip.style.transition = "none";
+        strips.push({ host: host, strip: strip, i: i, target: parseInt(strip.dataset.target, 10) || 0 });
+      });
+    });
+    var queued = false;
+    var roll = function () {
+      queued = false;
+      var vh = window.innerHeight || 1;
+      strips.forEach(function (s) {
+        var top = s.host.getBoundingClientRect().top;
+        // 0 at the bottom edge, 1 at 70 percent down the screen.
+        var p = Math.max(0, Math.min(1, (vh - top) / (vh * 0.3)));
+        // Later digits finish later, like the desktop meter's stagger.
+        var lag = Math.min(0.5, s.i * 0.12);
+        var q = Math.max(0, Math.min(1, (p - lag) / (1 - lag)));
+        s.strip.style.transform = "translateY(" + (-s.target * q).toFixed(3) + "em)";
+      });
+    };
+    var queue = function () {
+      if (!queued) { queued = true; requestAnimationFrame(roll); }
+    };
+    window.addEventListener("scroll", queue, { passive: true });
+    window.addEventListener("resize", queue, { passive: true });
+    queue();
+    return;
+  }
+
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
       if (entry.isIntersecting) {

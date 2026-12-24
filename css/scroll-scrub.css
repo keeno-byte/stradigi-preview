@@ -26,9 +26,15 @@
 /* Scroll distance per section is now set in JS via data-travel
  * (~10px of scroll per frame), not by track height. */
 
+/* svh, not vh: on iOS Safari 100vh is the LARGE viewport (toolbar
+ * collapsed), and dvh changes every frame while the toolbar animates,
+ * which re-sizes the canvas mid-scrub. svh never changes with the
+ * toolbar, so the pinned frame holds still while it slides. 100vh stays
+ * first as the fallback for browsers without the unit. */
 .ss-pin {
   position: relative;
   height: 100vh;
+  height: 100svh;
   overflow: hidden;
 }
 
@@ -114,8 +120,169 @@
     justify-content: flex-end;
     padding-bottom: 12vh;
   }
+
+  /* Hero on a phone: nothing pins (js/scroll-scrub.js builds no pin under
+   * 768px; R7). The film is a box in page flow and plays as it scrolls away.
+   *
+   * R3 (12-21): R2 critics saw "a dark film image above a flat navy block of
+   * text, with a visible seam" (pairs 016, 020, 022). Three changes:
+   * 1. The film is the whole first screen under the 68px header (.nav
+   *    height in css/base.css), and the headline sits ON its lower part,
+   *    over the render's own dark floor, not under it.
+   * 2. The ground under the film is the film floor's own colour (#06080d,
+   *    sampled from opening-mobile f_001/f_090 bottom rows: 4-15 / 6-16 /
+   *    11-21 RGB), so the film ends without an edge, and it warms to the
+   *    page navy only at the section's end, where the next section starts.
+   * 3. The closing chapter sits on the film's last frame (the ring closed
+   *    again), so the hero ends on the same object it opened on, as the
+   *    desktop pin does. */
+  #journey {
+    --film-h: calc(100vh - 68px);
+    --film-h: calc(100svh - 68px);
+    background:
+      /* The blue pool starts below the scrim's opaque foot: centred any
+       * higher, the scrim cut its top half off in a straight line (the seam
+       * R3's first pass still showed at 390). */
+      radial-gradient(90% 14rem at 50% calc(var(--film-h) + 16rem), rgba(46, 108, 214, 0.2), rgba(46, 108, 214, 0) 100%),
+      /* Ends on the chaos section's own top colour (11,18,34 measured at
+       * 390), not page navy, which left a hard step where the two meet. */
+      linear-gradient(180deg, #06080d 0, #06080d var(--film-h), #0a1a36 70%, #0b1222 100%);
+  }
+
+  .scroll-scrub:not(.ss-xfade) .ss-pin {
+    height: auto;
+    padding: var(--film-h) 0 0;
+  }
+
+  .scroll-scrub:not(.ss-xfade) .ss-poster,
+  .scroll-scrub:not(.ss-xfade) .ss-canvas {
+    bottom: auto;
+    height: var(--film-h);
+  }
+
+  /* The scrim runs 24px past the film and is opaque floor colour by the
+   * film's bottom edge, so the touch drift in js/interactive.js (canvas at
+   * scale 1.04, moved up to 14px) never pokes a strip of film past it.
+   * Clear over the S; it only darkens the floor band the headline sits on. */
+  .scroll-scrub:not(.ss-xfade) .ss-scrim {
+    bottom: auto;
+    height: calc(var(--film-h) + 24px);
+    background: linear-gradient(
+      180deg,
+      rgba(6, 8, 13, 0.3) 0%,
+      rgba(6, 8, 13, 0) 14%,
+      rgba(6, 8, 13, 0) 48%,
+      rgba(6, 8, 13, 0.72) 66%,
+      rgba(6, 8, 13, 0.9) 82%,
+      #06080d calc(100% - 24px)
+    );
+  }
+
+  .scroll-scrub:not(.ss-xfade) .ss-copy {
+    position: relative;
+    inset: auto;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    padding: 1.5rem 1.25rem 0.5rem;
+  }
+
+  /* Chapter 1 lives on the film: a box exactly the film's height, its copy
+   * at the bottom edge over the floor. */
+  #journey .ss-copy[data-from="0"] {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--film-h);
+    padding: 0 1.25rem 2rem;
+    justify-content: flex-end;
+  }
+
+  #journey .ss-copy--systems {
+    padding-top: 2.5rem;
+  }
+
+  /* The end card: film frame 90 (the closed ring), already fetched by the
+   * scrub's coarse set, so this costs no new request. The copy keeps to the
+   * bottom over a floor-dark gradient; the S shows above it. */
+  html.js #journey .ss-copy[data-from="0.67"] {
+    min-height: 88svh;
+    margin-top: 2rem;
+    justify-content: flex-end;
+    padding-bottom: 3rem;
+  }
+
+  /* A mask, not a colour gradient: whatever the section ground is behind
+   * it (it shifts from floor black to navy down the section), the frame
+   * fades into that, so neither edge of the image can read as a seam. */
+  html.js #journey .ss-copy[data-from="0.67"]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    /* The shade layer darkens the frame from where the heading can start;
+     * without it the S's bright rim measured 3.61:1 under the heading. */
+    background:
+      linear-gradient(180deg, rgba(6, 8, 13, 0) 30%, rgba(6, 8, 13, 0.82) 48%, rgba(6, 8, 13, 0.92) 100%),
+      url("../assets/frames/opening-mobile/f_090.jpg") 50% 0 / cover no-repeat;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 14%, #000 40%, transparent 72%);
+    mask-image: linear-gradient(180deg, transparent 0, #000 14%, #000 40%, transparent 72%);
+  }
+
+  .scroll-scrub:not(.ss-xfade) .opening-labels {
+    position: relative;
+    inset: auto;
+    margin: 1rem 1.25rem 0;
+  }
 }
 
+
+/* Desktop pin room. ScrollTrigger's pin-spacer adds the film's whole scroll
+ * travel (data-travel, 1900px) under the pinned screen. In real scrolling it
+ * is never seen (the pinned film covers the viewport the whole way), but any
+ * static render of the page, a full-page capture included, showed it as a
+ * screen-tall empty blue band (R1 critics, both widths of the baseline too).
+ * It now holds two beats of the same film, the fly-through and the closed
+ * ring, on the film's own dark ground, so laid flat the page reads as the
+ * film's storyboard. Same frame files the scrub loads anyway, so nothing new
+ * is fetched; desktop only, because phones never pin. */
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  html.js #journey .ss-track {
+    background:
+      url("../assets/frames/opening/f_132.jpg") 50% 100vh / max(100%, 177.78vh) auto no-repeat,
+      url("../assets/frames/opening/f_180.jpg") 50% 100% / max(100%, 177.78vh) auto no-repeat,
+      #06080d;
+  }
+
+  /* R6: the pinned screen is opaque. Near the end of the pin it sits over
+   * the storyboard's f_180, and once the lock pulls the film back (narrow
+   * windows, js/scroll-scrub.js) that still showed through its faded edges
+   * as a second, unscaled ring (proof/r6a/after2 1024 at 100%). */
+  html.js #journey .ss-pin {
+    background: #06080d;
+  }
+
+  /* The chaos dissolve's shorter pin room (620px) showed the same empty
+   * band. Its pinned screen ends on layer B, so the room holds that finished
+   * web, the image the pin lands on (already loaded by the section itself). */
+  html.js .ss-xfade .ss-track {
+    background: url("../assets/img/chaos-after.jpg") 50% 100% / cover no-repeat, #06080d;
+  }
+
+  /* R2 fly-through: at 75% of the film a steel piece passes behind the
+   * headline at the lower left. A left-side shade under the vertical scrim
+   * keeps the copy at full contrast whatever the film puts behind it. */
+  /* R3: the R2 shade still let that piece through at 3.43:1 under the body
+   * copy (measured, worst pixel, 1280x800 at 75%). An ellipse anchored where
+   * the copy block sits takes it past 4.5:1 without dimming the ring side. */
+  #journey .ss-scrim {
+    background:
+      radial-gradient(ellipse 46% 62% at 0% 80%, rgba(6, 8, 13, 0.78) 0%, rgba(6, 8, 13, 0.55) 55%, rgba(6, 8, 13, 0) 100%),
+      linear-gradient(90deg, rgba(11, 18, 32, 0.6) 0%, rgba(11, 18, 32, 0.3) 32%, rgba(11, 18, 32, 0) 50%),
+      linear-gradient(180deg, rgba(11, 18, 32, 0.55) 0%, rgba(11, 18, 32, 0.15) 35%, rgba(11, 18, 32, 0.35) 75%, rgba(11, 18, 32, 0.85) 100%);
+  }
+}
 
 /* Chapters stack; JS owns opacity/translate so they cross-dissolve on
  * scroll position instead of switching. */
@@ -131,21 +298,13 @@
   color: #fafaf8;
   opacity: 0;
   transition: opacity 0.12s linear;
-  will-change: opacity, transform;
+  will-change: opacity;
 }
 
 .ss-copy--center {
   inset: 0 auto 0 0;
   justify-content: center;
   padding-bottom: 2rem;
-}
-
-.ss-kicker {
-  font-weight: 700;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: #8fb6ec;
-  margin-bottom: 0.6rem;
 }
 
 .ss-title {
@@ -157,22 +316,8 @@
 }
 
 .ss-body {
-  color: #c6d3e8;
+  color: var(--tint-mid);
   max-width: 46ch;
-}
-
-.ss-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1rem;
-}
-
-.ss-tags span {
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  border-radius: var(--radius-pill);
-  padding: 0.3rem 0.85rem;
-  color: #dbe6f7;
 }
 
 .ss-cta {
@@ -185,27 +330,6 @@
 .ss-cta-secondary {
   color: #fff;
   border-color: rgba(255, 255, 255, 0.35);
-}
-
-.ss-progress {
-  position: absolute;
-  left: 1.25rem;
-  bottom: 1.25rem;
-  z-index: 3;
-  display: flex;
-  gap: 0.4rem;
-}
-
-.ss-progress span {
-  width: 22px;
-  height: 3px;
-  border-radius: 2px;
-  background: rgba(255, 255, 255, 0.28);
-  transition: background 0.3s ease;
-}
-
-.ss-progress span.is-active {
-  background: #fafaf8;
 }
 
 @media (min-width: 640px) {
@@ -236,9 +360,6 @@ html:not(.js) .ss-copy {
     opacity: 1 !important;
     transform: none !important;
     padding-top: 3rem;
-  }
-  .ss-progress {
-    display: none;
   }
 }
 

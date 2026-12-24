@@ -1,0 +1,66 @@
+{
+ "_why": "w14 fill lift per width, from two calibration rounds (50%, 16 spp, luma after the encoder's toe LUT). dwell: lin per stop, 1.0 = W12 render kept (it already clears 28). travel_bump: extra lin at mid-travel (sin), where W12 floors sat at 13-22. push_ext/close_ext: street lamps + sky. lin 10 greys the walls and lin >= 6 starts to burn the ledger page, so stops get the least lift that clears 28 with margin.",
+ "390": {
+  "dwell": {
+   "1": 1.0,
+   "2": 1.0,
+   "3": 11.0,
+   "4": 3.5,
+   "5": 6.0,
+   "6": 4.0
+  },
+  "travel_bump": {
+   "1": [
+    5.0,
+    0.28,
+    0.2
+   ],
+   "2": 4.0,
+   "3": 1.0,
+   "4": 1.5,
+   "5": 1.5
+  },
+  "push_bump": 0.0,
+  "push_ext": 1.0,
+  "close_lin": 3.8,
+  "close_ext": 4.0,
+  "glass_ratio": 0.2,
+  "close_ext_from": 0.55
+ },
+ "1280": {
+  "dwell": {
+   "1": 1.0,
+   "2": 3.2,
+   "3": 1.0,
+   "4": 6.0,
+   "5": 1.0,
+   "6": 1.0
+  },
+  "travel_bump": {
+   "1": [
+    4.0,
+    0.35,
+    0.3
+   ],
+   "2": 1.5,
+   "3": [
+    5.0,
+    0.4,
+    0.3
+   ],
+   "4": 0.5,
+   "5": [
+    10.0,
+    0.4,
+    0.2
+   ]
+  },
+  "push_bump": 2.0,
+  "push_ext": 2.2,
+  "close_lin": 3.0,
+  "close_ext": 2.4,
+  "glass_ratio": 0.4,
+  "close_ext_from": 0.25
+ },
+ "_why_1280": "laptop travel humps placed where W12 went dark: travel 3 at W12 f111-115 (u 0.25-0.58), travel 5 at f183-187 (u 0.25-0.58), travel 1 the whole way (W12 19-22 from f38 into stop 2)"
+}

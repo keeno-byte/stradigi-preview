@@ -1,0 +1,803 @@
+{
+  "layout": {
+    "360": {
+      "first": {
+        "vh": 844,
+        "poster": {
+          "top": 61,
+          "bottom": 493,
+          "left": 0,
+          "right": 360
+        },
+        "eyebrow": {
+          "top": 501,
+          "bottom": 537,
+          "left": 20,
+          "right": 340
+        },
+        "title": {
+          "top": 545,
+          "bottom": 605,
+          "left": 20,
+          "right": 340
+        },
+        "body": {
+          "top": 614,
+          "bottom": 701,
+          "left": 20,
+          "right": 340
+        },
+        "btns": [
+          {
+            "t": "Book a free session",
+            "bottom": 770,
+            "w": 156,
+            "h": 52
+          },
+          {
+            "t": "See the six systems",
+            "bottom": 770,
+            "w": 156,
+            "h": 52
+          }
+        ],
+        "railTop": 787,
+        "ctaAboveFold": true
+      },
+      "t6": {
+        "targets": 45,
+        "under44": 0,
+        "list": []
+      },
+      "overflow": 0,
+      "scroll": {
+        "steps": 31,
+        "endY": 15317,
+        "total": 15317,
+        "maxStuck": 0,
+        "reachedEnd": true
+      },
+      "homeY": 0,
+      "errors": []
+    },
+    "390": {
+      "first": {
+        "vh": 844,
+        "poster": {
+          "top": 61,
+          "bottom": 529,
+          "left": 0,
+          "right": 390
+        },
+        "eyebrow": {
+          "top": 537,
+          "bottom": 555,
+          "left": 20,
+          "right": 370
+        },
+        "title": {
+          "top": 563,
+          "bottom": 624,
+          "left": 20,
+          "right": 370
+        },
+        "body": {
+          "top": 634,
+          "bottom": 699,
+          "left": 20,
+          "right": 370
+        },
+        "btns": [
+          {
+            "t": "Book a free session",
+            "bottom": 768,
+            "w": 171,
+            "h": 52
+          },
+          {
+            "t": "See the six systems",
+            "bottom": 768,
+            "w": 171,
+            "h": 52
+          }
+        ],
+        "railTop": 787,
+        "ctaAboveFold": true
+      },
+      "t6": {
+        "targets": 45,
+        "under44": 0,
+        "list": []
+      },
+      "overflow": 0,
+      "scroll": {
+        "steps": 31,
+        "endY": 15118,
+        "total": 15118,
+        "maxStuck": 0,
+        "reachedEnd": true
+      },
+      "homeY": 0,
+      "errors": []
+    },
+    "768": {
+      "first": {
+        "vh": 1024,
+        "poster": {
+          "top": 61,
+          "bottom": 1025,
+          "left": 0,
+          "right": 768
+        },
+        "eyebrow": {
+          "top": 618,
+          "bottom": 639,
+          "left": 32,
+          "right": 640
+        },
+        "title": {
+          "top": 655,
+          "bottom": 753,
+          "left": 32,
+          "right": 566
+        },
+        "body": {
+          "top": 773,
+          "bottom": 867,
+          "left": 32,
+          "right": 608
+        },
+        "btns": [
+          {
+            "t": "Book a free session",
+            "bottom": 953,
+            "w": 186,
+            "h": 54
+          },
+          {
+            "t": "See the six systems",
+            "bottom": 953,
+            "w": 188,
+            "h": 54
+          }
+        ],
+        "railTop": 967,
+        "ctaAboveFold": true
+      },
+      "t6": {
+        "targets": 45,
+        "under44": 0,
+        "list": []
+      },
+      "overflow": 0,
+      "scroll": {
+        "steps": 30,
+        "endY": 14672,
+        "total": 14672,
+        "maxStuck": 0,
+        "reachedEnd": true
+      },
+      "homeY": 0,
+      "errors": []
+    },
+    "1280": {
+      "first": {
+        "vh": 800,
+        "poster": {
+          "top": 61,
+          "bottom": 801,
+          "left": 0,
+          "right": 1280
+        },
+        "eyebrow": {
+          "top": 306,
+          "bottom": 327,
+          "left": 72,
+          "right": 680
+        },
+        "title": {
+          "top": 343,
+          "bottom": 545,
+          "left": 72,
+          "right": 680
+        },
+        "body": {
+          "top": 565,
+          "bottom": 659,
+          "left": 72,
+          "right": 648
+        },
+        "btns": [
+          {
+            "t": "Book a free session",
+            "bottom": 745,
+            "w": 186,
+            "h": 54
+          },
+          {
+            "t": "See the six systems",
+            "bottom": 745,
+            "w": 188,
+            "h": 54
+          }
+        ],
+        "railTop": 238,
+        "ctaAboveFold": true
+      },
+      "t6": {
+        "targets": 51,
+        "under44": 0,
+        "list": []
+      },
+      "overflow": 0,
+      "scroll": {
+        "steps": 23,
+        "endY": 11082,
+        "total": 11082,
+        "maxStuck": 0,
+        "reachedEnd": true
+      },
+      "homeY": 0,
+      "errors": []
+    },
+    "1920": {
+      "first": {
+        "vh": 1080,
+        "poster": {
+          "top": 61,
+          "bottom": 1081,
+          "left": 0,
+          "right": 1920
+        },
+        "eyebrow": {
+          "top": 544,
+          "bottom": 566,
+          "left": 392,
+          "right": 1000
+        },
+        "title": {
+          "top": 582,
+          "bottom": 805,
+          "left": 392,
+          "right": 1000
+        },
+        "body": {
+          "top": 825,
+          "bottom": 919,
+          "left": 392,
+          "right": 968
+        },
+        "btns": [
+          {
+            "t": "Book a free session",
+            "bottom": 1005,
+            "w": 186,
+            "h": 54
+          },
+          {
+            "t": "See the six systems",
+            "bottom": 1005,
+            "w": 188,
+            "h": 54
+          }
+        ],
+        "railTop": 378,
+        "ctaAboveFold": true
+      },
+      "t6": {
+        "targets": 51,
+        "under44": 0,
+        "list": []
+      },
+      "overflow": 0,
+      "scroll": {
+        "steps": 27,
+        "endY": 13396,
+        "total": 13396,
+        "maxStuck": 0,
+        "reachedEnd": true
+      },
+      "homeY": 0,
+      "errors": []
+    }
+  },
+  "kb": {
+    "390": {
+      "visibleFocusable": 45,
+      "reached": 45,
+      "inDomOrder": true,
+      "first": [
+        "See the six systems",
+        "Stradigi home",
+        "Toggle menu"
+      ],
+      "oldDefinitionCount": 58,
+      "notCounted": [
+        "Home",
+        "Systems",
+        "Pricing",
+        "About",
+        "Blog",
+        "Contact",
+        "Book a free session",
+        "Home",
+        "Systems",
+        "Pricing",
+        "About",
+        "Blog",
+        "Contact",
+        "Book a free session"
+      ],
+      "noRingOrOffscreen": [],
+      "badCount": 0
+    },
+    "1280": {
+      "visibleFocusable": 51,
+      "reached": 51,
+      "inDomOrder": true,
+      "first": [
+        "See the six systems",
+        "Stradigi home",
+        "Home"
+      ],
+      "oldDefinitionCount": 58,
+      "notCounted": [
+        "",
+        "Home",
+        "Systems",
+        "Pricing",
+        "About",
+        "Blog",
+        "Contact",
+        "Book a free session"
+      ],
+      "noRingOrOffscreen": [],
+      "badCount": 0
+    }
+  },
+  "paint": {
+    "390": {
+      "medianPoster": 916,
+      "medianTitle": 796,
+      "medianTitleWithFonts": 1667,
+      "medianFcp": 796,
+      "runs": [
+        {
+          "poster": 916,
+          "title": 796,
+          "titleWithFonts": 1673,
+          "fcp": 796,
+          "lcp": 916,
+          "still": [
+            {
+              "n": "wild-still-hero-390.webp",
+              "end": 855,
+              "kb": 24
+            },
+            {
+              "n": "wild-still-street-390.webp",
+              "end": 1122,
+              "kb": 3
+            },
+            {
+              "n": "wild-still-step-1.webp",
+              "end": 1937,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-2.webp",
+              "end": 1923,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-3.webp",
+              "end": 1945,
+              "kb": 10
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        },
+        {
+          "poster": 920,
+          "title": 788,
+          "titleWithFonts": 1663,
+          "fcp": 788,
+          "lcp": 920,
+          "still": [
+            {
+              "n": "wild-still-hero-390.webp",
+              "end": 863,
+              "kb": 24
+            },
+            {
+              "n": "wild-still-street-390.webp",
+              "end": 1117,
+              "kb": 3
+            },
+            {
+              "n": "wild-still-step-1.webp",
+              "end": 1943,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-2.webp",
+              "end": 1931,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-3.webp",
+              "end": 1953,
+              "kb": 10
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        },
+        {
+          "poster": 908,
+          "title": 808,
+          "titleWithFonts": 1667,
+          "fcp": 808,
+          "lcp": 908,
+          "still": [
+            {
+              "n": "wild-still-hero-390.webp",
+              "end": 858,
+              "kb": 24
+            },
+            {
+              "n": "wild-still-street-390.webp",
+              "end": 1123,
+              "kb": 3
+            },
+            {
+              "n": "wild-still-step-1.webp",
+              "end": 1930,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-2.webp",
+              "end": 1916,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-3.webp",
+              "end": 1937,
+              "kb": 10
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        }
+      ]
+    },
+    "1280": {
+      "medianPoster": 876,
+      "medianTitle": 808,
+      "medianTitleWithFonts": 1671,
+      "medianFcp": 808,
+      "runs": [
+        {
+          "poster": 860,
+          "title": 780,
+          "titleWithFonts": 1671,
+          "fcp": 780,
+          "lcp": 780,
+          "still": [
+            {
+              "n": "wild-still-hero-1280.webp",
+              "end": 813,
+              "kb": 22
+            },
+            {
+              "n": "wild-still-street-1280.webp",
+              "end": 1132,
+              "kb": 5
+            },
+            {
+              "n": "wild-still-step-1.webp",
+              "end": 1924,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-2.webp",
+              "end": 1910,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-3.webp",
+              "end": 1932,
+              "kb": 10
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        },
+        {
+          "poster": 876,
+          "title": 808,
+          "titleWithFonts": 1667,
+          "fcp": 808,
+          "lcp": 808,
+          "still": [
+            {
+              "n": "wild-still-hero-1280.webp",
+              "end": 823,
+              "kb": 22
+            },
+            {
+              "n": "wild-still-street-1280.webp",
+              "end": 1123,
+              "kb": 5
+            },
+            {
+              "n": "wild-still-step-1.webp",
+              "end": 1954,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-2.webp",
+              "end": 1937,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-3.webp",
+              "end": 1961,
+              "kb": 10
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        },
+        {
+          "poster": 880,
+          "title": 828,
+          "titleWithFonts": 1671,
+          "fcp": 828,
+          "lcp": 828,
+          "still": [
+            {
+              "n": "wild-still-hero-1280.webp",
+              "end": 824,
+              "kb": 22
+            },
+            {
+              "n": "wild-still-street-1280.webp",
+              "end": 1088,
+              "kb": 5
+            },
+            {
+              "n": "wild-still-step-1.webp",
+              "end": 1951,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-2.webp",
+              "end": 1940,
+              "kb": 10
+            },
+            {
+              "n": "wild-still-step-3.webp",
+              "end": 1961,
+              "kb": 10
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        }
+      ]
+    }
+  },
+  "tiers": {
+    "nojs-390": {
+      "chars": 6257,
+      "links": 52,
+      "stationBg": [
+        "shop-station-1-390.webp",
+        "shop-station-2-390.webp",
+        "shop-station-3-390.webp",
+        "shop-station-4-390.webp",
+        "shop-station-5-390.webp",
+        "shop-station-6-390.webp"
+      ],
+      "stillsLoaded": [
+        "/assets/img/wild-still-hero-390.webp",
+        "/assets/img/wild-still-street-390.webp",
+        "/assets/img/shop-station-1-390.webp",
+        "/assets/img/shop-station-2-390.webp",
+        "/assets/img/shop-station-3-390.webp",
+        "/assets/img/shop-station-4-390.webp",
+        "/assets/img/wild-still-step-1.webp",
+        "/assets/img/wild-still-step-2.webp",
+        "/assets/img/wild-still-step-3.webp",
+        "/assets/img/shop-station-5-390.webp",
+        "/assets/img/shop-station-6-390.webp"
+      ],
+      "oldStills": 0,
+      "errors": []
+    },
+    "nojs-1280": {
+      "chars": 6441,
+      "links": 52,
+      "stationBg": [
+        "shop-station-1-1280.webp",
+        "shop-station-2-1280.webp",
+        "shop-station-3-1280.webp",
+        "shop-station-4-1280.webp",
+        "shop-station-5-1280.webp",
+        "shop-station-6-1280.webp"
+      ],
+      "stillsLoaded": [
+        "/assets/img/wild-still-hero-1280.webp",
+        "/assets/img/wild-still-street-1280.webp",
+        "/assets/img/shop-station-1-1280.webp",
+        "/assets/img/shop-station-2-1280.webp",
+        "/assets/img/shop-station-3-1280.webp",
+        "/assets/img/shop-station-4-1280.webp",
+        "/assets/img/shop-station-5-1280.webp",
+        "/assets/img/wild-still-step-2.webp",
+        "/assets/img/wild-still-step-3.webp",
+        "/assets/img/shop-station-6-1280.webp",
+        "/assets/img/wild-still-step-1.webp"
+      ],
+      "oldStills": 0,
+      "errors": []
+    },
+    "reduced-390": {
+      "chars": 6257,
+      "links": 52,
+      "stationBg": [
+        "shop-station-1-390.webp",
+        "shop-station-2-390.webp",
+        "shop-station-3-390.webp",
+        "shop-station-4-390.webp",
+        "shop-station-5-390.webp",
+        "shop-station-6-390.webp"
+      ],
+      "stillsLoaded": [
+        "/assets/img/wild-still-hero-390.webp",
+        "/assets/img/wild-still-street-390.webp",
+        "/assets/img/shop-station-1-390.webp",
+        "/assets/img/shop-station-6-390.webp",
+        "/assets/img/shop-station-2-390.webp",
+        "/assets/img/shop-station-3-390.webp",
+        "/assets/img/shop-station-4-390.webp",
+        "/assets/img/shop-station-5-390.webp",
+        "/assets/img/wild-still-step-2.webp",
+        "/assets/img/wild-still-step-3.webp",
+        "/assets/img/wild-still-step-1.webp"
+      ],
+      "oldStills": 0,
+      "errors": []
+    },
+    "reduced-1280": {
+      "chars": 6441,
+      "links": 52,
+      "stationBg": [
+        "shop-station-1-1280.webp",
+        "shop-station-2-1280.webp",
+        "shop-station-3-1280.webp",
+        "shop-station-4-1280.webp",
+        "shop-station-5-1280.webp",
+        "shop-station-6-1280.webp"
+      ],
+      "stillsLoaded": [
+        "/assets/img/wild-still-hero-1280.webp",
+        "/assets/img/wild-still-street-1280.webp",
+        "/assets/img/shop-station-1-1280.webp",
+        "/assets/img/shop-station-2-1280.webp",
+        "/assets/img/shop-station-3-1280.webp",
+        "/assets/img/wild-still-step-2.webp",
+        "/assets/img/wild-still-step-3.webp",
+        "/assets/img/shop-station-4-1280.webp",
+        "/assets/img/shop-station-5-1280.webp",
+        "/assets/img/shop-station-6-1280.webp",
+        "/assets/img/wild-still-step-1.webp"
+      ],
+      "oldStills": 0,
+      "errors": []
+    }
+  },
+  "contrast": {
+    "360-live": {
+      ".glass-eyebrow": 11.61,
+      ".glass-title": 17.67,
+      ".glass-body": 12.95,
+      ".glass-cta .btn-secondary": 5.26,
+      ".street-window h3": 17.53,
+      ".street-window p": 12.8,
+      ".street-window .num": 1.33,
+      ".price-card .amount": 7.07,
+      ".price-card p.desc": 11.2,
+      ".price-card h3": 4.49,
+      ".finale-head h2": 18,
+      ".finale-lede": 13.2,
+      ".station-scene .station-tagline": 13.46
+    },
+    "360-reduced": {
+      ".glass-eyebrow": 11.61,
+      ".glass-title": 17.67,
+      ".glass-body": 12.95,
+      ".glass-cta .btn-secondary": 5.26,
+      ".street-window h3": 17.53,
+      ".street-window p": 12.8,
+      ".street-window .num": 1.33,
+      ".price-card .amount": 7.07,
+      ".price-card p.desc": 11.2,
+      ".price-card h3": 4.49,
+      ".finale-head h2": 17.06,
+      ".finale-lede": 10.78,
+      ".station-scene .station-tagline": 12.77
+    },
+    "390-live": {
+      ".glass-eyebrow": 11.61,
+      ".glass-title": 17.67,
+      ".glass-body": 12.95,
+      ".glass-cta .btn-secondary": 5.26,
+      ".street-window h3": 17.44,
+      ".street-window p": 12.78,
+      ".street-window .num": 1.33,
+      ".price-card .amount": 7.07,
+      ".price-card p.desc": 11.2,
+      ".price-card h3": 11.28,
+      ".finale-head h2": 18,
+      ".finale-lede": 13.2,
+      ".station-scene .station-tagline": 13.46
+    },
+    "390-reduced": {
+      ".glass-eyebrow": 11.61,
+      ".glass-title": 17.67,
+      ".glass-body": 12.95,
+      ".glass-cta .btn-secondary": 5.26,
+      ".street-window h3": 17.44,
+      ".street-window p": 12.78,
+      ".street-window .num": 1.33,
+      ".price-card .amount": 7.07,
+      ".price-card p.desc": 11.2,
+      ".price-card h3": 11.28,
+      ".finale-head h2": 17.04,
+      ".finale-lede": 10.97,
+      ".station-scene .station-tagline": 12.77
+    },
+    "1280-live": {
+      ".glass-eyebrow": 11.62,
+      ".glass-title": 17.34,
+      ".glass-body": 13.12,
+      ".glass-cta .btn-secondary": 5.43,
+      ".street-window h3": 17.98,
+      ".street-window p": 13.13,
+      ".street-window .num": 1.33,
+      ".price-card .amount": 7.07,
+      ".price-card p.desc": 11.2,
+      ".price-card h3": 11.28,
+      ".finale-head h2": 18,
+      ".finale-lede": 13.2,
+      ".station-scene .station-tagline": 13.44
+    },
+    "1280-reduced": {
+      ".glass-eyebrow": 11.62,
+      ".glass-title": 17.34,
+      ".glass-body": 13.12,
+      ".glass-cta .btn-secondary": 5.43,
+      ".street-window h3": 17.93,
+      ".street-window p": 13.13,
+      ".street-window .num": 1.33,
+      ".price-card .amount": 7.07,
+      ".price-card p.desc": 11.2,
+      ".price-card h3": 4.49,
+      ".finale-head h2": 17.45,
+      ".finale-lede": 12.42,
+      ".station-scene .station-tagline": 14.68
+    }
+  },
+  "facts": {
+    "sentencesNow": 176,
+    "added": 48,
+    "newNotInBaselineOrSoT": [
+      "six systems, not a feature list.",
+      "growth mentorship™, smart automation™, authority builder™, business engine™, financial clarity system™, and productivity powerhouse™: each one a real, trademarked system."
+    ],
+    "baselineGone": 29
+  }
+}

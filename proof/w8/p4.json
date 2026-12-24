@@ -1,0 +1,1646 @@
+{
+ "base": "http://127.0.0.1:8881",
+ "tag": "p4",
+ "at": "2026-12-22T19:18:22.311Z",
+ "w1280": {
+  "heavyBeforeScroll": [],
+  "mode": "live",
+  "reason": "",
+  "tier": "1280",
+  "textureBytes": 47884971,
+  "lightmaps": "baked:7:2k",
+  "steps": [
+   "loaded:36",
+   "up-lit:91",
+   "up-dark:135",
+   "env:151",
+   "compiled:168"
+  ],
+  "marks": [
+   0,
+   0.1402,
+   0.2153,
+   0.2903,
+   0.3653,
+   0.4404,
+   0.5154,
+   0.5761,
+   0.6128,
+   0.6392,
+   0.6564
+  ],
+  "geo": {
+   "max": 10661,
+   "ih": 800,
+   "footTop": 10999,
+   "st": {
+    "s1": 1495,
+    "s2": 2295,
+    "s3": 3095,
+    "s4": 3895,
+    "s5": 4695,
+    "s6": 5495
+   },
+   "street": 7198
+  },
+  "stations": [
+   {
+    "name": "hero",
+    "file": "p4-st-1280-hero.png",
+    "key": 0,
+    "cam": [
+     0.5,
+     1.6,
+     4.6,
+     -0.3,
+     1.5,
+     -2,
+     54.167
+    ],
+    "on": {
+     "smart-automation": 0,
+     "authority-builder": 0,
+     "business-engine": 0,
+     "financial-clarity": 0,
+     "productivity-powerhouse": 0,
+     "growth-mentorship": 0
+    },
+    "s": [
+     -0.35,
+     1.68,
+     -2.6
+    ],
+    "sScale": 1,
+    "plate": 1
+   },
+   {
+    "name": "s1",
+    "file": "p4-st-1280-s1.png",
+    "key": 1,
+    "cam": [
+     0.66,
+     1.46,
+     -1.52,
+     0.33,
+     1.08,
+     -2.42,
+     41.112
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 0,
+     "business-engine": 0,
+     "financial-clarity": 0,
+     "productivity-powerhouse": 0,
+     "growth-mentorship": 0
+    },
+    "s": [
+     0.641,
+     1.059,
+     -3.943
+    ],
+    "sScale": 1,
+    "plate": 0
+   },
+   {
+    "name": "s2",
+    "file": "p4-st-1280-s2.png",
+    "key": 2,
+    "cam": [
+     -0.32,
+     1.78,
+     1.62,
+     -0.5,
+     2.3,
+     -1,
+     28.072
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 0,
+     "financial-clarity": 0,
+     "productivity-powerhouse": 0,
+     "growth-mentorship": 0
+    },
+    "s": [
+     1.2,
+     2.84,
+     -5.14
+    ],
+    "sScale": 1,
+    "plate": 0
+   },
+   {
+    "name": "s3",
+    "file": "p4-st-1280-s3.png",
+    "key": 3,
+    "cam": [
+     -1.87,
+     1.62,
+     -1.55,
+     -2.38,
+     1.2,
+     -3.75,
+     54.167
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 0,
+     "productivity-powerhouse": 0,
+     "growth-mentorship": 0
+    },
+    "s": [
+     -1.308,
+     1.835,
+     -4.12
+    ],
+    "sScale": 1,
+    "plate": 0
+   },
+   {
+    "name": "s4",
+    "file": "p4-st-1280-s4.png",
+    "key": 4,
+    "cam": [
+     -0.86,
+     1.78,
+     -1.7,
+     -1,
+     1.14,
+     -2.45,
+     38.74
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 0,
+     "growth-mentorship": 0
+    },
+    "s": [
+     -0.491,
+     0.697,
+     -3.753
+    ],
+    "sScale": 1,
+    "plate": 0
+   },
+   {
+    "name": "s5",
+    "file": "p4-st-1280-s5.png",
+    "key": 5,
+    "cam": [
+     0.5,
+     1.6,
+     -3.5,
+     0.85,
+     1.62,
+     -5.5,
+     41.112
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 0
+    },
+    "s": [
+     1.372,
+     1.935,
+     -5.001
+    ],
+    "sScale": 1,
+    "plate": 0
+   },
+   {
+    "name": "s6",
+    "file": "p4-st-1280-s6.png",
+    "key": 6,
+    "cam": [
+     -0.4,
+     1.38,
+     -0.25,
+     0.3,
+     0.6,
+     -1.15,
+     50.23
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 1
+    },
+    "s": null,
+    "sScale": 0,
+    "plate": 0
+   },
+   {
+    "name": "up1",
+    "file": "p4-st-1280-up1.png",
+    "key": 7,
+    "cam": [
+     -0.1,
+     2.851,
+     -1.7,
+     0.1,
+     0.6,
+     -3.4,
+     63.999
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 1
+    },
+    "s": null,
+    "sScale": 0,
+    "plate": 0
+   },
+   {
+    "name": "up2",
+    "file": "p4-st-1280-up2.png",
+    "key": 7.999,
+    "cam": [
+     0,
+     6.398,
+     -2.101,
+     0,
+     0.3,
+     -2.9,
+     62.002
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 1
+    },
+    "s": [
+     -0.35,
+     1.681,
+     -2.6
+    ],
+    "sScale": 1,
+    "plate": 0
+   },
+   {
+    "name": "over",
+    "file": "p4-st-1280-over.png",
+    "key": 9,
+    "cam": [
+     0.1,
+     9,
+     0.9,
+     0,
+     0.6,
+     -3.1,
+     50
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 1
+    },
+    "s": [
+     -0.35,
+     1.68,
+     -2.6
+    ],
+    "sScale": 1,
+    "plate": 0
+   },
+   {
+    "name": "street",
+    "file": "p4-st-1280-street.png",
+    "key": 10,
+    "cam": [
+     0.3,
+     2.3,
+     10.4,
+     0,
+     3.3,
+     0,
+     50.23
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 1
+    },
+    "s": [
+     -0.35,
+     1.68,
+     -2.6
+    ],
+    "sScale": 1,
+    "plate": 1
+   }
+  ],
+  "frames": [
+   {
+    "i": 0,
+    "y": 0,
+    "key": 0,
+    "mean": 0.1361,
+    "std": 0.1612,
+    "gxgy": 0.757,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-1280-0.png"
+   },
+   {
+    "i": 1,
+    "y": 226,
+    "key": 0.001,
+    "mean": 0.1361,
+    "std": 0.1612,
+    "gxgy": 0.757,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 2,
+    "y": 451,
+    "key": 0.092,
+    "mean": 0.1201,
+    "std": 0.1382,
+    "gxgy": 0.744,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 3,
+    "y": 677,
+    "key": 0.385,
+    "mean": 0.0737,
+    "std": 0.0851,
+    "gxgy": 0.593,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 4,
+    "y": 903,
+    "key": 0.744,
+    "mean": 0.1513,
+    "std": 0.1673,
+    "gxgy": 0.377,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-1280-4.png"
+   },
+   {
+    "i": 5,
+    "y": 1129,
+    "key": 0.966,
+    "mean": 0.2068,
+    "std": 0.2001,
+    "gxgy": 0.384,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 6,
+    "y": 1354,
+    "key": 1,
+    "mean": 0.2084,
+    "std": 0.1992,
+    "gxgy": 0.386,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 7,
+    "y": 1580,
+    "key": 1,
+    "mean": 0.2084,
+    "std": 0.1992,
+    "gxgy": 0.386,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 8,
+    "y": 1806,
+    "key": 1.241,
+    "mean": 0.1991,
+    "std": 0.1908,
+    "gxgy": 0.397,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-1280-8.png"
+   },
+   {
+    "i": 9,
+    "y": 2032,
+    "key": 1.869,
+    "mean": 0.1759,
+    "std": 0.1927,
+    "gxgy": 0.504,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 10,
+    "y": 2257,
+    "key": 2,
+    "mean": 0.1823,
+    "std": 0.1918,
+    "gxgy": 0.51,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 11,
+    "y": 2483,
+    "key": 2.027,
+    "mean": 0.1783,
+    "std": 0.1893,
+    "gxgy": 0.51,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 12,
+    "y": 2709,
+    "key": 2.543,
+    "mean": 0.0772,
+    "std": 0.0743,
+    "gxgy": 0.84,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-1280-12.png"
+   },
+   {
+    "i": 13,
+    "y": 2935,
+    "key": 2.99,
+    "mean": 0.0898,
+    "std": 0.0813,
+    "gxgy": 1.035,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 14,
+    "y": 3160,
+    "key": 3,
+    "mean": 0.0899,
+    "std": 0.0816,
+    "gxgy": 1.04,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 15,
+    "y": 3386,
+    "key": 3.192,
+    "mean": 0.0819,
+    "std": 0.0822,
+    "gxgy": 1.128,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 16,
+    "y": 3612,
+    "key": 3.827,
+    "mean": 0.3983,
+    "std": 0.3364,
+    "gxgy": 1.012,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-1280-16.png"
+   },
+   {
+    "i": 17,
+    "y": 3838,
+    "key": 4,
+    "mean": 0.6783,
+    "std": 0.2593,
+    "gxgy": 1.146,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 18,
+    "y": 4063,
+    "key": 4.014,
+    "mean": 0.6876,
+    "std": 0.2454,
+    "gxgy": 1.217,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 19,
+    "y": 4289,
+    "key": 4.482,
+    "mean": 0.1329,
+    "std": 0.0855,
+    "gxgy": 0.658,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 20,
+    "y": 4515,
+    "key": 4.979,
+    "mean": 0.3357,
+    "std": 0.2471,
+    "gxgy": 1.134,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-1280-20.png"
+   },
+   {
+    "i": 21,
+    "y": 4740,
+    "key": 5,
+    "mean": 0.3357,
+    "std": 0.2474,
+    "gxgy": 1.112,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 22,
+    "y": 4966,
+    "key": 5.147,
+    "mean": 0.266,
+    "std": 0.247,
+    "gxgy": 1.124,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 23,
+    "y": 5192,
+    "key": 5.78,
+    "mean": 0.106,
+    "std": 0.1196,
+    "gxgy": 0.596,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 24,
+    "y": 5418,
+    "key": 6,
+    "mean": 0.0877,
+    "std": 0.1049,
+    "gxgy": 0.926,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-1280-24.png"
+   },
+   {
+    "i": 25,
+    "y": 5643,
+    "key": 6.082,
+    "mean": 0.0867,
+    "std": 0.1045,
+    "gxgy": 0.928,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 26,
+    "y": 5869,
+    "key": 6.644,
+    "mean": 0.1762,
+    "std": 0.2226,
+    "gxgy": 0.562,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 27,
+    "y": 6095,
+    "key": 6.997,
+    "mean": 0.1971,
+    "std": 0.2335,
+    "gxgy": 0.721,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 28,
+    "y": 6321,
+    "key": 7.458,
+    "mean": 0.1105,
+    "std": 0.1686,
+    "gxgy": 0.616,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-1280-28.png"
+   },
+   {
+    "i": 29,
+    "y": 6546,
+    "key": 8.045,
+    "mean": 0.0724,
+    "std": 0.1144,
+    "gxgy": 0.646,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 30,
+    "y": 6772,
+    "key": 8.849,
+    "mean": 0.037,
+    "std": 0.0647,
+    "gxgy": 0.637,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 31,
+    "y": 6998,
+    "key": 10,
+    "mean": 0.1352,
+    "std": 0.1459,
+    "gxgy": 0.546,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 32,
+    "y": 7393,
+    "key": 10,
+    "mean": 0.1352,
+    "std": 0.1459,
+    "gxgy": 0.546,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-1280-32.png"
+   },
+   {
+    "i": 33,
+    "y": 7788,
+    "key": 10,
+    "mean": 0.1352,
+    "std": 0.1459,
+    "gxgy": 0.546,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 34,
+    "y": 8183,
+    "key": 10,
+    "mean": 0.1352,
+    "std": 0.1459,
+    "gxgy": 0.546,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 35,
+    "y": 8578,
+    "key": 10,
+    "mean": 0.1352,
+    "std": 0.1459,
+    "gxgy": 0.546,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 36,
+    "y": 8974,
+    "key": 10,
+    "mean": 0.1352,
+    "std": 0.1459,
+    "gxgy": 0.546,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-1280-36.png"
+   },
+   {
+    "i": 37,
+    "y": 9369,
+    "key": 10,
+    "mean": 0.1352,
+    "std": 0.1459,
+    "gxgy": 0.546,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 38,
+    "y": 9764,
+    "key": 10,
+    "mean": 0.1352,
+    "std": 0.1459,
+    "gxgy": 0.546,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 39,
+    "y": 10159,
+    "key": 10,
+    "mean": 0.1352,
+    "std": 0.1459,
+    "gxgy": 0.546,
+    "blank": false,
+    "streak": false
+   }
+  ],
+  "frameFails": [],
+  "read": [
+   {
+    "n": "top",
+    "y": 0,
+    "file": "p4-read-1280-top.png"
+   },
+   {
+    "n": "s1",
+    "y": 1495,
+    "file": "p4-read-1280-s1.png"
+   },
+   {
+    "n": "s2",
+    "y": 2295,
+    "file": "p4-read-1280-s2.png"
+   },
+   {
+    "n": "s3",
+    "y": 3095,
+    "file": "p4-read-1280-s3.png"
+   },
+   {
+    "n": "s5",
+    "y": 4695,
+    "file": "p4-read-1280-s5.png"
+   },
+   {
+    "n": "s6",
+    "y": 5495,
+    "file": "p4-read-1280-s6.png"
+   },
+   {
+    "n": "pull",
+    "y": 6455,
+    "file": "p4-read-1280-pull.png"
+   },
+   {
+    "n": "street",
+    "y": 7678,
+    "file": "p4-read-1280-street.png"
+   }
+  ],
+  "end": {
+   "mode": "live",
+   "reason": "",
+   "contexts": 1,
+   "frames": 2536,
+   "canvases": 1
+  },
+  "logs": []
+ },
+ "w390": {
+  "heavyBeforeScroll": [],
+  "mode": "live",
+  "reason": "",
+  "tier": "390",
+  "textureBytes": 14330539,
+  "lightmaps": "baked:7:1k",
+  "steps": [
+   "loaded:36",
+   "up-lit:48",
+   "up-dark:59",
+   "env:91",
+   "compiled:109"
+  ],
+  "marks": [
+   0,
+   0.1125,
+   0.1726,
+   0.2328,
+   0.2929,
+   0.353,
+   0.4131,
+   0.4759,
+   0.5204,
+   0.5524,
+   0.5733
+  ],
+  "geo": {
+   "max": 14042,
+   "ih": 844,
+   "footTop": 13748,
+   "st": {
+    "s1": 1580,
+    "s2": 2424,
+    "s3": 3268,
+    "s4": 4112,
+    "s5": 4956,
+    "s6": 5800
+   },
+   "street": 8261
+  },
+  "stations": [
+   {
+    "name": "hero",
+    "file": "p4-st-390-hero.png",
+    "key": 0,
+    "cam": [
+     0.12,
+     1.58,
+     3.7,
+     -0.1,
+     1.62,
+     -2,
+     73.742
+    ],
+    "on": {
+     "smart-automation": 0,
+     "authority-builder": 0,
+     "business-engine": 0,
+     "financial-clarity": 0,
+     "productivity-powerhouse": 0,
+     "growth-mentorship": 0
+    },
+    "s": [
+     -0.35,
+     1.68,
+     -2.6
+    ],
+    "sScale": 1,
+    "plate": 1
+   },
+   {
+    "name": "s1",
+    "file": "p4-st-390-s1.png",
+    "key": 1,
+    "cam": [
+     0.52,
+     1.42,
+     -1.66,
+     0.33,
+     1.1,
+     -2.42,
+     61.93
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 0,
+     "business-engine": 0,
+     "financial-clarity": 0,
+     "productivity-powerhouse": 0,
+     "growth-mentorship": 0
+    },
+    "s": null,
+    "sScale": 0,
+    "plate": 0
+   },
+   {
+    "name": "s2",
+    "file": "p4-st-390-s2.png",
+    "key": 2,
+    "cam": [
+     -0.45,
+     1.82,
+     1.5,
+     -0.5,
+     2.33,
+     -1,
+     61.93
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 0,
+     "financial-clarity": 0,
+     "productivity-powerhouse": 0,
+     "growth-mentorship": 0
+    },
+    "s": null,
+    "sScale": 0,
+    "plate": 0
+   },
+   {
+    "name": "s3",
+    "file": "p4-st-390-s3.png",
+    "key": 3,
+    "cam": [
+     -1.98,
+     1.55,
+     -1.78,
+     -2.38,
+     1.15,
+     -3.75,
+     73.742
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 0,
+     "productivity-powerhouse": 0,
+     "growth-mentorship": 0
+    },
+    "s": null,
+    "sScale": 0,
+    "plate": 0
+   },
+   {
+    "name": "s4",
+    "file": "p4-st-390-s4.png",
+    "key": 4,
+    "cam": [
+     -0.83,
+     1.88,
+     -1.5,
+     -1,
+     1.14,
+     -2.45,
+     61.93
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 0,
+     "growth-mentorship": 0
+    },
+    "s": null,
+    "sScale": 0,
+    "plate": 0
+   },
+   {
+    "name": "s5",
+    "file": "p4-st-390-s5.png",
+    "key": 5,
+    "cam": [
+     0.62,
+     1.6,
+     -3.9,
+     0.85,
+     1.62,
+     -5.5,
+     69.392
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 0
+    },
+    "s": null,
+    "sScale": 0,
+    "plate": 0
+   },
+   {
+    "name": "s6",
+    "file": "p4-st-390-s6.png",
+    "key": 6,
+    "cam": [
+     -0.18,
+     1.45,
+     -0.22,
+     0.22,
+     0.62,
+     -1.1,
+     73.742
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 1
+    },
+    "s": [
+     0.641,
+     1.059,
+     -3.943
+    ],
+    "sScale": 0.275,
+    "plate": 0
+   },
+   {
+    "name": "up1",
+    "file": "p4-st-390-up1.png",
+    "key": 7.002,
+    "cam": [
+     -0.1,
+     2.854,
+     -1.702,
+     0.1,
+     0.6,
+     -3.4,
+     78.002
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 1
+    },
+    "s": null,
+    "sScale": 0,
+    "plate": 0
+   },
+   {
+    "name": "up2",
+    "file": "p4-st-390-up2.png",
+    "key": 7.999,
+    "cam": [
+     0,
+     6.398,
+     -2.101,
+     0,
+     0.3,
+     -2.9,
+     78.002
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 1
+    },
+    "s": [
+     -0.35,
+     1.684,
+     -2.6
+    ],
+    "sScale": 1,
+    "plate": 0
+   },
+   {
+    "name": "over",
+    "file": "p4-st-390-over.png",
+    "key": 9,
+    "cam": [
+     0.1,
+     9,
+     0.9,
+     0,
+     0.6,
+     -3.1,
+     65.002
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 1
+    },
+    "s": [
+     -0.35,
+     1.68,
+     -2.6
+    ],
+    "sScale": 1,
+    "plate": 0
+   },
+   {
+    "name": "street",
+    "file": "p4-st-390-street.png",
+    "key": 10,
+    "cam": [
+     0.2,
+     2.2,
+     10.4,
+     0,
+     3.4,
+     0,
+     73.742
+    ],
+    "on": {
+     "smart-automation": 1,
+     "authority-builder": 1,
+     "business-engine": 1,
+     "financial-clarity": 1,
+     "productivity-powerhouse": 1,
+     "growth-mentorship": 1
+    },
+    "s": [
+     -0.35,
+     1.68,
+     -2.6
+    ],
+    "sScale": 1,
+    "plate": 1
+   }
+  ],
+  "frames": [
+   {
+    "i": 0,
+    "y": 0,
+    "key": 0,
+    "mean": 0.3055,
+    "std": 0.1653,
+    "gxgy": 0.509,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-390-0.png"
+   },
+   {
+    "i": 1,
+    "y": 260,
+    "key": 0.002,
+    "mean": 0.3055,
+    "std": 0.1652,
+    "gxgy": 0.509,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 2,
+    "y": 519,
+    "key": 0.131,
+    "mean": 0.2424,
+    "std": 0.1231,
+    "gxgy": 0.522,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 3,
+    "y": 779,
+    "key": 0.483,
+    "mean": 0.1052,
+    "std": 0.0945,
+    "gxgy": 0.461,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 4,
+    "y": 1039,
+    "key": 0.846,
+    "mean": 0.1474,
+    "std": 0.1495,
+    "gxgy": 0.317,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-390-4.png"
+   },
+   {
+    "i": 5,
+    "y": 1298,
+    "key": 0.996,
+    "mean": 0.1606,
+    "std": 0.1677,
+    "gxgy": 0.343,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 6,
+    "y": 1558,
+    "key": 1,
+    "mean": 0.1607,
+    "std": 0.1681,
+    "gxgy": 0.344,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 7,
+    "y": 1818,
+    "key": 1.068,
+    "mean": 0.1603,
+    "std": 0.1652,
+    "gxgy": 0.351,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 8,
+    "y": 2077,
+    "key": 1.711,
+    "mean": 0.1571,
+    "std": 0.154,
+    "gxgy": 0.482,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-390-8.png"
+   },
+   {
+    "i": 9,
+    "y": 2337,
+    "key": 2,
+    "mean": 0.1404,
+    "std": 0.1457,
+    "gxgy": 0.339,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 10,
+    "y": 2597,
+    "key": 2.012,
+    "mean": 0.1397,
+    "std": 0.1458,
+    "gxgy": 0.335,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 11,
+    "y": 2857,
+    "key": 2.531,
+    "mean": 0.0815,
+    "std": 0.0839,
+    "gxgy": 0.838,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 12,
+    "y": 3116,
+    "key": 2.996,
+    "mean": 0.0785,
+    "std": 0.0774,
+    "gxgy": 1.033,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-390-12.png"
+   },
+   {
+    "i": 13,
+    "y": 3376,
+    "key": 3,
+    "mean": 0.0785,
+    "std": 0.0773,
+    "gxgy": 1.031,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 14,
+    "y": 3636,
+    "key": 3.344,
+    "mean": 0.0783,
+    "std": 0.0782,
+    "gxgy": 1.147,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 15,
+    "y": 3895,
+    "key": 3.956,
+    "mean": 0.3791,
+    "std": 0.3339,
+    "gxgy": 1.146,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 16,
+    "y": 4155,
+    "key": 4,
+    "mean": 0.3954,
+    "std": 0.3388,
+    "gxgy": 1.089,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-390-16.png"
+   },
+   {
+    "i": 17,
+    "y": 4415,
+    "key": 4.182,
+    "mean": 0.3093,
+    "std": 0.2919,
+    "gxgy": 1.298,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 18,
+    "y": 4674,
+    "key": 4.86,
+    "mean": 0.3977,
+    "std": 0.2451,
+    "gxgy": 0.707,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 19,
+    "y": 4934,
+    "key": 5,
+    "mean": 0.4297,
+    "std": 0.2555,
+    "gxgy": 0.674,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 20,
+    "y": 5194,
+    "key": 5.068,
+    "mean": 0.402,
+    "std": 0.2606,
+    "gxgy": 0.731,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-390-20.png"
+   },
+   {
+    "i": 21,
+    "y": 5453,
+    "key": 5.711,
+    "mean": 0.0632,
+    "std": 0.0917,
+    "gxgy": 0.47,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 22,
+    "y": 5713,
+    "key": 6,
+    "mean": 0.0808,
+    "std": 0.0933,
+    "gxgy": 0.853,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 23,
+    "y": 5973,
+    "key": 6.055,
+    "mean": 0.0797,
+    "std": 0.0919,
+    "gxgy": 0.953,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 24,
+    "y": 6232,
+    "key": 6.48,
+    "mean": 0.1093,
+    "std": 0.1668,
+    "gxgy": 0.639,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-390-24.png"
+   },
+   {
+    "i": 25,
+    "y": 6492,
+    "key": 6.929,
+    "mean": 0.2269,
+    "std": 0.216,
+    "gxgy": 0.67,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 26,
+    "y": 6752,
+    "key": 7.112,
+    "mean": 0.2117,
+    "std": 0.2115,
+    "gxgy": 0.684,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 27,
+    "y": 7012,
+    "key": 7.528,
+    "mean": 0.1405,
+    "std": 0.1802,
+    "gxgy": 0.707,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 28,
+    "y": 7271,
+    "key": 7.942,
+    "mean": 0.1214,
+    "std": 0.1571,
+    "gxgy": 0.54,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-390-28.png"
+   },
+   {
+    "i": 29,
+    "y": 7531,
+    "key": 8.497,
+    "mean": 0.1014,
+    "std": 0.1462,
+    "gxgy": 0.599,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 30,
+    "y": 7791,
+    "key": 9.013,
+    "mean": 0.0302,
+    "std": 0.0821,
+    "gxgy": 0.498,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 31,
+    "y": 8050,
+    "key": 10,
+    "mean": 0.1316,
+    "std": 0.1473,
+    "gxgy": 0.532,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 32,
+    "y": 8652,
+    "key": 10,
+    "mean": 0.1316,
+    "std": 0.1473,
+    "gxgy": 0.532,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-390-32.png"
+   },
+   {
+    "i": 33,
+    "y": 9253,
+    "key": 10,
+    "mean": 0.1316,
+    "std": 0.1473,
+    "gxgy": 0.532,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 34,
+    "y": 9855,
+    "key": 10,
+    "mean": 0.1316,
+    "std": 0.1473,
+    "gxgy": 0.532,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 35,
+    "y": 10456,
+    "key": 10,
+    "mean": 0.1316,
+    "std": 0.1473,
+    "gxgy": 0.532,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 36,
+    "y": 11057,
+    "key": 10,
+    "mean": 0.1316,
+    "std": 0.1473,
+    "gxgy": 0.532,
+    "blank": false,
+    "streak": false,
+    "file": "p4-fr-390-36.png"
+   },
+   {
+    "i": 37,
+    "y": 11659,
+    "key": 10,
+    "mean": 0.1316,
+    "std": 0.1473,
+    "gxgy": 0.532,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 38,
+    "y": 12260,
+    "key": 10,
+    "mean": 0.1316,
+    "std": 0.1473,
+    "gxgy": 0.532,
+    "blank": false,
+    "streak": false
+   },
+   {
+    "i": 39,
+    "y": 12862,
+    "key": 10,
+    "mean": 0.1316,
+    "std": 0.1473,
+    "gxgy": 0.532,
+    "blank": false,
+    "streak": false
+   }
+  ],
+  "frameFails": [],
+  "read": [
+   {
+    "n": "top",
+    "y": 0,
+    "file": "p4-read-390-top.png"
+   },
+   {
+    "n": "s1",
+    "y": 1580,
+    "file": "p4-read-390-s1.png"
+   },
+   {
+    "n": "s2",
+    "y": 2424,
+    "file": "p4-read-390-s2.png"
+   },
+   {
+    "n": "s3",
+    "y": 3268,
+    "file": "p4-read-390-s3.png"
+   },
+   {
+    "n": "s5",
+    "y": 4956,
+    "file": "p4-read-390-s5.png"
+   },
+   {
+    "n": "s6",
+    "y": 5800,
+    "file": "p4-read-390-s6.png"
+   },
+   {
+    "n": "pull",
+    "y": 6813,
+    "file": "p4-read-390-pull.png"
+   },
+   {
+    "n": "street",
+    "y": 8767,
+    "file": "p4-read-390-street.png"
+   }
+  ],
+  "end": {
+   "mode": "live",
+   "reason": "",
+   "contexts": 1,
+   "frames": 2592,
+   "canvases": 1
+  },
+  "logs": []
+ },
+ "perf": {
+  "cpu": "4x",
+  "frames": 1860,
+  "p95": 18.4,
+  "worldP95": 18.3,
+  "longest": 65,
+  "over100": [],
+  "longtasks": 3,
+  "mode": "live",
+  "reason": "",
+  "dpr": 1.5,
+  "textureBytes": 22559539,
+  "steps": [
+   "loaded:114",
+   "up-lit:159",
+   "up-dark:191",
+   "env:232",
+   "compiled:264"
+  ],
+  "logs": []
+ }
+}

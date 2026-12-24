@@ -43,7 +43,61 @@
   text-transform: uppercase;
 }
 
-/* Crane band: pinned scrub scene + the six system names lighting up. */
+/* Home signature: the wordmark the jet flies through (js/motion-bands.js
+ * wordmarkScene). A dark stage with one low pool of blue under the word, so
+ * the glass and steel have something to sit in. The still is a frame of
+ * the same composition: it is what no JS, reduced motion and no WebGL see. */
+.band3d--wordmark {
+  height: clamp(460px, 84svh, 860px);
+  padding: 0;
+  background:
+    radial-gradient(60% 46% at 50% 62%, rgba(29, 95, 191, 0.22), transparent 70%),
+    radial-gradient(120% 80% at 50% 0%, rgba(11, 42, 85, 0.35), transparent 60%),
+    var(--paper);
+}
+
+.band3d-still,
+.band3d-still img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Rendered only where the scene will not run. A lazy image that is not
+ * rendered is never fetched; shown by default, Chrome fetched the phone
+ * still before the first scroll (it sits inside the lazy-load distance),
+ * 75 KB on every visit that then draws the live scene over it. */
+.band3d--wordmark .band3d-still { display: none; }
+
+@media (scripting: none), (prefers-reduced-motion: reduce) {
+  .band3d--wordmark .band3d-still { display: block; }
+}
+
+html.no-webgl .band3d--wordmark .band3d-still { display: block; }
+
+/* The haze and the floor's reflection both run to the canvas's foot; cut
+ * there, they drew a hard line on the seam with "How it works" (r4b iter3,
+ * phone). Faded over the last fifth, the light runs out instead of ending. */
+.band3d--wordmark .band3d-stage {
+  -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent);
+  mask-image: linear-gradient(to bottom, #000 80%, transparent);
+}
+
+/* Phone: cropped to the word. min(600px, 80svh) left STRA / DIGI low in a
+ * 600 px band with half of it empty (R6 judge, pairs 007-009). The height
+ * follows the width because the scene's fit is width-bound (9% side
+ * margins): 0.78 of the width is the stacked block plus the jet's dip and
+ * the start of the reflection (js/motion-bands.js wordmarkScene, R7). */
+@media (max-width: 699px) {
+  .band3d--wordmark { height: 78vw; }
+}
+
+/* Crane band: the crane has its own box in the grid, never behind copy.
+ * As a full-bleed backdrop the mast and jib ran through the headline and
+ * the six name cards at every width. */
 .band3d--crane {
   border: 0;
   padding: 0;
@@ -57,96 +111,203 @@
   overflow: hidden;
 }
 
+/* No height until the script has a scene to put in it (.has-scene), so no
+ * JS, no WebGL or a failed module leaves words only, not an empty box. */
 .band3d--crane .band3d-stage {
-  position: absolute;
-  inset: 0;
+  position: relative;
+  inset: auto;
+  min-width: 0;
+  height: 0;
+  /* overflow hidden zeroes the automatic minimum size, so the canvas's
+   * inline pixel size cannot stop the box shrinking on resize. */
+  overflow: hidden;
 }
 
 .crane-copy {
   position: relative;
-  z-index: 2;
-  padding-top: 3.5rem;
 }
 
 .crane-copy .section-head {
   margin-bottom: 0;
 }
 
+/* Two columns by three rows: the names mirror the wall being built. */
 .crane-systems {
-  position: relative;
-  z-index: 2;
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 0.4rem;
-  max-width: 340px;
 }
 
 .crane-systems li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+  min-width: 0;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 1.02rem;
-  padding: 0.5rem 0.9rem;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  padding: 0.55rem 0.75rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--line);
-  color: var(--ink-soft);
+  color: var(--ink);
   background: color-mix(in srgb, var(--paper) 72%, transparent);
-  opacity: 0.45;
-  transform: translateX(-6px);
   transition: opacity 0.35s var(--ease), transform 0.35s var(--ease),
     border-color 0.35s var(--ease), color 0.35s var(--ease);
 }
 
-.crane-systems li.is-placed {
+/* Dimmed only once a scene exists to light them again. */
+.band3d--crane.has-scene .crane-systems li {
+  color: var(--ink-soft);
+  opacity: 0.45;
+  transform: translateX(-6px);
+}
+
+.band3d--crane .crane-systems li.is-placed {
   opacity: 1;
   transform: translateX(0);
   color: var(--ink);
   border-color: var(--blue-500);
 }
 
-.crane-systems li.is-placed::after {
+/* The tick holds its space before it shows: added only on lighting, it
+ * rewrapped narrow cards and moved the page mid-swipe. */
+.crane-systems li::after {
   content: "✓";
-  float: right;
   color: var(--green-600);
   font-weight: 800;
+  visibility: hidden;
+}
+
+.crane-systems li.is-placed::after {
+  visibility: visible;
 }
 
 .crane-grid {
-  position: relative;
-  z-index: 2;
   display: grid;
-  gap: 1.5rem;
-  align-items: end;
-  padding-bottom: 3rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
 }
 
-@media (min-width: 900px) {
-  .crane-grid {
-    grid-template-columns: 1fr auto;
-    align-items: center;
-  }
+/* Under 768 (the width the script stops pinning): words, crane, names in
+ * page flow. Stage and names stay close so both are on screen together. */
+@media (max-width: 767px) {
+  .band3d--crane .band3d-pin { min-height: 0; }
+  /* bottom room is for the relay chip, which sits there on small phones;
+   * top room for where it sits from 641 up */
+  .crane-grid { padding-top: 4.25rem; padding-bottom: 4.75rem; }
+  .band3d--crane.has-scene .band3d-stage { height: min(270px, 40svh); }
+  .crane-systems li { font-size: 0.8rem; padding: 0.45rem 0.6rem; }
 }
 
-/* On phones the copy owns the top of the pin and the 3D scene plays in
- * the bottom half - full-bleed backdrop put the carried block straight
- * through the headline (caught in the mobile capture pass). */
+/* "Powerhouse" plus the tick has to fit a 137px card at 320. */
+@media (max-width: 360px) {
+  .crane-systems li { font-size: 0.76rem; padding: 0.45rem 0.5rem; }
+}
+
 @media (max-width: 640px) {
   .band3d--plane { height: 240px; }
   .band3d-ghost { font-size: 3.2rem; }
-  .crane-systems { max-width: none; }
-  .band3d--crane .band3d-stage { top: 52%; }
-  .band3d--crane .band3d-pin { align-content: start; }
-  .crane-copy { padding-top: 5.5rem; }
 }
 
-/* No WebGL: bands collapse to quiet strips; the crane's labels remain. */
+/* Pinned widths: words and names on the left, the crane owns the right.
+ * The empty first and last rows centre the text pair against the stage. */
+@media (min-width: 768px) {
+  /* top padding clears the 69px sticky header that covers a pinned section */
+  .crane-grid { padding-top: 5rem; padding-bottom: 2rem; }
+  .band3d--crane.has-scene .crane-grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-rows: 1fr auto auto 1fr;
+    grid-template-areas: ". stage" "copy stage" "list stage" ". stage";
+    column-gap: 2.5rem;
+    row-gap: 0;
+  }
+  .has-scene .crane-copy { grid-area: copy; }
+  .has-scene .crane-systems { grid-area: list; margin-top: 1.75rem; }
+  .band3d--crane.has-scene .band3d-stage {
+    grid-area: stage;
+    align-self: center;
+    /* explicit: an aspect-ratio grid item does not stretch, and an empty
+     * one would measure 0 wide before the canvas exists */
+    width: 100%;
+    height: auto;
+    aspect-ratio: 5 / 4;
+    max-height: calc(100svh - 10rem);
+  }
+}
+
+/* Short laptop windows: the pinned column has to fit under the header. */
+@media (min-width: 768px) and (max-height: 700px) {
+  .band3d--crane .section-head h2 { font-size: 2rem; }
+  .band3d--crane .section-head p:not(.eyebrow) { font-size: 1rem; }
+  .has-scene .crane-systems { margin-top: 1rem; }
+  .crane-systems li { font-size: 0.85rem; padding: 0.4rem 0.6rem; }
+}
+
+/* Landscape phones land in the pinned layout with ~390px of height. */
+@media (min-width: 768px) and (max-height: 500px) {
+  .crane-grid { padding-top: 4.75rem; padding-bottom: 0.75rem; }
+  .band3d--crane .section-head h2 { font-size: 1.4rem; }
+  .band3d--crane .section-head p { display: none; }
+  .band3d--crane.has-scene .band3d-stage { max-height: calc(100svh - 6rem); }
+}
+
+/* No WebGL: the band collapses to a quiet strip; the names remain. */
 html.no-webgl .band3d--plane { height: 160px; }
 html.no-webgl .band3d--crane .band3d-pin { min-height: 0; padding: 4rem 0; }
-html.no-webgl .crane-systems li { opacity: 1; transform: none; color: var(--ink); }
 
 @media (prefers-reduced-motion: reduce) {
   .crane-systems li { transition: none; }
+}
+
+/* R6-C: the still of the finished build, in the same steel and glass, for
+ * every path where the scene will not run. Not rendered otherwise, so the
+ * lazy image is never fetched by a visitor who gets the live build. */
+.band3d--crane .band3d-still { display: none; }
+/* The still carries the band's gradient baked in; where the no-JS layout
+ * puts it on a different part of that gradient its edge drew a faint box
+ * (after-1280-nojs). Feathered edges let it sink into the page instead. */
+.band3d--crane .band3d-still img {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent),
+    linear-gradient(to bottom, transparent, #000 7%, #000 93%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent),
+    linear-gradient(to bottom, transparent, #000 7%, #000 93%, transparent);
+  mask-composite: intersect;
+}
+@media (prefers-reduced-motion: reduce) {
+  .band3d--crane .band3d-still { display: block; }
+}
+html.no-webgl .band3d--crane .band3d-still { display: block; }
+
+/* No JS: has-scene never arrives, so the stage would stay 0 tall. Give it
+ * the scene's own box and, from 768 up, the same two-column layout. */
+@media (scripting: none) {
+  .band3d--crane .band3d-still { display: block; }
+  .band3d--crane .band3d-stage { height: min(270px, 40svh); }
+}
+@media (scripting: none) and (min-width: 768px) {
+  .band3d--crane .band3d-pin { min-height: 0; }
+  .band3d--crane .crane-grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-rows: 1fr auto auto 1fr;
+    grid-template-areas: ". stage" "copy stage" "list stage" ". stage";
+    column-gap: 2.5rem;
+    row-gap: 0;
+  }
+  .band3d--crane .crane-copy { grid-area: copy; }
+  .band3d--crane .crane-systems { grid-area: list; margin-top: 1.75rem; }
+  .band3d--crane .band3d-stage {
+    grid-area: stage;
+    align-self: center;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 5 / 4;
+  }
 }
 
 /* Map band (contact): dotted service area with real-place pins. */
@@ -349,6 +510,18 @@ a.relay-chip:hover {
   .band3d--crane .relay-chip { top: auto; bottom: 0.9rem; }
 }
 
+/* Touch: the chip is a link, so it gets a full 44 px thumb target and a
+ * pressed state in place of the hover it cannot have. Height comes from
+ * min-height, not padding, so the visible type size is unchanged. */
+@media (hover: none) and (pointer: coarse) {
+  .relay-chip { min-height: 44px; }
+  a.relay-chip:active {
+    border-color: var(--blue-500);
+    color: var(--ink);
+    background: color-mix(in srgb, var(--paper) 96%, transparent);
+  }
+}
+
 /* Ambient layer (js/ambience.js): motes + aurora in dark sections. */
 .ambient {
   position: relative;
@@ -371,4 +544,84 @@ a.relay-chip:hover {
 .mission-band .container {
   position: relative;
   z-index: 2;
+}
+
+/* Hand-off from the wordmark band into "How it works" (R4: "the band leads
+ * into the next section ... with a shared light"). js/motion-bands.js adds
+ * .band-handoff and drives --handoff 0 -> 1 as this section arrives, the
+ * same progress that lifts and brightens the letters. The band's blue pool
+ * continues over the seam, and a band of the jet's light (#cfe4ff, its
+ * point light) sweeps across the heading once. Without JS the class is
+ * never added and the heading is plain ink. */
+.band-handoff {
+  position: relative;
+  isolation: isolate;
+}
+
+.band-handoff::before {
+  content: "";
+  position: absolute;
+  /* Reaches 180 px up over the band's foot, so the pool straddles the seam
+   * instead of starting at full strength on it (r4b iter1: a visible edge
+   * at the section's top on the phone). */
+  inset: -180px 0 auto;
+  height: 520px;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(50% 50% at 50% 40%, rgba(29, 95, 191, 0.26), transparent 72%);
+  opacity: calc(0.35 + 0.65 * var(--handoff, 0));
+}
+
+.band-handoff .section-head h2 {
+  /* 300% wide, so the bright stop starts and ends off the glyphs. */
+  background: linear-gradient(100deg, var(--ink) 42%, #cfe4ff 49%, var(--blue-500) 51%, var(--ink) 58%) 0 0 / 300% 100%;
+  background-position-x: calc(100% - 100% * var(--handoff, 1));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  /* drop-shadow, not text-shadow: a text-shadow paints over a text-clipped
+   * background and greys the glyphs. */
+  filter: drop-shadow(0 0 22px rgba(78, 140, 232, calc(0.5 * var(--handoff, 0))));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .band-handoff .section-head h2 {
+    background: none;
+    color: var(--ink);
+    filter: none;
+  }
+}
+
+/* R5 (M30): contact flash as each system block lands. The crane already
+ * toggles .is-placed when a block settles (motion-bands.js craneScene);
+ * this gives that instant weight: a hard offset shadow and a chrome rim
+ * that flare and settle, the hero ring's steel-and-blue, no new asset.
+ * It replays on scroll-back because the class does, which keeps it bound
+ * to the scroll like the build itself. */
+@keyframes crane-land-flash {
+  0% {
+    background: linear-gradient(135deg, #f4f7ff 0%, #9fc0f2 38%, #2b5fae 100%);
+    color: #06101f;
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.6), inset 0 1px 0 #ffffff, 0 0 26px rgba(78, 140, 232, 0.75);
+    transform: translate(-3px, -3px);
+  }
+  /* Gradients do not interpolate, so the chrome is held explicitly for
+   * the first 30% (about 0.27 s) and then cut: a flash, not a fade. */
+  30% {
+    background: linear-gradient(135deg, #f4f7ff 0%, #9fc0f2 38%, #2b5fae 100%);
+    color: #06101f;
+  }
+  31% {
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 0 14px rgba(78, 140, 232, 0.5);
+    transform: translate(0, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0), inset 0 1px 0 rgba(255, 255, 255, 0), 0 0 0 rgba(78, 140, 232, 0);
+  }
+}
+.band3d--crane.has-scene .crane-systems li.is-placed {
+  animation: crane-land-flash 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .band3d--crane.has-scene .crane-systems li.is-placed { animation: none; }
 }

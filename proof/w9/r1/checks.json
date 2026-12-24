@@ -1,0 +1,822 @@
+{
+  "layout": {
+    "360": {
+      "first": {
+        "vh": 844,
+        "poster": {
+          "top": 61,
+          "bottom": 464,
+          "left": 0,
+          "right": 360
+        },
+        "eyebrow": {
+          "top": 472,
+          "bottom": 508,
+          "left": 20,
+          "right": 340
+        },
+        "title": {
+          "top": 516,
+          "bottom": 576,
+          "left": 20,
+          "right": 340
+        },
+        "body": {
+          "top": 585,
+          "bottom": 672,
+          "left": 20,
+          "right": 340
+        },
+        "btns": [
+          {
+            "t": "Book a free session",
+            "bottom": 741,
+            "w": 156,
+            "h": 52
+          },
+          {
+            "t": "See the six systems",
+            "bottom": 741,
+            "w": 156,
+            "h": 52
+          }
+        ],
+        "railTop": 787,
+        "ctaAboveFold": true
+      },
+      "t6": {
+        "targets": 45,
+        "under44": 2,
+        "list": [
+          {
+            "t": "Authority Builder™ →",
+            "w": 313,
+            "h": 39
+          },
+          {
+            "t": "Business Engine™ →",
+            "w": 298,
+            "h": 39
+          }
+        ]
+      },
+      "overflow": 0,
+      "scroll": {
+        "steps": 31,
+        "endY": 15303,
+        "total": 15303,
+        "maxStuck": 0,
+        "reachedEnd": true
+      },
+      "homeY": 0,
+      "errors": []
+    },
+    "390": {
+      "first": {
+        "vh": 844,
+        "poster": {
+          "top": 61,
+          "bottom": 498,
+          "left": 0,
+          "right": 390
+        },
+        "eyebrow": {
+          "top": 506,
+          "bottom": 524,
+          "left": 20,
+          "right": 370
+        },
+        "title": {
+          "top": 532,
+          "bottom": 593,
+          "left": 20,
+          "right": 370
+        },
+        "body": {
+          "top": 603,
+          "bottom": 668,
+          "left": 20,
+          "right": 370
+        },
+        "btns": [
+          {
+            "t": "Book a free session",
+            "bottom": 736,
+            "w": 171,
+            "h": 52
+          },
+          {
+            "t": "See the six systems",
+            "bottom": 736,
+            "w": 171,
+            "h": 52
+          }
+        ],
+        "railTop": 787,
+        "ctaAboveFold": true
+      },
+      "t6": {
+        "targets": 45,
+        "under44": 3,
+        "list": [
+          {
+            "t": "Smart Automation™ →",
+            "w": 345,
+            "h": 40
+          },
+          {
+            "t": "Authority Builder™ →",
+            "w": 323,
+            "h": 40
+          },
+          {
+            "t": "Business Engine™ →",
+            "w": 308,
+            "h": 40
+          }
+        ]
+      },
+      "overflow": 0,
+      "scroll": {
+        "steps": 31,
+        "endY": 15104,
+        "total": 15104,
+        "maxStuck": 0,
+        "reachedEnd": true
+      },
+      "homeY": 0,
+      "errors": []
+    },
+    "768": {
+      "first": {
+        "vh": 1024,
+        "poster": {
+          "top": 61,
+          "bottom": 1025,
+          "left": 0,
+          "right": 768
+        },
+        "eyebrow": {
+          "top": 618,
+          "bottom": 639,
+          "left": 32,
+          "right": 640
+        },
+        "title": {
+          "top": 655,
+          "bottom": 753,
+          "left": 32,
+          "right": 566
+        },
+        "body": {
+          "top": 773,
+          "bottom": 867,
+          "left": 32,
+          "right": 608
+        },
+        "btns": [
+          {
+            "t": "Book a free session",
+            "bottom": 953,
+            "w": 186,
+            "h": 54
+          },
+          {
+            "t": "See the six systems",
+            "bottom": 953,
+            "w": 188,
+            "h": 54
+          }
+        ],
+        "railTop": 967,
+        "ctaAboveFold": true
+      },
+      "t6": {
+        "targets": 45,
+        "under44": 0,
+        "list": []
+      },
+      "overflow": 0,
+      "scroll": {
+        "steps": 30,
+        "endY": 14771,
+        "total": 14771,
+        "maxStuck": 0,
+        "reachedEnd": true
+      },
+      "homeY": 0,
+      "errors": []
+    },
+    "1280": {
+      "first": {
+        "vh": 800,
+        "poster": {
+          "top": 61,
+          "bottom": 801,
+          "left": 0,
+          "right": 1280
+        },
+        "eyebrow": {
+          "top": 306,
+          "bottom": 327,
+          "left": 72,
+          "right": 680
+        },
+        "title": {
+          "top": 343,
+          "bottom": 545,
+          "left": 72,
+          "right": 680
+        },
+        "body": {
+          "top": 565,
+          "bottom": 659,
+          "left": 72,
+          "right": 648
+        },
+        "btns": [
+          {
+            "t": "Book a free session",
+            "bottom": 745,
+            "w": 186,
+            "h": 54
+          },
+          {
+            "t": "See the six systems",
+            "bottom": 745,
+            "w": 188,
+            "h": 54
+          }
+        ],
+        "railTop": 238,
+        "ctaAboveFold": true
+      },
+      "t6": {
+        "targets": 51,
+        "under44": 6,
+        "list": [
+          {
+            "t": "Home",
+            "w": 42,
+            "h": 25
+          },
+          {
+            "t": "Systems",
+            "w": 61,
+            "h": 25
+          },
+          {
+            "t": "Pricing",
+            "w": 50,
+            "h": 25
+          },
+          {
+            "t": "About",
+            "w": 43,
+            "h": 25
+          },
+          {
+            "t": "Blog",
+            "w": 33,
+            "h": 25
+          },
+          {
+            "t": "Contact",
+            "w": 55,
+            "h": 25
+          }
+        ]
+      },
+      "overflow": 0,
+      "scroll": {
+        "steps": 23,
+        "endY": 11142,
+        "total": 11142,
+        "maxStuck": 0,
+        "reachedEnd": true
+      },
+      "homeY": 0,
+      "errors": []
+    },
+    "1920": {
+      "first": {
+        "vh": 1080,
+        "poster": {
+          "top": 61,
+          "bottom": 1081,
+          "left": 0,
+          "right": 1920
+        },
+        "eyebrow": {
+          "top": 544,
+          "bottom": 566,
+          "left": 392,
+          "right": 1000
+        },
+        "title": {
+          "top": 582,
+          "bottom": 805,
+          "left": 392,
+          "right": 1000
+        },
+        "body": {
+          "top": 825,
+          "bottom": 919,
+          "left": 392,
+          "right": 968
+        },
+        "btns": [
+          {
+            "t": "Book a free session",
+            "bottom": 1005,
+            "w": 186,
+            "h": 54
+          },
+          {
+            "t": "See the six systems",
+            "bottom": 1005,
+            "w": 188,
+            "h": 54
+          }
+        ],
+        "railTop": 378,
+        "ctaAboveFold": true
+      },
+      "t6": {
+        "targets": 51,
+        "under44": 6,
+        "list": [
+          {
+            "t": "Home",
+            "w": 42,
+            "h": 25
+          },
+          {
+            "t": "Systems",
+            "w": 61,
+            "h": 25
+          },
+          {
+            "t": "Pricing",
+            "w": 50,
+            "h": 25
+          },
+          {
+            "t": "About",
+            "w": 43,
+            "h": 25
+          },
+          {
+            "t": "Blog",
+            "w": 33,
+            "h": 25
+          },
+          {
+            "t": "Contact",
+            "w": 55,
+            "h": 25
+          }
+        ]
+      },
+      "overflow": 0,
+      "scroll": {
+        "steps": 27,
+        "endY": 13495,
+        "total": 13495,
+        "maxStuck": 0,
+        "reachedEnd": true
+      },
+      "homeY": 0,
+      "errors": []
+    }
+  },
+  "kb": {
+    "390": {
+      "visibleFocusable": 45,
+      "reached": 45,
+      "inDomOrder": true,
+      "first": [
+        "See the six systems",
+        "Stradigi home",
+        "Toggle menu"
+      ],
+      "oldDefinitionCount": 58,
+      "notCounted": [
+        "Home",
+        "Systems",
+        "Pricing",
+        "About",
+        "Blog",
+        "Contact",
+        "Book a free session",
+        "Home",
+        "Systems",
+        "Pricing",
+        "About",
+        "Blog",
+        "Contact",
+        "Book a free session"
+      ],
+      "noRingOrOffscreen": [
+        {
+          "k": "12",
+          "t": "Smart Automation™ →",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "13",
+          "t": "AI-powered tools that sa",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "14",
+          "t": "Authority Builder™ →",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "15",
+          "t": "Local visibility, review",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "16",
+          "t": "Business Engine™ →",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "17",
+          "t": "All-in-one automation an",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "18",
+          "t": "Financial Clarity System",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "19",
+          "t": "Bookkeeping and financia",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "20",
+          "t": "Productivity Powerhouse™",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "21",
+          "t": "Organize and optimize yo",
+          "ring": true,
+          "on": false
+        }
+      ],
+      "badCount": 33
+    },
+    "1280": {
+      "visibleFocusable": 51,
+      "reached": 51,
+      "inDomOrder": true,
+      "first": [
+        "See the six systems",
+        "Stradigi home",
+        "Home"
+      ],
+      "oldDefinitionCount": 58,
+      "notCounted": [
+        "",
+        "Home",
+        "Systems",
+        "Pricing",
+        "About",
+        "Blog",
+        "Contact",
+        "Book a free session"
+      ],
+      "noRingOrOffscreen": [
+        {
+          "k": "18",
+          "t": "Smart Automation™ →",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "19",
+          "t": "AI-powered tools that sa",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "20",
+          "t": "Authority Builder™ →",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "21",
+          "t": "Local visibility, review",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "22",
+          "t": "Business Engine™ →",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "23",
+          "t": "All-in-one automation an",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "24",
+          "t": "Financial Clarity System",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "25",
+          "t": "Bookkeeping and financia",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "26",
+          "t": "Productivity Powerhouse™",
+          "ring": true,
+          "on": false
+        },
+        {
+          "k": "27",
+          "t": "Organize and optimize yo",
+          "ring": true,
+          "on": false
+        }
+      ],
+      "badCount": 24
+    }
+  },
+  "paint": {
+    "390": {
+      "medianPoster": 1400,
+      "medianTitle": 1400,
+      "medianTitleWithFonts": 1680,
+      "medianFcp": 1400,
+      "runs": [
+        {
+          "poster": 1396,
+          "title": 1396,
+          "titleWithFonts": 1689,
+          "fcp": 1396,
+          "lcp": 1396,
+          "still": [
+            {
+              "n": "wild-still-hero-390.webp",
+              "end": 1058,
+              "kb": 30
+            },
+            {
+              "n": "wild-still-street-390.webp",
+              "end": 1522,
+              "kb": 3
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        },
+        {
+          "poster": 1400,
+          "title": 1400,
+          "titleWithFonts": 1675,
+          "fcp": 1400,
+          "lcp": 1400,
+          "still": [
+            {
+              "n": "wild-still-hero-390.webp",
+              "end": 1060,
+              "kb": 30
+            },
+            {
+              "n": "wild-still-street-390.webp",
+              "end": 1518,
+              "kb": 3
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        },
+        {
+          "poster": 1404,
+          "title": 1404,
+          "titleWithFonts": 1680,
+          "fcp": 1404,
+          "lcp": 1404,
+          "still": [
+            {
+              "n": "wild-still-hero-390.webp",
+              "end": 1045,
+              "kb": 30
+            },
+            {
+              "n": "wild-still-street-390.webp",
+              "end": 1517,
+              "kb": 3
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        }
+      ]
+    },
+    "1280": {
+      "medianPoster": 1456,
+      "medianTitle": 1456,
+      "medianTitleWithFonts": 1724,
+      "medianFcp": 1456,
+      "runs": [
+        {
+          "poster": 1464,
+          "title": 1464,
+          "titleWithFonts": 1721,
+          "fcp": 1464,
+          "lcp": 1464,
+          "still": [
+            {
+              "n": "wild-still-hero-1280.webp",
+              "end": 894,
+              "kb": 22
+            },
+            {
+              "n": "wild-still-street-1280.webp",
+              "end": 1575,
+              "kb": 5
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        },
+        {
+          "poster": 1456,
+          "title": 1456,
+          "titleWithFonts": 1732,
+          "fcp": 1456,
+          "lcp": 1456,
+          "still": [
+            {
+              "n": "wild-still-hero-1280.webp",
+              "end": 897,
+              "kb": 22
+            },
+            {
+              "n": "wild-still-street-1280.webp",
+              "end": 1574,
+              "kb": 5
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        },
+        {
+          "poster": 1448,
+          "title": 1448,
+          "titleWithFonts": 1724,
+          "fcp": 1448,
+          "lcp": 1448,
+          "still": [
+            {
+              "n": "wild-still-hero-1280.webp",
+              "end": 866,
+              "kb": 22
+            },
+            {
+              "n": "wild-still-street-1280.webp",
+              "end": 1589,
+              "kb": 5
+            }
+          ],
+          "heavyBeforeScroll": 0,
+          "errors": []
+        }
+      ]
+    }
+  },
+  "tiers": {
+    "nojs-390": {
+      "chars": 6257,
+      "links": 52,
+      "stationBg": [
+        "shop-station-1-390.webp",
+        "shop-station-2-390.webp",
+        "shop-station-3-390.webp",
+        "shop-station-4-390.webp",
+        "shop-station-5-390.webp",
+        "shop-station-6-390.webp"
+      ],
+      "stillsLoaded": [
+        "/assets/img/wild-still-hero-390.webp",
+        "/assets/img/wild-still-street-390.webp",
+        "/assets/img/shop-station-1-390.webp",
+        "/assets/img/shop-station-4-390.webp",
+        "/assets/img/shop-station-2-390.webp",
+        "/assets/img/shop-station-3-390.webp",
+        "/assets/img/shop-station-5-390.webp",
+        "/assets/img/shop-station-6-390.webp"
+      ],
+      "oldStills": 0,
+      "errors": []
+    },
+    "nojs-1280": {
+      "chars": 6441,
+      "links": 52,
+      "stationBg": [
+        "shop-station-1-1280.webp",
+        "shop-station-2-1280.webp",
+        "shop-station-3-1280.webp",
+        "shop-station-4-1280.webp",
+        "shop-station-5-1280.webp",
+        "shop-station-6-1280.webp"
+      ],
+      "stillsLoaded": [
+        "/assets/img/wild-still-hero-1280.webp",
+        "/assets/img/wild-still-street-1280.webp",
+        "/assets/img/shop-station-1-1280.webp",
+        "/assets/img/shop-station-2-1280.webp",
+        "/assets/img/shop-station-3-1280.webp",
+        "/assets/img/shop-station-4-1280.webp",
+        "/assets/img/shop-station-5-1280.webp",
+        "/assets/img/shop-station-6-1280.webp"
+      ],
+      "oldStills": 0,
+      "errors": []
+    },
+    "reduced-390": {
+      "chars": 6257,
+      "links": 52,
+      "stationBg": [
+        "shop-station-1-390.webp",
+        "shop-station-2-390.webp",
+        "shop-station-3-390.webp",
+        "shop-station-4-390.webp",
+        "shop-station-5-390.webp",
+        "shop-station-6-390.webp"
+      ],
+      "stillsLoaded": [
+        "/assets/img/wild-still-hero-390.webp",
+        "/assets/img/wild-still-street-390.webp",
+        "/assets/img/shop-station-1-390.webp",
+        "/assets/img/shop-station-2-390.webp",
+        "/assets/img/shop-station-3-390.webp",
+        "/assets/img/shop-station-4-390.webp",
+        "/assets/img/shop-station-5-390.webp",
+        "/assets/img/shop-station-6-390.webp"
+      ],
+      "oldStills": 0,
+      "errors": []
+    },
+    "reduced-1280": {
+      "chars": 6441,
+      "links": 52,
+      "stationBg": [
+        "shop-station-1-1280.webp",
+        "shop-station-2-1280.webp",
+        "shop-station-3-1280.webp",
+        "shop-station-4-1280.webp",
+        "shop-station-5-1280.webp",
+        "shop-station-6-1280.webp"
+      ],
+      "stillsLoaded": [
+        "/assets/img/wild-still-hero-1280.webp",
+        "/assets/img/wild-still-street-1280.webp",
+        "/assets/img/shop-station-1-1280.webp",
+        "/assets/img/shop-station-2-1280.webp",
+        "/assets/img/shop-station-3-1280.webp",
+        "/assets/img/shop-station-4-1280.webp",
+        "/assets/img/shop-station-5-1280.webp",
+        "/assets/img/shop-station-6-1280.webp"
+      ],
+      "oldStills": 0,
+      "errors": []
+    }
+  },
+  "facts": {
+    "sentencesNow": 176,
+    "added": 50,
+    "newNotInBaselineOrSoT": [
+      "work on your business.",
+      "not in your business.",
+      "six systems, not a feature list.",
+      "growth mentorship™, smart automation™, authority builder™, business engine™, financial clarity system™, and productivity powerhouse™: each one a real, trademarked system."
+    ],
+    "baselineGone": 24
+  }
+}

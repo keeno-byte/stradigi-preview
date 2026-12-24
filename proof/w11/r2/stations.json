@@ -1,0 +1,678 @@
+{
+  "contrast": {
+    "390-smart-automation-000": {
+      ".station-num": 12.23,
+      "h2 .station-name": 18.42,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.44
+    },
+    "390-smart-automation-025": {
+      ".station-num": 12.23,
+      "h2 .station-name": 18.42,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.44
+    },
+    "390-smart-automation-050": {
+      ".station-num": 12.23,
+      "h2 .station-name": 18.42,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.44
+    },
+    "390-smart-automation-075": {
+      ".station-num": 12.23,
+      "h2 .station-name": 18.42,
+      ".station-tagline": 18.31,
+      ".station-detail > summary": 13.44
+    },
+    "390-smart-automation-100": {
+      ".station-num": 12.23,
+      "h2 .station-name": 18.42,
+      ".station-tagline": 18.31,
+      ".station-detail > summary": 13.44
+    },
+    "390-authority-builder-000": {
+      ".station-num": 12.23,
+      "h2 .station-name": 18.12,
+      ".station-tagline": 18.08,
+      ".station-detail > summary": 13.22
+    },
+    "390-authority-builder-025": {
+      ".station-num": 12.23,
+      "h2 .station-name": 18.13,
+      ".station-tagline": 18.08,
+      ".station-detail > summary": 13.22
+    },
+    "390-authority-builder-050": {
+      ".station-num": 12.16,
+      "h2 .station-name": 18.23,
+      ".station-tagline": 18.08,
+      ".station-detail > summary": 13.22
+    },
+    "390-authority-builder-075": {
+      ".station-num": 12.14,
+      "h2 .station-name": 18.23,
+      ".station-tagline": 18.08,
+      ".station-detail > summary": 13.22
+    },
+    "390-authority-builder-100": {
+      ".station-num": 12.14,
+      "h2 .station-name": 18.23,
+      ".station-tagline": 18.09,
+      ".station-detail > summary": 13.22
+    },
+    "390-business-engine-000": {
+      ".station-num": 11.86,
+      "h2 .station-name": 18.27,
+      ".station-tagline": 18.29,
+      ".station-detail > summary": 13.35
+    },
+    "390-business-engine-025": {
+      ".station-num": 11.2,
+      "h2 .station-name": 17.96,
+      ".station-tagline": 18.04,
+      ".station-detail > summary": 13.26
+    },
+    "390-business-engine-050": {
+      ".station-num": 10.08,
+      "h2 .station-name": 17.6,
+      ".station-tagline": 17.73,
+      ".station-detail > summary": 13.12
+    },
+    "390-business-engine-075": {
+      ".station-num": 8.87,
+      "h2 .station-name": 17.08,
+      ".station-tagline": 17.43,
+      ".station-detail > summary": 12.95
+    },
+    "390-business-engine-100": {
+      ".station-num": 8.69,
+      "h2 .station-name": 16.92,
+      ".station-tagline": 17.37,
+      ".station-detail > summary": 12.93
+    },
+    "390-financial-clarity-system-000": {
+      ".station-num": 12.09,
+      "h2 .station-name": 18.19,
+      ".station-tagline": 18,
+      ".station-detail > summary": 13.05
+    },
+    "390-financial-clarity-system-025": {
+      ".station-num": 12.09,
+      "h2 .station-name": 18.19,
+      ".station-tagline": 18,
+      ".station-detail > summary": 13.05
+    },
+    "390-financial-clarity-system-050": {
+      ".station-num": 11.64,
+      "h2 .station-name": 17.09,
+      ".station-tagline": 17.63,
+      ".station-detail > summary": 12.86
+    },
+    "390-financial-clarity-system-075": {
+      ".station-num": 11.49,
+      "h2 .station-name": 16.66,
+      ".station-tagline": 17.59,
+      ".station-detail > summary": 12.84
+    },
+    "390-financial-clarity-system-100": {
+      ".station-num": 11.49,
+      "h2 .station-name": 16.66,
+      ".station-tagline": 17.59,
+      ".station-detail > summary": 12.85
+    },
+    "390-productivity-powerhouse-000": {
+      ".station-num": 11.76,
+      "h2 .station-name": 17.24,
+      ".station-tagline": 18.17,
+      ".station-detail > summary": 13.32
+    },
+    "390-productivity-powerhouse-025": {
+      ".station-num": 10.98,
+      "h2 .station-name": 14.82,
+      ".station-tagline": 17.95,
+      ".station-detail > summary": 13.15
+    },
+    "390-productivity-powerhouse-050": {
+      ".station-num": 9.74,
+      "h2 .station-name": 11.53,
+      ".station-tagline": 17.48,
+      ".station-detail > summary": 12.85
+    },
+    "390-productivity-powerhouse-075": {
+      ".station-num": 7.87,
+      "h2 .station-name": 5.67,
+      ".station-tagline": 16.87,
+      ".station-detail > summary": 12.55
+    },
+    "390-productivity-powerhouse-100": {
+      ".station-num": 7.37,
+      "h2 .station-name": 5.17,
+      ".station-tagline": 16.75,
+      ".station-detail > summary": 12.43
+    },
+    "390-growth-mentorship-000": {
+      ".station-num": 11.54,
+      "h2 .station-name": 17.95,
+      ".station-tagline": 18.08,
+      ".station-detail > summary": 13.11
+    },
+    "390-growth-mentorship-025": {
+      ".station-num": 10.24,
+      "h2 .station-name": 16.98,
+      ".station-tagline": 17.65,
+      ".station-detail > summary": 12.64
+    },
+    "390-growth-mentorship-050": {
+      ".station-num": 8.41,
+      "h2 .station-name": 15.45,
+      ".station-tagline": 17.11,
+      ".station-detail > summary": 11.94
+    },
+    "390-growth-mentorship-075": {
+      ".station-num": 6.62,
+      "h2 .station-name": 13.62,
+      ".station-tagline": 16.31,
+      ".station-detail > summary": 11.14
+    },
+    "390-growth-mentorship-100": {
+      ".station-num": 6.25,
+      "h2 .station-name": 13.18,
+      ".station-tagline": 16.12,
+      ".station-detail > summary": 10.96
+    },
+    "1280-smart-automation-000": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.41,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.5
+    },
+    "1280-smart-automation-025": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.41,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.5
+    },
+    "1280-smart-automation-050": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.41,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.5
+    },
+    "1280-smart-automation-075": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.33,
+      ".station-tagline": 18.33,
+      ".station-detail > summary": 13.44
+    },
+    "1280-smart-automation-100": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.33,
+      ".station-tagline": 18.33,
+      ".station-detail > summary": 13.44
+    },
+    "1280-authority-builder-000": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.41,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.5
+    },
+    "1280-authority-builder-025": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.41,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.5
+    },
+    "1280-authority-builder-050": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.41,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.5
+    },
+    "1280-authority-builder-075": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.36,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.44
+    },
+    "1280-authority-builder-100": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.36,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.44
+    },
+    "1280-business-engine-000": {
+      ".station-num": 11.83,
+      "h2 .station-name": 18.02,
+      ".station-tagline": 18.04,
+      ".station-detail > summary": 13.23
+    },
+    "1280-business-engine-025": {
+      ".station-num": 11.55,
+      "h2 .station-name": 17.58,
+      ".station-tagline": 17.6,
+      ".station-detail > summary": 12.91
+    },
+    "1280-business-engine-050": {
+      ".station-num": 11.15,
+      "h2 .station-name": 16.87,
+      ".station-tagline": 16.98,
+      ".station-detail > summary": 12.44
+    },
+    "1280-business-engine-075": {
+      ".station-num": 10.66,
+      "h2 .station-name": 16.12,
+      ".station-tagline": 16.19,
+      ".station-detail > summary": 11.87
+    },
+    "1280-business-engine-100": {
+      ".station-num": 10.57,
+      "h2 .station-name": 15.97,
+      ".station-tagline": 16.01,
+      ".station-detail > summary": 11.77
+    },
+    "1280-financial-clarity-system-000": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.41,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.5
+    },
+    "1280-financial-clarity-system-025": {
+      ".station-num": 12.04,
+      "h2 .station-name": 18.41,
+      ".station-tagline": 18.41,
+      ".station-detail > summary": 13.5
+    },
+    "1280-financial-clarity-system-050": {
+      ".station-num": 12.02,
+      "h2 .station-name": 18.17,
+      ".station-tagline": 18.28,
+      ".station-detail > summary": 13.37
+    },
+    "1280-financial-clarity-system-075": {
+      ".station-num": 12.03,
+      "h2 .station-name": 18.05,
+      ".station-tagline": 18.2,
+      ".station-detail > summary": 13.35
+    },
+    "1280-financial-clarity-system-100": {
+      ".station-num": 12.03,
+      "h2 .station-name": 18.05,
+      ".station-tagline": 18.2,
+      ".station-detail > summary": 13.35
+    },
+    "1280-productivity-powerhouse-000": {
+      ".station-num": 11.85,
+      "h2 .station-name": 16.44,
+      ".station-tagline": 16.82,
+      ".station-detail > summary": 12.25
+    },
+    "1280-productivity-powerhouse-025": {
+      ".station-num": 11.64,
+      "h2 .station-name": 12.2,
+      ".station-tagline": 13.43,
+      ".station-detail > summary": 9.59
+    },
+    "1280-productivity-powerhouse-050": {
+      ".station-num": 11.27,
+      "h2 .station-name": 7.3,
+      ".station-tagline": 9.26,
+      ".station-detail > summary": 6.4
+    },
+    "1280-productivity-powerhouse-075": {
+      ".station-num": 10.92,
+      "h2 .station-name": 3.79,
+      ".station-tagline": 6.26,
+      ".station-detail > summary": 3.84
+    },
+    "1280-productivity-powerhouse-100": {
+      ".station-num": 10.81,
+      "h2 .station-name": 3.28,
+      ".station-tagline": 5.78,
+      ".station-detail > summary": 3.45
+    },
+    "1280-growth-mentorship-000": {
+      ".station-num": 12,
+      "h2 .station-name": 17.42,
+      ".station-tagline": 18.36,
+      ".station-detail > summary": 12.65
+    },
+    "1280-growth-mentorship-025": {
+      ".station-num": 11.92,
+      "h2 .station-name": 15.55,
+      ".station-tagline": 18.26,
+      ".station-detail > summary": 10.46
+    },
+    "1280-growth-mentorship-050": {
+      ".station-num": 11.8,
+      "h2 .station-name": 12.73,
+      ".station-tagline": 18.12,
+      ".station-detail > summary": 7.7
+    },
+    "1280-growth-mentorship-075": {
+      ".station-num": 11.68,
+      "h2 .station-name": 10.17,
+      ".station-tagline": 18.01,
+      ".station-detail > summary": 5.47
+    },
+    "1280-growth-mentorship-100": {
+      ".station-num": 11.62,
+      "h2 .station-name": 9.62,
+      ".station-tagline": 17.9,
+      ".station-detail > summary": 5.07
+    }
+  },
+  "textOverObject": {
+    "390-smart-automation-000": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-smart-automation-025": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-smart-automation-050": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-smart-automation-075": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-smart-automation-100": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-authority-builder-000": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-authority-builder-025": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-authority-builder-050": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-authority-builder-075": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-authority-builder-100": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-business-engine-000": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-business-engine-025": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-business-engine-050": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-business-engine-075": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-business-engine-100": {
+      "copyTop": 520,
+      "limit": 484,
+      "ok": true
+    },
+    "390-financial-clarity-system-000": {
+      "copyTop": 500,
+      "limit": 484,
+      "ok": true
+    },
+    "390-financial-clarity-system-025": {
+      "copyTop": 500,
+      "limit": 484,
+      "ok": true
+    },
+    "390-financial-clarity-system-050": {
+      "copyTop": 500,
+      "limit": 484,
+      "ok": true
+    },
+    "390-financial-clarity-system-075": {
+      "copyTop": 500,
+      "limit": 484,
+      "ok": true
+    },
+    "390-financial-clarity-system-100": {
+      "copyTop": 500,
+      "limit": 484,
+      "ok": true
+    },
+    "390-productivity-powerhouse-000": {
+      "copyTop": 522,
+      "limit": 484,
+      "ok": true
+    },
+    "390-productivity-powerhouse-025": {
+      "copyTop": 522,
+      "limit": 484,
+      "ok": true
+    },
+    "390-productivity-powerhouse-050": {
+      "copyTop": 522,
+      "limit": 484,
+      "ok": true
+    },
+    "390-productivity-powerhouse-075": {
+      "copyTop": 522,
+      "limit": 484,
+      "ok": true
+    },
+    "390-productivity-powerhouse-100": {
+      "copyTop": 522,
+      "limit": 484,
+      "ok": true
+    },
+    "390-growth-mentorship-000": {
+      "copyTop": 515,
+      "limit": 484,
+      "ok": true
+    },
+    "390-growth-mentorship-025": {
+      "copyTop": 515,
+      "limit": 484,
+      "ok": true
+    },
+    "390-growth-mentorship-050": {
+      "copyTop": 515,
+      "limit": 484,
+      "ok": true
+    },
+    "390-growth-mentorship-075": {
+      "copyTop": 515,
+      "limit": 484,
+      "ok": true
+    },
+    "390-growth-mentorship-100": {
+      "copyTop": 515,
+      "limit": 484,
+      "ok": true
+    },
+    "1280-smart-automation-000": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-smart-automation-025": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-smart-automation-050": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-smart-automation-075": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-smart-automation-100": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-authority-builder-000": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-authority-builder-025": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-authority-builder-050": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-authority-builder-075": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-authority-builder-100": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-business-engine-000": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-business-engine-025": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-business-engine-050": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-business-engine-075": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-business-engine-100": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-financial-clarity-system-000": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-financial-clarity-system-025": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-financial-clarity-system-050": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-financial-clarity-system-075": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-financial-clarity-system-100": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-productivity-powerhouse-000": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-productivity-powerhouse-025": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-productivity-powerhouse-050": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-productivity-powerhouse-075": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-productivity-powerhouse-100": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-growth-mentorship-000": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-growth-mentorship-025": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-growth-mentorship-050": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-growth-mentorship-075": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    },
+    "1280-growth-mentorship-100": {
+      "copyRight": 488,
+      "limit": 512,
+      "ok": true
+    }
+  },
+  "contrastErrors": [],
+  "contrastSummary": {
+    "n": 240,
+    "min": 3.28,
+    "under45": [
+      "1280-productivity-powerhouse-075 h2 .station-name 3.79",
+      "1280-productivity-powerhouse-075 .station-detail > summary 3.84",
+      "1280-productivity-powerhouse-100 h2 .station-name 3.28",
+      "1280-productivity-powerhouse-100 .station-detail > summary 3.45"
+    ]
+  },
+  "textOverObjectFails": []
+}

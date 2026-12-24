@@ -1,0 +1,119 @@
+/*
+ * world.css: the one fixed canvas the night shop draws into (js/world.js),
+ * and the veil over it.
+ *
+ * The canvas sits behind every DOM section and never takes input; the
+ * sections scroll over it the browser's own way (CONCEPT.md s3 check 5).
+ *
+ * Variables (set per frame by world.js; all have safe defaults with no JS):
+ *   --world-dim     0..1  darkness of the veil behind copy. Default .68,
+ *                         the floor for 4.5:1 with the dimmest body copy on
+ *                         the page (#ccd2dd, L .642) over the worst possible
+ *                         frame, a pure white pixel: white composited with
+ *                         #07090d at .68 is sRGB .340, L .095, so 4.8:1.
+ *                         (.6 gives only 3.5:1 for #ccd2dd.) w6 may raise it;
+ *                         lowering it below .68 gives up the guarantee.
+ *   --world-dim-out 0..1  the veil away from copy (the room's own moments).
+ *   --veil-l/--veil-r     the horizontal span of copy on screen, in px.
+ *                         Default 0 / 100vw: the whole frame is "behind
+ *                         copy" until JS has measured, so a slow boot errs
+ *                         dark, never light.
+ *   --world-fade    0..1  1 inside the shop, 0 once the camera has landed
+ *                         on the street (round 3: the world no longer ends
+ *                         at station 6; FINAL-JUDGE-R2 defect 3).
+ *   --world-street-dim 0..1  how far the street view is dimmed behind the
+ *                         street sections and the closing block at fade 0.
+ *                         .5 keeps the lit window readable as the one bright
+ *                         thing on the street while the copy veil above it
+ *                         still holds the 4.5:1 floor of --world-dim.
+ *   --world-clip    px    how far the footer has risen into the viewport;
+ *                         canvas and veil are clipped above it.
+ */
+:root {
+  --world-dim: 0.68;
+  --world-dim-out: 0.12;
+  --veil-l: 0px;
+  --veil-r: 100vw;
+  --world-fade: 1;
+  --world-street-dim: 0.5;
+  --world-clip: 0px;
+  /* The edge of the copy column feathers over this distance, so the veil
+     reads as light falling off, not as a box. */
+  --veil-feather: 72px;
+  --world-night: 7, 9, 13; /* #07090d, the scene's clear colour family */
+}
+
+#world,
+#world-veil {
+  position: fixed;
+  inset: 0 auto auto 0;
+  width: 100%;
+  /* lvh, not vh or dvh: the drawing buffer is sized from this box, and a
+     phone URL bar sliding in and out would otherwise resize (and clear) it
+     on every change of scroll direction. */
+  height: 100vh;
+  height: 100lvh;
+  z-index: -1;
+  pointer-events: none;
+  /* The footer rule: nothing of the room is drawn below the footer's top
+     edge (r1 frames 017/030 showed a strip of the room above it). */
+  clip-path: inset(0 0 var(--world-clip) 0);
+}
+
+#world {
+  display: block;
+  /* Content is visible by default; the canvas only fades in once a real
+     frame of the real room exists (world.js adds .world-live), so a failed
+     or slow boot never leaves a black slab over the poster. */
+  opacity: 0;
+  transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#world-veil {
+  display: none;
+  background:
+    /* Edge vignette: corners fall to night like a lens in a dark room. */
+    radial-gradient(130% 95% at 50% 45%, rgba(var(--world-night), 0) 55%, rgba(var(--world-night), 0.55) 100%),
+    /* Copy column: --world-dim behind copy, --world-dim-out elsewhere. */
+    linear-gradient(90deg,
+      rgba(var(--world-night), var(--world-dim-out)) calc(var(--veil-l) - var(--veil-feather)),
+      rgba(var(--world-night), var(--world-dim)) var(--veil-l),
+      rgba(var(--world-night), var(--world-dim)) var(--veil-r),
+      rgba(var(--world-night), var(--world-dim-out)) calc(var(--veil-r) + var(--veil-feather)));
+}
+
+/* Street dim: a night layer that rises to --world-street-dim, never to
+   solid, so the street stays behind the rest of the page. The footer clip
+   above still removes every pixel of it below the footer's top edge. */
+#world-veil::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(var(--world-night));
+  opacity: calc((1 - var(--world-fade)) * var(--world-street-dim));
+}
+
+html.world-live #world {
+  opacity: 1;
+}
+html.world-live #world-veil {
+  display: block;
+}
+/* Fully under the footer: stop compositing the canvas at all (world.js
+   also stops drawing it). */
+html.world-gone #world,
+html.world-gone #world-veil {
+  visibility: hidden;
+}
+
+html.no-world #world,
+html.no-world #world-veil {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #world,
+  #world-veil {
+    display: none;
+  }
+}

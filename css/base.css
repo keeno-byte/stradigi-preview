@@ -44,6 +44,19 @@
   box-sizing: border-box;
 }
 
+/* Impeccable audit (2026-09-10), P3: no custom :focus-visible existed
+   anywhere on the site — not broken (browser default outlines were never
+   suppressed), just unstyled, so a keyboard user got whatever ring the
+   browser felt like drawing rather than something that reads as this
+   site's own. Brand blue, offset so it never gets clipped by a rounded
+   card/button edge, :focus-visible only so a mouse click never shows a
+   ring a keyboard tab would still get. */
+:focus-visible {
+  outline: 2px solid var(--blue-500);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
@@ -270,7 +283,7 @@ p {
 }
 
 .site-footer a {
-  color: #dbe6f7;
+  color: var(--tint-hi);
   text-decoration: none;
 }
 
@@ -290,12 +303,12 @@ p {
   }
 }
 
-.footer-grid h4 {
+.footer-grid h3 {
   font-family: var(--font-body);
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #a9c0e3;
+  color: var(--tint-mid);
   margin-bottom: 0.75rem;
 }
 
@@ -312,7 +325,7 @@ p {
   padding-top: 1.5rem;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
   font-size: 0.85rem;
-  color: #a9c0e3;
+  color: var(--tint-mid);
 }
 
 /* Scroll-reveal, opt-in only. Content is visible by default (no-JS, JS-slow,
@@ -335,6 +348,29 @@ p {
     transform: none;
   }
 }
+
+/* Section ground used by alternating sections (was inline style=). */
+.section-dim { background: var(--paper-dim); }
+
+/* Small print under a section's cards (was inline style=). */
+.section-note {
+  margin-top: 1.5rem;
+  color: var(--ink-soft);
+  /* 1.02rem matches what rendered before the inline-style migration:
+     choreography.css forces small inline-styled text up to 1.02rem */
+  font-size: 1.02rem;
+}
+.section-action { margin-top: 1.5rem; }
+.about-more { margin-top: 1.25rem; }
+.mobile-menu .mobile-cta { margin-top: 0.75rem; }
+.cell-start { align-self: flex-start; }
+
+/* Footer: tap targets are 44px tall, the column stays quiet. */
+.footer-grid ul { gap: 0; }
+.footer-grid li:not(:has(a)) { padding-block: 0.4rem; }
+.footer-grid li a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.footer-logo { height: 26px; width: auto; filter: brightness(0) invert(1); }
+.footer-blurb { margin-top: 1rem; color: var(--tint-mid); font-size: 1.02rem; max-width: 34ch; }
 
 /* Section rhythm */
 section {
@@ -362,13 +398,13 @@ section {
 }
 
 .section-head h2 {
-  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-size: var(--fs-h2);
 }
 
 .section-head p {
   margin-top: 0.85rem;
   color: var(--ink-soft);
-  font-size: 1.1rem;
+  font-size: var(--fs-lead);
 }
 
 .avatar-chip {
@@ -384,6 +420,11 @@ section {
   font-weight: 700;
   flex-shrink: 0;
 }
+
+/* Chip fills live here, not in style= attributes. */
+.avatar-chip--blue-500 { background: var(--blue-500); }
+.avatar-chip--blue-700 { background: var(--blue-700); }
+.avatar-chip--green { background: var(--green-600); }
 
 .spotlight-quote {
   margin: 0 0 2.5rem;
@@ -467,7 +508,7 @@ section {
   margin-bottom: 0.6rem;
   padding: 0.18rem 0.55rem;
   border: 1px solid rgba(224, 167, 46, 0.55);
-  border-radius: 3px;
+  border-radius: var(--radius-sm);
   background: rgba(224, 167, 46, 0.1);
   color: #f0c66a;                 /* 9.4:1 on the card ground */
   font-family: var(--font-body);
@@ -475,4 +516,41 @@ section {
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+}
+
+/* Pressed states for touch (EFFECTS.md M25).
+ *
+ * Every hover above is invisible to a thumb, so each tap target gets an
+ * :active state that answers the press instead. Gated to touch devices
+ * so desktop hover/press behaviour is exactly as before. iOS Safari only
+ * applies :active when a touchstart listener exists; js/main.js adds a
+ * passive no-op one for exactly that reason. */
+@media (hover: none) and (pointer: coarse) {
+  a, button {
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn:active {
+    transform: translateY(1px) scale(0.98);
+  }
+  .btn-primary:active {
+    box-shadow: var(--shadow-md);
+    filter: brightness(1.08);
+  }
+  .btn-secondary:active {
+    border-color: var(--blue-500);
+  }
+  .nav-toggle:active {
+    border-color: var(--blue-500);
+    background: color-mix(in srgb, var(--blue-500) 10%, transparent);
+  }
+  .nav-logo:active,
+  .mobile-menu a:active,
+  .site-footer a:active {
+    opacity: 0.7;
+  }
+  /* The systems cells carry no border; the press mirrors their desktop
+   * hover depth plus a hairline of brand blue. */
+  .bento a.cell:active {
+    box-shadow: var(--shadow-md), inset 0 0 0 1px var(--blue-500);
+  }
 }
