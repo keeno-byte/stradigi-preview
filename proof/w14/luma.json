@@ -140,13 +140,10 @@
  "1280": {
   "floor": 28,
   "min": 10.3,
-  "min_excluding_hero_twin": 16.7,
+  "min_excluding_hero_twin": 26.4,
   "under_28": [
    0,
-   298,
-   380,
-   384,
-   385
+   380
   ],
   "segments": [
    {
@@ -256,11 +253,9 @@
     "station": 6,
     "from": 291,
     "to": 323,
-    "min_luma": 21.8,
+    "min_luma": 31.6,
     "at": 298,
-    "under_28": [
-     298
-    ],
+    "under_28": [],
     "provisional": 0
    },
    {
@@ -278,12 +273,10 @@
     "station": 6,
     "from": 349,
     "to": 420,
-    "min_luma": 16.7,
+    "min_luma": 26.4,
     "at": 380,
     "under_28": [
-     380,
-     384,
-     385
+     380
     ],
     "provisional": 0
    }

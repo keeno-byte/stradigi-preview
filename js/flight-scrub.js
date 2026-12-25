@@ -92,7 +92,11 @@
   function pad4(n) { return ("000" + n).slice(-4); }
   function url(i) { return "assets/frames/" + nameT.replace("{w}", W).replace("{ffff}", pad4(i)); }
   function smooth(a, b, x) { var t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); }
-  function headerH() { return parseFloat(getComputedStyle(root).getPropertyValue("--header-h")) || 60; }
+  // Cached layout reads: the tick used to read getComputedStyle, getBoundingClientRect and clientWidth every frame
+  // (a forced style + layout flush per frame). They are now measured on resize / when the flight comes near / at each rest.
+  var Hc = null, flightAbs = null, stageW = 0, stageH = 0, lastHero = "", lastScrim = "";
+  function geom() { Hc = parseFloat(getComputedStyle(root).getPropertyValue("--header-h")) || 60; flightAbs = flight.getBoundingClientRect().top + window.scrollY; stageW = stage.clientWidth; stageH = stage.clientHeight; }
+  function headerH() { return Hc == null ? (geom(), Hc) : Hc; }
 
   // ---- manifest -> which frames exist, dwell ranges, scroll map ----
   function chooseSet() {
@@ -220,7 +224,7 @@
 
   // ---- drawing ----
   function size() {
-    var w = Math.round(stage.clientWidth * DPR), h = Math.round(stage.clientHeight * DPR);
+    if (flightAbs == null) geom(); var w = Math.round(stageW * DPR), h = Math.round(stageH * DPR);
     if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; drawnPair = ""; }
   }
 
@@ -245,7 +249,7 @@
     // f runs -1 (hero poster) to 0 (frame 0) inside the intro's hold, so the
     // poster is fully gone before frame 1 can be drawn (f >= 0.5).
     var heroO = 1 - smooth(-1, 0, f);
-    flight.style.setProperty("--hero-o", a < 0 ? 1 : heroO.toFixed(3));
+    var hv = a < 0 ? "1" : heroO.toFixed(3); if (hv !== lastHero) { lastHero = hv; flight.style.setProperty("--hero-o", hv); }
     if (a < 0) return;
     var zoom = heroZoom > 1 ? heroZoom + (1 - heroZoom) * smooth(0, zoomEnd, a) : 1;
     var key = a + "|" + zoom.toFixed(3);
@@ -279,7 +283,7 @@
       var v = ov.toFixed(3);
       if (a.__o !== v) { a.__o = v; a.style.setProperty("--copy-o", v); a.classList.toggle("is-off", ov < 0.05); }
     });
-    flight.style.setProperty("--scrim-o", scrim.toFixed(3));
+    var sv = scrim.toFixed(3); if (sv !== lastScrim) { lastScrim = sv; flight.style.setProperty("--scrim-o", sv); }
     return moving;
   }
 
@@ -291,7 +295,7 @@
     var wasResting = resting;
     resting = now - lastScroll > REST_MS;
     if (resting && !wasResting) restAt = now;
-    var y = headerH() - flight.getBoundingClientRect().top;
+    if (resting && !wasResting) geom(); var y = headerH() - (flightAbs - window.scrollY);
     var goal = Math.max(-1, Math.min(last, frameAt(y)));
     // At rest the camera's goal is the nearest whole frame (in a dwell any
     // frame is a clean stop; in a travel this is what keeps it one frame).
@@ -320,16 +324,16 @@
     fetch(MANIFEST).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (m) {
       M = m; last = (m.frames || 241) - 1; nameT = m.name || "shop-flight-{w}-{ffff}.webp";
       lastScroll = performance.now();
-      chooseSet(); layout();
+      chooseSet(); layout(); geom();
       // Phone: the full deliverable list stays one tap away (rail.js
       // already closes it); the clear band holds number, name, line, link.
       var io = new IntersectionObserver(function (e) {
         near = e[0].isIntersecting;
-        if (near) { lastT = 0; wake(); }
+        if (near) { geom(); lastT = 0; wake(); }
       }, { rootMargin: "150% 0px 150% 0px" });
       io.observe(flight);
       window.addEventListener("scroll", onScroll, { passive: true });
-      window.addEventListener("resize", function () { chooseSet(); layout(); drawnPair = ""; wake(); }, { passive: true });
+      window.addEventListener("resize", function () { geom(); chooseSet(); layout(); drawnPair = ""; wake(); }, { passive: true });
     }).catch(function () {
       // No manifest: the still tier (lit frames, every list open).
       root.classList.add("no-scrub");

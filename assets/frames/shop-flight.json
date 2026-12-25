@@ -8514,8 +8514,8 @@
    "webp_q": 80,
    "done": 421,
    "missing": [],
-   "mean_bytes": 34121,
-   "total_bytes": 14365308,
+   "mean_bytes": 34222,
+   "total_bytes": 14407646,
    "per_frame": {
     "0": {
      "f": 0,
@@ -14480,8 +14480,8 @@
     "298": {
      "f": 182.823529,
      "src": "rendered",
-     "clear_mean_luma": 21.8,
-     "floor_min_cell_luma": 10,
+     "clear_mean_luma": 31.6,
+     "floor_min_cell_luma": 13,
      "lin": 6.075,
      "lext": 1.0,
      "object": [
@@ -14494,8 +14494,8 @@
      ],
      "phase": "travel",
      "station": 6,
-     "render_s": 18.2,
-     "bytes": 40472
+     "render_s": 11.1,
+     "bytes": 55106
     },
     "299": {
      "f": 183.176471,
@@ -16120,7 +16120,7 @@
     "380": {
      "f": 226.666667,
      "src": "rendered",
-     "clear_mean_luma": 16.7,
+     "clear_mean_luma": 26.4,
      "floor_min_cell_luma": 9,
      "lin": 1.834,
      "lext": 1.234,
@@ -16134,8 +16134,8 @@
      ],
      "phase": "travel",
      "station": 6,
-     "render_s": 32.8,
-     "bytes": 32262
+     "render_s": 16.8,
+     "bytes": 52534
     },
     "381": {
      "f": 227.0,
@@ -16200,7 +16200,7 @@
     "384": {
      "f": 228.0,
      "src": "rendered",
-     "clear_mean_luma": 25.6,
+     "clear_mean_luma": 31.1,
      "floor_min_cell_luma": 10,
      "lin": 2.0,
      "lext": 1.363,
@@ -16214,13 +16214,13 @@
      ],
      "phase": "travel",
      "station": 6,
-     "render_s": 32.1,
-     "bytes": 31362
+     "render_s": 14.8,
+     "bytes": 33580
     },
     "385": {
      "f": 228.333333,
      "src": "rendered",
-     "clear_mean_luma": 22.4,
+     "clear_mean_luma": 31.8,
      "floor_min_cell_luma": 10,
      "lin": 2.042,
      "lext": 1.398,
@@ -16234,8 +16234,8 @@
      ],
      "phase": "travel",
      "station": 6,
-     "render_s": 25.5,
-     "bytes": 27084
+     "render_s": 17.0,
+     "bytes": 32298
     },
     "386": {
      "f": 228.666667,

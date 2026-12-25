@@ -100,6 +100,7 @@ const debug = {
   lightmaps: "none",
   marks: null,
   steps: [],
+  stepMs: {},
 };
 window.__worldDebug = debug;
 
@@ -123,6 +124,39 @@ function goStill(reason) {
 }
 
 let teardown = null;
+
+/*
+ * Boot never costs a frame of a gesture: every heavy step (three.js module
+ * evaluation, GLB parse, bake prep, uploads, shader compile, the first
+ * render) waits for a rest, no scroll event for QUIET_MS, or runs after
+ * QUIET_CAP_MS of non-stop scrolling anyway, one step per task with a frame
+ * between. iOS Safari has no requestIdleCallback, so this is timers only.
+ * The fetches start at once: network is not main-thread time.
+ */
+const QUIET_MS = 120, QUIET_CAP_MS = 1500;
+// The module is imported on the first input, so a gesture is already under way.
+let lastMoveAt = performance.now();
+["scroll", "touchmove", "wheel"].forEach((t) => window.addEventListener(t, () => { lastMoveAt = performance.now(); }, { capture: true, passive: true }));
+function whenQuiet() {
+  const t0 = performance.now();
+  return new Promise((res) => {
+    const check = () => {
+      const now = performance.now();
+      if (now - lastMoveAt >= QUIET_MS || now - t0 >= QUIET_CAP_MS) res();
+      else setTimeout(check, Math.max(16, QUIET_MS - (now - lastMoveAt)));
+    };
+    check();
+  });
+}
+/** One heavy step per call: wait for a rest, then a fresh frame's task. */
+const slice = () => whenQuiet().then(() => nextFrame());
+
+function preload(href) {
+  const l = document.createElement("link");
+  l.rel = "modulepreload";
+  l.href = href;
+  document.head.appendChild(l);
+}
 
 /* ------------------------------ arming ------------------------------ */
 
@@ -164,13 +198,18 @@ function boot() {
   // Lost before three.js arrives (or at any time after): same quiet exit.
   canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); goStill("context-lost"); }, false);
   debug.mode = "loading";
-  Promise.all([import(vendor("three.module.min.js")), import(vendor("GLTFLoader.js"))])
+  // Fetched (and compiled off-thread where the engine can) now; evaluated
+  // only at the first rest below.
+  preload(vendor("three.module.min.js"));
+  preload(vendor("GLTFLoader.js"));
+  slice()
+    .then(() => (debug.mode === "loading" ? Promise.all([import(vendor("three.module.min.js")), import(vendor("GLTFLoader.js"))]) : Promise.reject(new Error("stopped"))))
     .then(([THREE, loaderMod]) => {
       performance.mark("world:three");
       // A throw inside start() is a bug, not a missing file: name it so the
       // harness can tell the two apart, and still fall back quietly.
       try { start(THREE, loaderMod.GLTFLoader, canvas, gl); } catch (e) { debug.error = String(e && e.message); goStill("start-failed"); }
-    }, () => goStill("three-load-failed"));
+    }, (e) => { if (!(e && e.message === "stopped")) goStill("three-load-failed"); });
 }
 
 function getCanvas() {
@@ -244,10 +283,16 @@ function start(THREE, GLTFLoader, canvas, gl) {
   const t0 = performance.now();
   const step = (name) => debug.steps.push(name + ":" + Math.round(performance.now() - t0));
   const loadTex = (u) => new Promise((res, rej) => new THREE.TextureLoader().load(u, res, undefined, rej));
+  // The GLB is fetched at once but parsed only at a rest (a 3.3 MB parse is
+  // one task that cannot be split).
+  const loadGlb = (u) => fetch(u)
+    .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error("http " + r.status))))
+    .then((buf) => whenQuiet().then(() => new Promise((res, rej) => loader.parse(buf, u.slice(0, u.lastIndexOf("/") + 1), res, rej))));
+  const timed = (name, fn) => { const a = performance.now(); const r = fn(); debug.stepMs[name] = Math.round(performance.now() - a); step(name); return r; };
   const fail = (why) => () => { throw new Error(why); };
 
   Promise.all([
-    new Promise((res, rej) => loader.load(roomUrl, res, undefined, rej)).catch(fail("room-missing")),
+    loadGlb(roomUrl).catch(fail("room-missing")),
     loadTex(lmUrl("lit")).catch(fail("bake-missing")),
     loadTex(lmUrl("dark")).catch(fail("bake-missing")),
     fetch(camUrl).then((r) => (r.ok ? r.json() : Promise.reject())).catch(fail("cameras-missing")),
@@ -255,33 +300,44 @@ function start(THREE, GLTFLoader, canvas, gl) {
     .then(async ([gltf, lit, dark, cams]) => {
       if (!teardown) return;
       step("loaded");
-      if (!adoptGlb(THREE, gltf.scene)) throw new Error("room-contract");
+      // One step per task, each at a rest (was one task: adopt + 2 preps +
+      // bake + wire + measure, 113 ms at 4x CPU on the first flick).
+      await slice(); if (!teardown) return;
+      if (!timed("adopt", () => adoptGlb(THREE, gltf.scene))) throw new Error("room-contract");
       rigData = cams;
       room = gltf.scene;
-      prepBake(THREE, lit, anis);
-      prepBake(THREE, dark, anis);
-      baked = bakeRoom(THREE, room, slugOf, { lit, dark });
+      await slice(); if (!teardown) return;
+      timed("prep-lit", () => prepBake(THREE, lit, anis));
+      timed("prep-dark", () => prepBake(THREE, dark, anis));
+      await slice(); if (!teardown) return;
+      baked = timed("bake", () => bakeRoom(THREE, room, slugOf, { lit, dark }));
       debug.lightmaps = "baked:" + Object.keys(baked.materials).length + (PHONE ? ":1k" : ":2k");
       debug.room = "glb";
       roomHolder.add(room);
-      wireRoom();
-      measure();
-      await nextFrame();
+      await slice(); if (!teardown) return;
+      timed("wire", wireRoom);
+      await slice(); if (!teardown) return;
+      timed("measure", measure);
+      await slice(); if (!teardown) return;
       // Uploads one per task: a 2K webp upload plus its mip chain was the
       // single longest task of r2's load (219 ms on a loaded machine).
-      renderer.initTexture(lit); step("up-lit");
-      await nextFrame();
-      renderer.initTexture(dark); step("up-dark");
-      await nextFrame();
-      try { envRT = buildEnvironment(THREE, renderer); scene.environment = envRT.texture; } catch (e) { envRT = null; }
-      step("env");
-      await nextFrame();
+      timed("up-lit", () => renderer.initTexture(lit));
+      await slice(); if (!teardown) return;
+      timed("up-dark", () => renderer.initTexture(dark));
+      await slice(); if (!teardown) return;
+      timed("env", () => { try { envRT = buildEnvironment(THREE, renderer); scene.environment = envRT.texture; } catch (e) { envRT = null; } });
+      await slice(); if (!teardown) return;
       // KHR_parallel_shader_compile where the GPU has it: the programs
       // build off the main thread instead of stalling the first frame.
       if (renderer.compileAsync) await renderer.compileAsync(scene, camera);
-      else renderer.compile(scene, camera);
+      else timed("compile-sync", () => renderer.compile(scene, camera));
       step("compiled");
       if (!teardown) return;
+      // The first render uploads every mesh buffer: do it here, at a rest,
+      // into the still-hidden canvas (opacity 0 until .world-live), so the
+      // first frame the visitor can see costs a normal frame.
+      await slice(); if (!teardown) return;
+      if (rig && marks) timed("warm", () => { place(keyAt(Math.min(1, Math.max(0, window.scrollY / maxScroll)), marks)); draw(); });
       ledger();
       ready = true;
       wake();
@@ -340,9 +396,9 @@ function start(THREE, GLTFLoader, canvas, gl) {
         };
         plates = { hero: mk(hero), street: mk(street), tier };
         fitPlates();
-        await nextFrame();
+        await slice(); if (!teardown) return;
         renderer.initTexture(hero);
-        await nextFrame();
+        await slice(); if (!teardown) return;
         renderer.initTexture(street);
         ledger();
         lastKey = -1;
@@ -374,7 +430,7 @@ function start(THREE, GLTFLoader, canvas, gl) {
   let sReady = false;
   const sNdc = new THREE.Vector3();
   scene.add(sGroup);
-  loader.load(asset("3d/stradigi-mark.glb"), (gltf) => {
+  loadGlb(asset("3d/stradigi-mark.glb")).then((gltf) => {
     if (!teardown) return;
     const chrome = new THREE.MeshStandardMaterial({ color: 0xd4dce6, metalness: 1, roughness: 0.16, emissive: 0x2a6fd0, emissiveIntensity: 0.55, envMapIntensity: 1.6 });
     gltf.scene.traverse((o) => {
@@ -406,7 +462,7 @@ function start(THREE, GLTFLoader, canvas, gl) {
     sGroup.visible = true;
     performance.mark("world:mark");
     if (ready) { ledger(); lastKey = -1; wake(); }
-  }, undefined, () => {});
+  }).catch(() => {});
 
   /* sizing: the canvas is 100lvh in CSS, so a phone's URL bar showing and
      hiding does not resize the drawing buffer mid-scroll */
@@ -415,6 +471,11 @@ function start(THREE, GLTFLoader, canvas, gl) {
   let copyEls = [];
   let streetMark = 0;
   let footEl = null;
+  // The flight section's box in page px (measure()): while it covers the
+  // whole viewport the opaque flight canvas hides the room, so the room
+  // sleeps there (no draw, no DOM reads); the cheap math keeps running so
+  // the camera and hangers are continuous when it wakes.
+  let flightEl = null, flightTop = 0, flightBot = 0;
   let W = 1, H = 1;
   function measure() {
     if (!teardown) return;
@@ -431,6 +492,9 @@ function start(THREE, GLTFLoader, canvas, gl) {
     streetMark = marks[marks.length - 1] * maxScroll;
     copyEls = Array.from(document.querySelectorAll(COPY_SEL));
     footEl = document.querySelector(".site-footer, body > footer");
+    cacheDom();
+    flightEl = document.querySelector(".flight");
+    if (flightEl) { const fr = flightEl.getBoundingClientRect(); flightTop = fr.top + window.scrollY; flightBot = flightTop + fr.height; }
     fitPlates();
     lastKey = -1;
     wake();
@@ -460,18 +524,45 @@ function start(THREE, GLTFLoader, canvas, gl) {
   const style = root.style;
   let veilKey = "";
 
-  /** Street dim, footer clip and copy veil: DOM reads first, then one batch of writes. */
+  /*
+   * Page-space boxes of the footer and the copy, read at measure() (resize
+   * of the canvas or the body) and again whenever the loop goes idle; a
+   * frame then needs only scrollY, never a layout read after the flight's
+   * custom-property writes in the same frame (that was a forced style +
+   * layout every scroll frame). Copy inside a sticky or fixed box moves
+   * against the page, so it keeps a live read.
+   */
+  let footAbs = null, copyBoxes = [];
+  function pinned(el) {
+    for (let e = el; e && e !== document.body; e = e.parentElement) {
+      const pos = getComputedStyle(e).position;
+      if (pos === "sticky" || pos === "fixed") return true;
+    }
+    return false;
+  }
+  function cacheDom() {
+    const y = window.scrollY;
+    footAbs = footEl ? footEl.getBoundingClientRect().top + y : null;
+    copyBoxes = copyEls.map((el) => {
+      if (pinned(el)) return { el, live: true };
+      const q = el.getBoundingClientRect();
+      return { el, live: false, top: q.top + y, bottom: q.bottom + y, left: q.left, right: q.right, width: q.width };
+    });
+  }
+
+  /** Street dim, footer clip and copy veil: cached boxes + scrollY, then one batch of writes. */
   function frameDom(ih, y) {
     // 1 inside the shop, falling to 0 over the half screen after the camera
     // lands on the street: from there the street stays, dimmed by
     // --world-street-dim (css/world.css), behind every section to the footer.
     const fade = Math.min(1, Math.max(0, 1 - (y - streetMark) / (ih * 0.5)));
     let clip = 0;
-    if (footEl) clip = Math.max(0, Math.round(ih - footEl.getBoundingClientRect().top));
+    if (footAbs != null) clip = Math.max(0, Math.round(ih - (footAbs - y)));
     let l = 1e9, r = -1e9;
-    for (const el of copyEls) {
-      const q = el.getBoundingClientRect();
-      if (q.bottom <= 0 || q.top >= ih || q.width === 0) continue;
+    for (const b of copyBoxes) {
+      const q = b.live ? b.el.getBoundingClientRect() : b;
+      const top = b.live ? q.top : q.top - y, bottom = b.live ? q.bottom : q.bottom - y;
+      if (bottom <= 0 || top >= ih || q.width === 0) continue;
       l = Math.min(l, q.left); r = Math.max(r, q.right);
     }
     const key = fade.toFixed(3) + "|" + clip + "|" + Math.round(l) + "|" + Math.round(r);
@@ -488,6 +579,13 @@ function start(THREE, GLTFLoader, canvas, gl) {
     debug.fade = Math.round(fade * 1000) / 1000;
     debug.clip = clip;
     return clip < ih;
+  }
+
+  /** Covered by the flight with half a screen to spare at both ends: the
+   *  room wakes (and draws) before any edge of the flight can uncover it. */
+  function underFlight(y, ih) {
+    const vh = Math.max(ih, H), m = 0.5 * ih;
+    return flightBot - flightTop > vh + 2 * m && y > flightTop + m && y + vh + m < flightBot;
   }
 
   function place(k) {
@@ -593,7 +691,11 @@ function start(THREE, GLTFLoader, canvas, gl) {
 
     const y = window.scrollY;
     const ih = window.innerHeight;
-    const visible = frameDom(ih, y);
+    // Asleep only after a first real frame exists, so the 600 ms fade-in
+    // still happens out of sight and the canvas is never blank on exit.
+    const asleep = debug.frames > 0 && underFlight(y, ih);
+    debug.asleep = asleep;
+    const visible = asleep || frameDom(ih, y);
     const p = Math.min(1, Math.max(0, y / maxScroll));
     debug.progress = p;
     const k = keyAt(p, marks);
@@ -615,7 +717,7 @@ function start(THREE, GLTFLoader, canvas, gl) {
     debug.swingDeg = Math.round((maxA * 180 / Math.PI) * 100) / 100;
     lastY = y;
 
-    if (visible) {
+    if (visible && !asleep) {
       draw();
       if (!debug.frames) performance.mark("world:first-frame");
       debug.frames++;
@@ -624,7 +726,7 @@ function start(THREE, GLTFLoader, canvas, gl) {
 
     // Idle when nothing moves: no frames, no battery, no watchdog samples.
     if (moving && visible) raf = requestAnimationFrame(frame);
-    else last = 0;
+    else { last = 0; cacheDom(); }
   }
 
   function watchdog(ms, now) {
