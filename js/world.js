@@ -235,6 +235,41 @@ function getCanvas() {
 /** Yield to the browser between load steps: no single task over ~50 ms. */
 const nextFrame = () => new Promise((r) => requestAnimationFrame(() => setTimeout(r, 0)));
 
+/*
+ * The GLB parse in rest-sized pieces. loader.parse built all 400 meshes in
+ * one promise chain: one 62 ms task at 4x CPU, at the first rest, which in a
+ * flick is inside the flight (scrollY ~1948), so the flight showed one 67 ms
+ * frame. Before the scene is built (beforeRoot), this plugin asks the parser
+ * for the meshes in index order, a few at a time: each piece starts at a rest
+ * on a fresh frame (slice()) and stops after PARSE_SLICE_MS, so the browser
+ * paints between pieces and no piece is a long task. The scene step then
+ * finds every mesh in the parser's cache. Same parser code, same objects.
+ * Names: node names come from a counter that mesh names share; the counter
+ * is put back as it was before the meshes, so every node (and so every mesh,
+ * which takes its node's name) gets exactly the name the one-task parse gave.
+ */
+const PARSE_SLICE_MS = 8;
+function meshesAtRests(parser) {
+  return {
+    name: "stradigi_meshes_at_rests",
+    async beforeRoot() {
+      const n = (parser.json.meshes || []).length;
+      const names = Object.assign({}, parser.nodeNamesUsed);
+      let i = 0, pieces = 0, longest = 0;
+      while (i < n) {
+        await slice();
+        const a = performance.now();
+        while (i < n && performance.now() - a < PARSE_SLICE_MS) await parser.getDependency("mesh", i++);
+        pieces++;
+        longest = Math.max(longest, performance.now() - a);
+      }
+      parser.nodeNamesUsed = names;
+      debug.stepMs["parse-pieces"] = pieces;
+      debug.stepMs["parse-piece-max"] = Math.round(longest);
+    },
+  };
+}
+
 /* ------------------------------- start ------------------------------ */
 
 function start(THREE, GLTFLoader, canvas, gl) {
@@ -275,6 +310,7 @@ function start(THREE, GLTFLoader, canvas, gl) {
   const anis = Math.min(8, renderer.capabilities.getMaxAnisotropy());
 
   const loader = new GLTFLoader();
+  loader.register(meshesAtRests);
   const roomUrl = new URL(root.getAttribute("data-world-room") || asset("3d/shop-room.glb"), document.baseURI).href;
   const lmPrefix = root.getAttribute("data-world-lightmaps") || asset("3d/shop-lightmap-");
   const lmUrl = (k) => new URL(lmPrefix + k + (PHONE ? "-1k" : "") + ".webp", document.baseURI).href;
@@ -283,8 +319,8 @@ function start(THREE, GLTFLoader, canvas, gl) {
   const t0 = performance.now();
   const step = (name) => debug.steps.push(name + ":" + Math.round(performance.now() - t0));
   const loadTex = (u) => new Promise((res, rej) => new THREE.TextureLoader().load(u, res, undefined, rej));
-  // The GLB is fetched at once but parsed only at a rest (a 3.3 MB parse is
-  // one task that cannot be split).
+  // The GLB is fetched at once but parsed only at a rest, its meshes
+  // in rest-sized pieces (meshesAtRests).
   const loadGlb = (u) => fetch(u)
     .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error("http " + r.status))))
     .then((buf) => whenQuiet().then(() => new Promise((res, rej) => loader.parse(buf, u.slice(0, u.lastIndexOf("/") + 1), res, rej))));
