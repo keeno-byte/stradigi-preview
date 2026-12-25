@@ -242,6 +242,8 @@ p {
   border-radius: var(--radius-sm);
   border: 1px solid var(--line);
   background: transparent;
+  /* the button's own default ink is black: invisible bars on the night header */
+  color: var(--ink);
 }
 
 @media (min-width: 1024px) {
