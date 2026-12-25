@@ -190,6 +190,22 @@ if (!prefersReduced) {
   }
 
   ScrollTrigger.refresh();
+
+  // A reveal whose whole range clamps to scroll 0 (the group already sits
+  // above the 72% line at load: pricing cards, systems bento on laptops and
+  // phones) has start === end, and ScrollTrigger never advances a zero-length
+  // scrub: the cards stayed at alpha 0 for the visit. Such a group is already
+  // "arrived", so settle its tween at the end state, after every refresh.
+  var settleArrived = function () {
+    ScrollTrigger.getAll().forEach(function (t) {
+      var el = t.trigger;
+      if (t.animation && t.end <= t.start && el && typeof el.className === "string" && /(^|\s)cx-(stagger|left|right)(\s|$)/.test(el.className)) {
+        t.animation.progress(1);
+      }
+    });
+  };
+  ScrollTrigger.addEventListener("refresh", settleArrived);
+  settleArrived();
 }
 
 /* The load-in veil is lifted by an inline script right after its markup
