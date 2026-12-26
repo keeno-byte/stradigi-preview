@@ -78,10 +78,42 @@ if (!prefersReduced) {
 document.documentElement.classList.add("motion-core-ready");
 
 /* ---------------- entrance + scrubbed choreography ---------------- */
+// Phones: the card / headline entrances are NOT driven per frame by script.
+// A scrubbed GSAP tween re-writes opacity and transform on the main thread
+// at the page's frame clock (about 60 Hz), while the browser scrolls the
+// page itself on the compositor (up to 120 Hz on a ProMotion iPhone, and
+// ahead of script). The entrance then visibly steps against the scroll,
+// the "low frame rate" look. So on touch devices each group is launched
+// once when it scrolls into view and a CSS transition on transform and
+// opacity (compositor-run, display-rate, unaffected by main-thread work)
+// plays it. Desktop keeps the scrubbed version; reduced-motion keeps
+// everything visible (nothing is hidden or animated).
+var cssEntrance = touchUI && !prefersReduced;
+if (cssEntrance) {
+  document.documentElement.classList.add("cx-touch-entrance");
+  var cxTargets = document.querySelectorAll(".cx-left, .cx-right, .cx-stagger, .cx-words");
+  cxTargets.forEach(function (el) {
+    var kids = el.classList.contains("cx-stagger") ? el.children : el.classList.contains("cx-words") ? el.querySelectorAll(".cx-word-inner") : [];
+    for (var i = 0; i < kids.length; i++) kids[i].style.setProperty("--cx-i", Math.min(i, 8));
+  });
+  if ("IntersectionObserver" in window) {
+    var cxIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add("cx-in");
+        cxIO.unobserve(en.target);
+      });
+    }, { threshold: 0.08, rootMargin: "0px 0px -6% 0px" });
+    cxTargets.forEach(function (el) { cxIO.observe(el); });
+  } else {
+    cxTargets.forEach(function (el) { el.classList.add("cx-in"); });
+  }
+}
 if (!prefersReduced) {
   // Horizontal entrances: real scrubbed travel, so scrolling back
   // reverses them instead of leaving content stranded.
   gsap.utils.toArray(".cx-left, .cx-right").forEach(function (el) {
+    if (cssEntrance) return;
     var fromX = el.classList.contains("cx-left") ? -70 : 70;
     gsap.fromTo(el,
       { x: fromX, autoAlpha: 0 },
@@ -95,6 +127,7 @@ if (!prefersReduced) {
 
   // Staggered groups: children arrive in sequence, scrubbed together.
   gsap.utils.toArray(".cx-stagger").forEach(function (group) {
+    if (cssEntrance) return;
     var kids = group.children;
     if (!kids.length) return;
     gsap.fromTo(kids,
@@ -114,6 +147,7 @@ if (!prefersReduced) {
 
   // Word-mask headlines: each word rises out of its own clip.
   gsap.utils.toArray(".cx-words").forEach(function (host) {
+    if (cssEntrance) return;
     var words = host.querySelectorAll(".cx-word-inner");
     if (!words.length) return;
     gsap.fromTo(words,

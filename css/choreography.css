@@ -439,3 +439,25 @@ html:not(.js) .page-veil {
   .steps-rail-head,
   .price-card::after { display: none; }
 }
+
+/* Phones: entrances are one-shot CSS transitions (compositor-driven), launched by js/motion-core.js (.cx-in) when
+ * the group scrolls into view. See the comment above `cssEntrance` there. Only under .cx-touch-entrance, which
+ * is never set with reduced motion or on desktop, so nothing is hidden unless the script will reveal it. */
+html.cx-touch-entrance .cx-stagger > * {
+  opacity: 0; transform: translate3d(0, 28px, 0);
+  transition: opacity 0.55s cubic-bezier(0.22, 0.7, 0.2, 1), transform 0.55s cubic-bezier(0.22, 0.7, 0.2, 1);
+  transition-delay: calc(var(--cx-i, 0) * 70ms); will-change: opacity, transform;
+}
+html.cx-touch-entrance .cx-left { opacity: 0; transform: translate3d(-44px, 0, 0); }
+html.cx-touch-entrance .cx-right { opacity: 0; transform: translate3d(44px, 0, 0); }
+html.cx-touch-entrance .cx-left, html.cx-touch-entrance .cx-right {
+  transition: opacity 0.6s cubic-bezier(0.22, 0.7, 0.2, 1), transform 0.6s cubic-bezier(0.22, 0.7, 0.2, 1); will-change: opacity, transform;
+}
+html.cx-touch-entrance .cx-words .cx-word-inner {
+  transform: translate3d(0, 100%, 0);
+  transition: transform 0.6s cubic-bezier(0.22, 0.7, 0.2, 1); transition-delay: calc(var(--cx-i, 0) * 45ms); will-change: transform;
+}
+html.cx-touch-entrance .cx-stagger.cx-in > *, html.cx-touch-entrance .cx-left.cx-in, html.cx-touch-entrance .cx-right.cx-in {
+  opacity: 1; transform: none;
+}
+html.cx-touch-entrance .cx-words.cx-in .cx-word-inner { transform: none; }
