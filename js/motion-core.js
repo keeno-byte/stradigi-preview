@@ -37,8 +37,10 @@ import Lenis from "../assets/vendor/lenis.mjs";
 var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 // Phones and tablets: no hover, a finger for a pointer. Every effect
 // below that is timed on desktop gets a scroll-position-bound version
-// here instead (gesture SOP section 9: a timed one-shot with no finger
-// input is a FAIL on the phone). Desktop branches are untouched.
+// here instead (gesture SOP section 9). 2026-12-25: entrances on touch are
+// one-shot CSS transitions started by an IntersectionObserver (compositor
+// runs them; a per-frame scrubbed tween stepped against iOS's own scroll
+// and read as choppy), by Keeno's call. Desktop branches are untouched.
 var touchUI = window.matchMedia("(hover: none) and (pointer: coarse)").matches;
 
 gsap.registerPlugin(ScrollTrigger);
@@ -103,7 +105,7 @@ if (cssEntrance) {
         en.target.classList.add("cx-in");
         cxIO.unobserve(en.target);
       });
-    }, { threshold: 0.08, rootMargin: "0px 0px -6% 0px" });
+    }, { threshold: 0, rootMargin: "0px 0px -6% 0px" });
     cxTargets.forEach(function (el) { cxIO.observe(el); });
   } else {
     cxTargets.forEach(function (el) { el.classList.add("cx-in"); });
