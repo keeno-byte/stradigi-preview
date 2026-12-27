@@ -41,10 +41,10 @@
 .h15-c-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-variant-numeric:tabular-nums;padding-block:8px;border-block:1px solid var(--line)}
 .h15-c-was{color:var(--ink-soft);font-size:18px;text-decoration-thickness:1.5px}
 .h15-c-now{font:600 2.5rem/1.1 var(--font-display);color:var(--ink);letter-spacing:-.02em}
-.h15-c-per{font-size:12.5px;letter-spacing:.1em;color:var(--tint);font-weight:500}
+.h15-c-per{font-size:14px;letter-spacing:.1em;color:var(--tint);font-weight:500}
 .h15-c-feat-title{font-weight:600;color:var(--ink);font-size:16px}
 .h15-c-feat{display:grid;gap:8px}
-.h15-c-group{font-size:12.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--tint);font-weight:500;margin-top:8px}
+.h15-c-group{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--tint);font-weight:500;margin-top:8px}
 .h15-c-group:first-child{margin-top:0}
 .h15-c-feat ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
 .h15-c-feat li{position:relative;padding-left:16px;font-size:16px;line-height:1.5;color:var(--ink-soft)}

@@ -78,3 +78,5 @@
 | Step 3 | h14/index.html line 1333 |
 | Systems go live | h14/index.html line 1334 |
 | Mentorship, structure, and automation working together, with ongoing support along the way. | h14/index.html line 1335 |
+
+| (R3b) "Learn More" links removed: no link leaves /h15/ | hub note 11:07 AM |

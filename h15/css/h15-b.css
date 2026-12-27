@@ -120,7 +120,7 @@
   .h15-b-rail-link::before{content:"";position:absolute;left:-1px;top:8px;bottom:8px;width:2px;background:var(--blue-hi);transform:scaleY(0);transform-origin:center}
   .h15-b-rail-link:hover{transform:translateX(2px)}
   .h15-b-rail-link:hover::before{transform:scaleY(1)}
-  .h15-b-rail-num{color:var(--tint);font-size:12.5px;letter-spacing:.1em;font-variant-numeric:tabular-nums}
+  .h15-b-rail-num{color:var(--tint);font-size:14px;letter-spacing:.1em;font-variant-numeric:tabular-nums}
   .h15-b-panels{gap:32px}
   .h15-b-panel{padding:32px;gap:32px;transition:transform .15s var(--ease),border-color .15s}
   .h15-b-panel:hover{transform:translateY(-2px);border-color:var(--line-strong)}
@@ -131,7 +131,7 @@
     .h15-b-grid{timeline-scope:--h15s1,--h15s2,--h15s3,--h15s4,--h15s5,--h15s6}
     #sys-1{view-timeline-name:--h15s1} #sys-2{view-timeline-name:--h15s2} #sys-3{view-timeline-name:--h15s3}
     #sys-4{view-timeline-name:--h15s4} #sys-5{view-timeline-name:--h15s5} #sys-6{view-timeline-name:--h15s6}
-    .h15-b-rail-link{opacity:.62;animation:h15-b-on linear both;animation-range:cover 0% cover 100%}
+    .h15-b-rail-link{opacity:.92;animation:h15-b-on linear both;animation-range:cover 0% cover 100%}
     .h15-b-rail-link::before{animation:h15-b-bar linear both;animation-range:cover 0% cover 100%}
     .h15-b-rl-1,.h15-b-rl-1::before{animation-timeline:--h15s1}
     .h15-b-rl-2,.h15-b-rl-2::before{animation-timeline:--h15s2}
@@ -141,5 +141,5 @@
     .h15-b-rl-6,.h15-b-rl-6::before{animation-timeline:--h15s6}
   }
 }
-@keyframes h15-b-on{0%,30%{opacity:.62}42%,62%{opacity:1}74%,100%{opacity:.62}}
+@keyframes h15-b-on{0%,30%{opacity:.92}42%,62%{opacity:1}74%,100%{opacity:.92}}
 @keyframes h15-b-bar{0%,30%{transform:scaleY(0)}42%,62%{transform:scaleY(1)}74%,100%{transform:scaleY(0)}}

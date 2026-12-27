@@ -3,7 +3,7 @@
 @font-face{font-family:"Archivo";src:url("../assets/fonts/archivo-variable.woff2") format("woff2");font-weight:400 700;font-display:swap}
 :root{
   --bg:#070a11;--surface:#0d121c;--surface-2:#121a28;--line:rgba(255,255,255,.08);--line-strong:rgba(143,182,236,.22);
-  --ink:#f2f3f1;--ink-soft:#a9b3c4;--ink-mute:#6f7b90;
+  --ink:#f2f3f1;--ink-soft:#a9b3c4;--ink-mute:#8a95a9;
   --blue:#1d5fbf;--blue-hi:#4e8ce8;--blue-lo:#0b2a55;--tint:#8fb6ec;--live:#3fbe73;
   --font-display:"Sora",system-ui,sans-serif;--font-body:"Archivo",system-ui,sans-serif;
   --r-card:14px;--r-input:10px;--r-pill:999px;--gut:20px;--maxw:1200px;--nav-h:60px;--dock-h:64px;
@@ -26,10 +26,10 @@ p{margin:0;max-width:64ch}
 .container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gut)}
 .section{padding-block:72px}
 @media (min-width:1024px){.section{padding-block:128px}}
-.label{font-family:var(--font-body);font-size:12.5px;font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:var(--tint);font-variant-numeric:tabular-nums}
+.label{font-family:var(--font-body);font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:var(--tint);font-variant-numeric:tabular-nums}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:var(--r-input);font:600 16px/1 var(--font-body);color:#fff;background:var(--blue);border:1px solid transparent;text-align:center;transition:border-color .15s,transform .15s}
 .btn:hover{border-color:var(--blue-hi);transform:translateY(-2px)}
-.btn-ghost{background:rgba(255,255,255,.035);border-color:var(--line-strong);color:var(--ink)}
+.btn-ghost{background:rgba(13,18,28,.92);border-color:var(--line-strong);color:var(--ink)}
 .btn-block{width:100%}
 .card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--r-card);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
 .dot-live{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);vertical-align:middle}
