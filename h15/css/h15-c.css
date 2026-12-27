@@ -142,3 +142,5 @@
 @media (max-width:479px){.h15-c-plan-tag{min-height:calc(1.5em * 4)}}
 @media (max-width:379px){.h15-c-plan-tag{min-height:calc(1.5em * 5)}}
 @media (max-width:349px){.h15-c-price{min-height:88.4px}}
+
+/* R3i: the id="book" sits on the form card; html scroll-padding-top (nav + 12px) lands it just under the nav, so no extra scroll-margin here (it would add up to 144px) */
