@@ -13,7 +13,7 @@
 .h15-b-rail{display:none}
 .h15-b-panels{display:grid;gap:24px}
 
-.h15-b-panel{display:grid;gap:20px;padding:20px 16px;scroll-margin-top:calc(var(--nav-h) + 16px)}
+.h15-b-panel{display:grid;gap:20px;padding:34px 16px 20px;scroll-margin-top:calc(var(--nav-h) + 16px)}
 .h15-b-copy{display:grid;gap:12px;align-content:start;min-width:0}
 .h15-b-num{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}
 .h15-b-start{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border:1px solid var(--line-strong);border-radius:var(--r-pill);color:var(--ink)}
@@ -55,7 +55,7 @@
 
 /* narrowest phones (320 to 359): give the diagram room inside the 4:3 tile */
 @media (max-width:359px){
-  .h15-b-panel{padding:18px 12px}
+  .h15-b-panel{padding:32px 12px 18px}
   .h15-b-flow{left:10px;right:8px;--fg:6px}
   .h15-b-node{gap:8px}
   .h15-b-txt{padding:3px 8px}
@@ -97,7 +97,7 @@
 /* ---------- Tablet ---------- */
 @media (min-width:768px){
   .h15-b-head{margin-bottom:56px}
-  .h15-b-panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:28px;align-items:start}
+  .h15-b-panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:44px 28px 28px;align-items:start}
   .h15-b-flow{left:18px;right:18px;--fg:12px}
   .h15-b-node{gap:12px}
 
@@ -122,7 +122,7 @@
   .h15-b-rail-link:hover::before{transform:scaleY(1)}
   .h15-b-rail-num{color:var(--tint);font-size:14px;letter-spacing:.1em;font-variant-numeric:tabular-nums}
   .h15-b-panels{gap:32px}
-  .h15-b-panel{padding:32px;gap:32px;transition:transform .15s var(--ease),border-color .15s}
+  .h15-b-panel{padding:48px 32px 32px;gap:32px;transition:transform .15s var(--ease),border-color .15s}
   .h15-b-panel:hover{transform:translateY(-2px);border-color:var(--line-strong)}
 }
 /* active rail state, CSS only: each panel names a view timeline; the rail link reads it. Unsupported = all links equal (no-op). */
@@ -144,12 +144,15 @@
 @keyframes h15-b-on{0%,30%{opacity:.92}42%,62%{opacity:1}74%,100%{opacity:.92}}
 @keyframes h15-b-bar{0%,30%{transform:scaleY(0)}42%,62%{transform:scaleY(1)}74%,100%{transform:scaleY(0)}}
 
-/* R3c: each system card gets its own small code-drawn accent (blue family only) */
+/* R3d: each system card gets its own small code-drawn accent in a band ABOVE the numeral, fully inside the card (never clipped, never touching the number) */
 .h15-b-panel{position:relative}
-.h15-b-panel::before{content:"";position:absolute;top:0;left:24px;height:2px;width:56px;background:var(--blue-hi);opacity:.9;border-radius:2px}
-#sys-1::before{width:56px}
-#sys-2::before{width:2px;height:28px;box-shadow:8px 0 0 var(--blue-hi),16px 0 0 var(--blue-hi),24px 0 0 var(--blue-hi)}
-#sys-3::before{width:56px;height:2px;box-shadow:0 6px 0 var(--blue-hi);box-sizing:content-box}
-#sys-4::before{width:34px;height:34px;background:none;border:2px solid var(--blue-hi);border-top:0;border-radius:0 0 17px 17px}
-#sys-5::before{width:56px;height:2px;background:repeating-linear-gradient(90deg,var(--blue-hi) 0 12px,transparent 12px 20px)}
-#sys-6::before{width:2px;height:30px;background:var(--blue-hi);box-shadow:10px 8px 0 var(--blue-hi),20px 16px 0 var(--blue-hi)}
+.h15-b-panel::before{content:"";position:absolute;top:12px;left:16px;height:4px;width:4px;background:var(--blue-hi);border-radius:2px;pointer-events:none}
+#sys-1::before{width:56px;height:2px;top:13px}
+#sys-2::before{box-shadow:12px 0 0 var(--blue-hi),24px 0 0 var(--blue-hi),36px 0 0 var(--blue-hi)}
+#sys-3::before{width:56px;height:2px;top:11px;box-shadow:0 5px 0 var(--blue-hi)}
+#sys-4::before{width:8px;height:8px;background:none;border:2px solid var(--blue-hi);border-radius:50%;top:10px}
+#sys-5::before{width:56px;height:2px;top:13px;background:repeating-linear-gradient(90deg,var(--blue-hi) 0 12px,transparent 12px 20px)}
+#sys-6::before{box-shadow:10px 4px 0 var(--blue-hi),20px 8px 0 var(--blue-hi);top:10px}
+@media (min-width:768px){.h15-b-panel::before{left:28px;top:16px}#sys-1::before{top:17px}#sys-3::before{top:15px}#sys-4::before{top:14px}#sys-5::before{top:17px}#sys-6::before{top:14px}}
+@media (min-width:1024px){.h15-b-panel::before{left:32px;top:20px}#sys-1::before{top:21px}#sys-3::before{top:19px}#sys-4::before{top:18px}#sys-5::before{top:21px}#sys-6::before{top:18px}}
+@media (max-width:359px){.h15-b-panel::before{left:12px}}

@@ -137,3 +137,8 @@
 .h15-c-ph a{pointer-events:auto;color:var(--blue-hi);font-weight:600;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px}
 .h15-c-form-card.is-ready .h15-c-ph{display:none}
 .h15-c-form-card iframe{position:relative}
+
+/* R3d: reserve the tag-line height on narrow phones too (4 lines at 320) so the three plan cards match */
+@media (max-width:479px){.h15-c-plan-tag{min-height:calc(1.5em * 4)}}
+@media (max-width:379px){.h15-c-plan-tag{min-height:calc(1.5em * 5)}}
+@media (max-width:349px){.h15-c-price{min-height:88.4px}}

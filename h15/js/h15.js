@@ -21,4 +21,13 @@
   var t = d.querySelector("[data-nav-toggle]"), m = d.getElementById("h15-menu");
   if (t && m) m.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("a")) { t.setAttribute("aria-expanded", "false"); m.hidden = true; } });
   if (t && m) t.addEventListener("click", function () { var o = t.getAttribute("aria-expanded") === "true"; t.setAttribute("aria-expanded", String(!o)); m.hidden = o; });
+  /* booking form: load it when the page is idle (never in the middle of a scroll); at once if the visitor goes to #book */
+  var fr = d.querySelector("iframe[data-src]");
+  if (fr) {
+    var go = function () { if (fr.dataset.src) { fr.src = fr.dataset.src; fr.removeAttribute("data-src"); } };
+    var later = function () { setTimeout(function () { if ("requestIdleCallback" in window) requestIdleCallback(go, { timeout: 2000 }); else go(); }, 3000); };
+    if (location.hash === "#book") go();
+    if (d.readyState === "complete") later(); else window.addEventListener("load", later);
+    d.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest('a[href$="#book"]'); if (a) go(); });
+  }
 })();

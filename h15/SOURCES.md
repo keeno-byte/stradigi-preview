@@ -173,3 +173,5 @@ Sources: public home https://stradigi.io/ , staged https://stradigi.io/home-new/
 ## R3c additions (11:3x AM, local until RELEASE)
 - "Loading your booking form" (booking card placeholder, UI status text): new, requested by the hub 11:27 AM; status: changed. The Call 724-209-7020 link beside it is the existing booking-card link.
 - Pricing: the three feature lists now sit in a native dropdown headed by the existing "Core Suite Features" / "Plus Suite Features" / "Pro Suite Features" strings; every list item is unchanged word for word.
+
+## R3d (12:1x PM): no new strings. The booking iframe now loads when the page is idle (data-src set after load, 3 s plus idle) or at once on a tap to Book; per-card accents redrawn inside the card padding.
