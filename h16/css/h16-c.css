@@ -1,0 +1,146 @@
+/* /h15/ PART C: founder, who we help, proof, pricing, booking, footer. Mobile first. Tokens from h15-base.css. Animates transform/opacity only. */
+
+/* Booking form height: the ONE place to edit (lead measures real form heights). */
+:root{--h15-form-h:720px}
+@media (min-width:341px){:root{--h15-form-h:735px}}
+@media (min-width:401px){:root{--h15-form-h:728px}}
+@media (min-width:481px){:root{--h15-form-h:792px}}
+@media (min-width:768px){:root{--h15-form-h:792px}}
+
+.h15-c-head{display:grid;gap:12px;margin-bottom:32px}
+.h15-c-sub{color:var(--ink-soft);font-size:19px}
+
+/* Founder */
+.h15-c-founder-grid{display:grid;gap:32px;align-items:center}
+.h15-c-founder-photo{margin:0;display:grid;gap:12px}
+.h15-c-founder-photo img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:var(--r-card);border:1px solid var(--line);background:var(--surface)}
+.h15-c-founder-copy{display:grid;gap:24px}
+.h15-c-founder-quote{margin:0;padding-left:20px;border-left:1px solid var(--line-strong)}
+.h15-c-founder-quote p{font-size:19px;line-height:1.6;color:var(--ink);max-width:60ch}
+
+/* Who we help */
+.h15-c-who{background:linear-gradient(180deg,transparent,rgba(11,42,85,.18) 50%,transparent)}
+.h15-c-who-grid{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.h15-c-who-tile{padding:24px;display:grid;gap:8px;align-content:start}
+.h15-c-who-tile h3{font-size:1.25rem}
+.h15-c-who-tile p{color:var(--ink-soft)}
+.h15-c-icon{width:32px;height:32px;margin-bottom:8px;fill:none;stroke:var(--blue-hi);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* Proof: stacked cards (no horizontal row) */
+.h15-c-proof-list{display:grid;gap:16px}
+.h15-c-quote{margin:0;padding:24px;display:grid;gap:20px;align-content:space-between}
+.h15-c-quote blockquote{margin:0}
+.h15-c-quote blockquote p{font-size:18px;line-height:1.6;color:var(--ink)}
+.h15-c-quote figcaption{display:flex;align-items:center;gap:12px;color:var(--ink-soft);font-size:16px;line-height:1.4}
+.h15-c-mono{flex:none;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-strong);background:var(--blue-lo);color:var(--ink);font:600 15px/1 var(--font-display);letter-spacing:.02em}
+
+/* Pricing: equal weight, no highlighted tier */
+.h15-c-price-grid{display:grid;gap:16px;align-items:stretch}
+.h15-c-plan{padding:24px;display:grid;gap:16px;align-content:start}
+.h15-c-plan-tag{color:var(--ink-soft);font-size:16px}
+.h15-c-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-variant-numeric:tabular-nums;padding-block:8px;border-block:1px solid var(--line)}
+.h15-c-was{color:var(--ink-soft);font-size:18px;text-decoration-thickness:1.5px}
+.h15-c-now{font:600 2.5rem/1.1 var(--font-display);color:var(--ink);letter-spacing:-.02em}
+.h15-c-per{font-size:14px;letter-spacing:.1em;color:var(--tint);font-weight:500}
+.h15-c-feat-title{font-weight:600;color:var(--ink);font-size:16px}
+.h15-c-feat{display:grid;gap:8px}
+.h15-c-group{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--tint);font-weight:500;margin-top:8px}
+.h15-c-group:first-child{margin-top:0}
+.h15-c-feat ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
+.h15-c-feat li{position:relative;padding-left:16px;font-size:16px;line-height:1.5;color:var(--ink-soft)}
+.h15-c-feat li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;border:1px solid var(--blue-hi)}
+.h15-c-note{margin-top:24px;color:var(--ink-soft);font-size:16px}
+
+/* Booking */
+.h15-c-book{position:relative;overflow:hidden;isolation:isolate}
+.h15-c-book-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22;z-index:-2}
+.h15-c-book::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--bg) 0%,rgba(7,10,17,.86) 30%,rgba(7,10,17,.92) 100%)}
+.h15-c-book-grid{display:grid;gap:32px;align-items:start}
+.h15-c-book-copy{display:grid;gap:20px}
+.h15-c-book-lead{color:var(--ink-soft)}
+.h15-c-step{position:relative;display:grid;gap:8px;padding:4px 0 4px 24px}
+.h15-c-step p:not(.label){color:var(--ink-soft)}
+.h15-c-rail{position:absolute;left:0;top:6px;bottom:6px;width:1px;background:var(--line-strong);overflow:hidden}
+.h15-c-pulse{position:absolute;left:-2px;top:0;width:5px;height:28px;border-radius:3px;background:linear-gradient(180deg,transparent,var(--blue-hi),transparent);opacity:0}
+.h15-c-book-calm{color:var(--ink-soft)}
+.h15-c-call{display:grid;gap:12px;justify-items:start}
+.h15-c-call .btn{min-width:240px}
+.h15-c-hours{display:flex;align-items:center;gap:10px;color:var(--ink-soft);font-size:16px;font-variant-numeric:tabular-nums}
+/* light paper card around the CRM's own light form: one shadow level, cobalt seam */
+.h15-c-form-card{background:var(--surface-2);border-radius:var(--r-card);padding:16px;border:1px solid rgba(78,140,232,.4);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);min-height:calc(var(--h15-form-h) + 34px);margin-inline:4px} /* wrapper = iframe height + 2x16 padding + 2x1 border */
+.h15-c-form-card iframe{display:block;border-radius:var(--r-input);background:#f6f8fb}
+
+/* Footer: padding for the phone dock */
+.h15-c-footer{border-top:1px solid var(--line);background:var(--surface);padding-top:48px;padding-bottom:calc(var(--dock-h) + env(safe-area-inset-bottom) + 16px)}
+.h15-c-foot-grid{display:grid;gap:32px}
+.h15-c-foot-brand{display:grid;gap:16px}
+.h15-c-foot-brand p{color:var(--ink-soft);font-size:16px}
+.h15-c-logo{display:inline-flex;align-items:center;justify-self:start;min-height:48px;padding:8px 14px;background:#fff;border-radius:var(--r-input)}
+.h15-c-logo img{width:120px;height:auto}
+.h15-c-foot-col h3{margin-bottom:8px}
+.h15-c-foot-col ul,.h15-c-foot-legal ul{list-style:none;margin:0;padding:0}
+.h15-c-foot-col ul{display:grid;gap:8px}
+.h15-c-foot-col li{color:var(--ink-soft);font-size:16px;line-height:1.5}
+.h15-c-foot-col li:not(:has(a)){padding-block:8px}
+.h15-c-foot-col a,.h15-c-foot-legal a{display:inline-flex;align-items:center;min-height:44px;min-width:48px;color:var(--ink-soft);font-size:16px}
+.h15-c-foot-col a:hover,.h15-c-foot-legal a:hover{color:var(--ink)}
+.h15-c-foot-legal{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:8px;color:var(--ink-mute)}
+.h15-c-foot-legal p{font-size:16px;color:var(--ink-soft)}
+.h15-c-foot-legal ul{display:flex;flex-wrap:wrap;gap:8px 24px}
+
+/* Motion: pulse along the step rail; desktop hover lift */
+@media (prefers-reduced-motion:no-preference){
+  .h15-c-pulse{animation:h15-c-travel 3.2s ease-in-out infinite}
+  @keyframes h15-c-travel{0%{transform:translateY(-28px);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateY(160px);opacity:0}}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .h15-c-who-tile,.h15-c-quote,.h15-c-plan{transition:border-color .15s,transform .15s}
+  .h15-c-who-tile:hover,.h15-c-quote:hover,.h15-c-plan:hover{border-color:var(--line-strong);transform:translateY(-2px)}
+}
+@media (prefers-reduced-motion:reduce){.h15-c-pulse{opacity:1;top:40%}}
+
+@media (min-width:768px){
+  .h15-c-who-grid{grid-template-columns:1fr 1fr}
+  .h15-c-form-card{margin-inline:0}
+  .h15-c-foot-grid{grid-template-columns:1fr 1fr}
+  .h15-c-foot-legal{grid-template-columns:1fr auto;align-items:center}
+}
+@media (min-width:1024px){
+  .h15-c-head{margin-bottom:48px}
+  .h15-c-founder-grid{grid-template-columns:5fr 7fr;gap:72px}
+  .h15-c-founder-quote{padding-left:32px}
+  .h15-c-founder-quote p{font-size:1.5rem;line-height:1.5;letter-spacing:-.005em;font-family:var(--font-display);font-weight:400}
+  .h15-c-who-grid{grid-template-columns:repeat(4,1fr)}
+  .h15-c-proof-list{grid-template-columns:repeat(3,1fr)}
+  .h15-c-price-grid{grid-template-columns:repeat(3,1fr)}
+  .h15-c-book-grid{grid-template-columns:5fr 7fr;gap:72px}
+  .h15-c-footer{padding-bottom:48px}
+  .h15-c-foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr;gap:48px}
+}
+
+/* R3: no blank white box while the CRM form loads: dark card first, the form fades in on load */
+.js .h15-c-form-card iframe{opacity:0;transition:opacity .3s var(--ease);background:transparent}
+.js .h15-c-form-card.is-ready iframe{opacity:1}
+.h15-c-form-card.is-ready{background:#f6f8fb}
+
+/* R3c: equal pricing cards (features in a native details, same words), booking placeholder, one accent per system card */
+.h15-c-price-grid{align-items:stretch}
+.h15-c-plan{align-content:start}
+.h15-c-plan-tag{min-height:calc(1.5em * 3)}
+.h15-c-details{border-top:1px solid var(--line);padding-top:4px}
+.h15-c-details summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;min-height:48px}
+.h15-c-details summary::-webkit-details-marker{display:none}
+.h15-c-details summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--blue-hi);border-bottom:2px solid var(--blue-hi);transform:rotate(45deg);transition:transform .2s var(--ease);margin-right:6px}
+.h15-c-details[open] summary::after{transform:rotate(-135deg)}
+.h15-c-form-card{position:relative}
+.h15-c-ph{position:absolute;inset:16px;display:grid;place-content:center;gap:12px;text-align:center;color:var(--ink-soft);pointer-events:none}
+.h15-c-ph a{pointer-events:auto;color:var(--blue-hi);font-weight:600;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px}
+.h15-c-form-card.is-ready .h15-c-ph{display:none}
+.h15-c-form-card iframe{position:relative}
+
+/* R3d: reserve the tag-line height on narrow phones too (4 lines at 320) so the three plan cards match */
+@media (max-width:479px){.h15-c-plan-tag{min-height:calc(1.5em * 4)}}
+@media (max-width:379px){.h15-c-plan-tag{min-height:calc(1.5em * 5)}}
+@media (max-width:349px){.h15-c-price{min-height:88.4px}}
+
+/* R3i: the id="book" sits on the form card; html scroll-padding-top (nav + 12px) lands it just under the nav, so no extra scroll-margin here (it would add up to 144px) */
