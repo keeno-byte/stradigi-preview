@@ -122,3 +122,18 @@
 .js .h15-c-form-card iframe{opacity:0;transition:opacity .3s var(--ease);background:transparent}
 .js .h15-c-form-card.is-ready iframe{opacity:1}
 .h15-c-form-card.is-ready{background:#f6f8fb}
+
+/* R3c: equal pricing cards (features in a native details, same words), booking placeholder, one accent per system card */
+.h15-c-price-grid{align-items:stretch}
+.h15-c-plan{align-content:start}
+.h15-c-plan-tag{min-height:calc(1.5em * 3)}
+.h15-c-details{border-top:1px solid var(--line);padding-top:4px}
+.h15-c-details summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;min-height:48px}
+.h15-c-details summary::-webkit-details-marker{display:none}
+.h15-c-details summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--blue-hi);border-bottom:2px solid var(--blue-hi);transform:rotate(45deg);transition:transform .2s var(--ease);margin-right:6px}
+.h15-c-details[open] summary::after{transform:rotate(-135deg)}
+.h15-c-form-card{position:relative}
+.h15-c-ph{position:absolute;inset:16px;display:grid;place-content:center;gap:12px;text-align:center;color:var(--ink-soft);pointer-events:none}
+.h15-c-ph a{pointer-events:auto;color:var(--blue-hi);font-weight:600;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px}
+.h15-c-form-card.is-ready .h15-c-ph{display:none}
+.h15-c-form-card iframe{position:relative}

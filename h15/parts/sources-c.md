@@ -61,3 +61,4 @@ Labels written in source case; CSS uppercases .label text (Jason Tapolci, Founde
 | Jason Tapolci, founder of Stradigi (img alt) | h14/index.html (line 1344 alt, first clause only; award clause dropped) |
 | Stradigi (logo alt) | h14/index.html (line 1496) |
 | Lead Generation (iframe title, required as-is) | PART-C brief, R1 iframe block |
+| (R3c) Loading your booking form | booking card placeholder, shown until the CRM form loads | hub request 11:27 AM (UI status text, new) |

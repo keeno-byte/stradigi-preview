@@ -143,3 +143,13 @@
 }
 @keyframes h15-b-on{0%,30%{opacity:.92}42%,62%{opacity:1}74%,100%{opacity:.92}}
 @keyframes h15-b-bar{0%,30%{transform:scaleY(0)}42%,62%{transform:scaleY(1)}74%,100%{transform:scaleY(0)}}
+
+/* R3c: each system card gets its own small code-drawn accent (blue family only) */
+.h15-b-panel{position:relative}
+.h15-b-panel::before{content:"";position:absolute;top:0;left:24px;height:2px;width:56px;background:var(--blue-hi);opacity:.9;border-radius:2px}
+#sys-1::before{width:56px}
+#sys-2::before{width:2px;height:28px;box-shadow:8px 0 0 var(--blue-hi),16px 0 0 var(--blue-hi),24px 0 0 var(--blue-hi)}
+#sys-3::before{width:56px;height:2px;box-shadow:0 6px 0 var(--blue-hi);box-sizing:content-box}
+#sys-4::before{width:34px;height:34px;background:none;border:2px solid var(--blue-hi);border-top:0;border-radius:0 0 17px 17px}
+#sys-5::before{width:56px;height:2px;background:repeating-linear-gradient(90deg,var(--blue-hi) 0 12px,transparent 12px 20px)}
+#sys-6::before{width:2px;height:30px;background:var(--blue-hi);box-shadow:10px 8px 0 var(--blue-hi),20px 16px 0 var(--blue-hi)}
