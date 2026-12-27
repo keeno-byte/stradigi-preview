@@ -93,6 +93,8 @@
 }
 /* phone landscape (844x390): compact so everything clears the fold */
 @media (orientation:landscape) and (max-height:520px){
+  /* R3c-2: landscape phone: solid plate behind the hero text so no frame of the loop can drop the contrast under 4.5 */
+  .h15-a-copy{background:rgba(7,10,17,.92);padding:12px 18px 14px;border-radius:12px;margin-left:-6px}
   .h15-a-grid{padding-top:16px;padding-bottom:16px}
   .h15-a-label{margin-bottom:8px}
   .h15-a-h1,.h15-a-hero[data-h="b"] .h15-a-h1{font-size:2rem;margin-bottom:8px}
