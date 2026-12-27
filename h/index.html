@@ -1457,7 +1457,7 @@ html { scroll-padding-top: calc(var(--header-h) + 8px); }
         css.rel = "stylesheet";
         css.href = "css/world.css?v=20261222r3i";
         document.head.appendChild(css);
-        import("./js/world.js?v=20261224s3").catch(function (err) {
+        import(new URL("js/world.js?v=20261224s3", document.baseURI).href).catch(function (err) {
           root.classList.add("no-world");
           console.warn("world: still tier", err && err.message);
         });
