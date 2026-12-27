@@ -1,0 +1,91 @@
+<!-- PART A (top of page): skip link, sticky header + phone menu, hero (variants a|b|c via data-h), proof strip, phone dock.
+     Needs: h15/css/h15-base.css, h15/css/h15-a.css, h15/js/h15.js (data-loop, data-reveal, data-nav-toggle). Page needs <base href="../"> and viewport-fit=cover. -->
+<a class="h15-a-skip" href="h15/#book">Book a free session</a>
+
+<header class="h15-a-nav">
+  <div class="container h15-a-nav-in">
+    <a class="h15-a-logo" href="h15/" aria-label="Stradigi home">
+      <img src="h15/assets/logo/stradigi-logo.png" alt="Stradigi" width="54" height="26" decoding="async">
+    </a>
+    <nav class="h15-a-links" aria-label="Primary">
+      <a href="h15/#systems">Systems</a>
+      <a href="h15/#pricing">Pricing</a>
+      <a href="h15/#founder">About</a>
+      <a href="h15/#book">Contact</a>
+    </nav>
+    <a class="btn h15-a-cta" href="h15/#book">Book a free session</a>
+    <button class="h15-a-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="h15-menu" aria-label="Toggle menu">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line class="h15-a-l1" x1="4" y1="7" x2="20" y2="7"/><line class="h15-a-l2" x1="4" y1="12" x2="20" y2="12"/><line class="h15-a-l3" x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+  </div>
+  <ul class="h15-a-menu" id="h15-menu" hidden>
+    <li><a href="h15/#systems">Systems</a></li>
+    <li><a href="h15/#pricing">Pricing</a></li>
+    <li><a href="h15/#founder">About</a></li>
+    <li><a href="h15/#book">Contact</a></li>
+  </ul>
+</header>
+
+<section class="h15-a-hero" id="h15-hero" data-h="a" aria-labelledby="h15-a-h1">
+  <div class="h15-a-media" aria-hidden="true">
+    <picture>
+      <source media="(orientation: landscape)" srcset="h15/assets/web/H1-800.webp 800w, h15/assets/web/H1-1600.webp 1600w" sizes="100vw" width="1600" height="900">
+      <img class="h15-a-still" src="h15/assets/web/H2-540.webp" srcset="h15/assets/web/H2-540.webp 540w, h15/assets/web/H2-1080.webp 1080w" sizes="100vw" width="1080" height="1920" alt="" fetchpriority="high" decoding="async">
+    </picture>
+    <video class="h15-a-vid h15-a-vid-p" data-loop muted playsinline loop preload="none" width="480" height="854">
+      <source src="h15/assets/web/L2.mp4" type="video/mp4" media="(orientation: portrait)">
+    </video>
+    <video class="h15-a-vid h15-a-vid-l" data-loop muted playsinline loop preload="none" width="854" height="480">
+      <source src="h15/assets/web/L1.mp4" type="video/mp4" media="(orientation: landscape)">
+    </video>
+    <div class="h15-a-ambient"></div>
+    <div class="h15-a-scrim"></div>
+  </div>
+
+  <div class="container h15-a-grid">
+    <div class="h15-a-copy">
+      <p class="label h15-a-label"><span data-v="a">Work on your business. Not in your business.</span><span data-v="b">AI Automation for Small Businesses</span><span data-v="c">Work on your business. Not in your business.</span></p>
+      <h1 class="h15-a-h1" id="h15-a-h1"><span data-v="a">AI Automation for Small Businesses</span><span data-v="b">Work on your business. Not in your business.</span><span data-v="c">One standard, not a stack of software.</span></h1>
+      <p class="h15-a-sub">The Stradigi Success System™ connects growth mentorship, automation, and four more real systems, so nothing falls through the cracks.</p>
+      <div class="h15-a-ctas">
+        <a class="btn h15-a-btn" href="h15/#book">Book a free session</a>
+        <a class="btn btn-ghost h15-a-btn" href="h15/#systems">See the six systems</a>
+      </div>
+    </div>
+
+    <div class="h15-a-console" aria-hidden="true" data-reveal style="--i:1">
+      <div class="h15-a-con-head"><span class="label">The Stradigi Success System™</span></div>
+      <ul class="h15-a-con-rows">
+        <li style="--r:0"><span class="dot-live"></span><span class="h15-a-con-name">Growth Mentorship™</span><span class="h15-a-con-line"><i></i></span></li>
+        <li style="--r:1"><span class="dot-live"></span><span class="h15-a-con-name">Smart Automation™</span><span class="h15-a-con-line"><i></i></span></li>
+        <li style="--r:2"><span class="dot-live"></span><span class="h15-a-con-name">Authority Builder™</span><span class="h15-a-con-line"><i></i></span></li>
+        <li style="--r:3"><span class="dot-live"></span><span class="h15-a-con-name">Business Engine™</span><span class="h15-a-con-line"><i></i></span></li>
+        <li style="--r:4"><span class="dot-live"></span><span class="h15-a-con-name">Financial Clarity System™</span><span class="h15-a-con-line"><i></i></span></li>
+        <li style="--r:5"><span class="dot-live"></span><span class="h15-a-con-name">Productivity Powerhouse™</span><span class="h15-a-con-line"><i></i></span></li>
+      </ul>
+      <div class="h15-a-con-foot"><span class="label">One Standard. Six Systems. Unlimited Growth.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="h15-a-proof" aria-label="Contact">
+  <ul class="container h15-a-proof-in">
+    <li data-reveal style="--i:0">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
+      <span>2400 Ansys Dr, Suite 102<br>Canonsburg, PA 15317</span>
+    </li>
+    <li data-reveal style="--i:1">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a12 12 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg>
+      <a class="h15-a-tel" href="tel:7242097020">724-209-7020</a>
+    </li>
+    <li data-reveal style="--i:2">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+      <span>Mon–Sun, 9am–5pm</span>
+    </li>
+  </ul>
+</section>
+
+<div class="h15-a-dock">
+  <a class="btn btn-ghost h15-a-dock-btn" href="tel:7242097020">Call 724-209-7020</a>
+  <a class="btn h15-a-dock-btn" href="h15/#book">Book a free session</a>
+</div>
