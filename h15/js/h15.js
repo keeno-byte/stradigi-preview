@@ -21,30 +21,33 @@
   var t = d.querySelector("[data-nav-toggle]"), m = d.getElementById("h15-menu");
   if (t && m) m.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("a")) { t.setAttribute("aria-expanded", "false"); m.hidden = true; } });
   if (t && m) t.addEventListener("click", function () { var o = t.getAttribute("aria-expanded") === "true"; t.setAttribute("aria-expanded", String(!o)); m.hidden = o; });
-  /* booking form: never loaded from a page-load timer. src is set (1) 500 ms after a Book tap's scroll brings the card into view (hard fallback 1500 ms after the tap), (2) 500 ms after load when the URL is #book, (3) after the visitor has lingered 1200 ms continuously with the card in view (leaving view cancels it). */
+  /* booking form: never loaded from a page-load timer, and never while the page is moving. src is set (1) after a Book tap once the card is in view and the page has been still 300 ms (hard fallback 1500 ms after the tap), (2) 500 ms after load when the URL is #book, (3) when the card has been in view 1200 ms AND the page has been still 600 ms. Stillness is read by polling scrollTop every 150 ms while the card is in view: no scroll, wheel or touch listener, no rAF. */
   var fr = d.querySelector("iframe[data-src]");
   if (fr) {
-    var go = function () { if (fr.dataset.src) { fr.src = fr.dataset.src; fr.removeAttribute("data-src"); } };
+    var go = function () { if (fr.dataset.src) { fr.src = fr.dataset.src; fr.removeAttribute("data-src"); stop(); } };
     var card = fr.closest(".h15-c-form-card") || fr.parentNode;
-    var tapPending = false, tapHard = null, tapSoon = null, linger = null;
-    var startSoon = function () { clearTimeout(tapSoon); tapSoon = setTimeout(go, 500); };
-    var hasIO = "IntersectionObserver" in window, inView = false;
+    var tapHard = null, tapPending = false, poll = null, inViewMs = 0, stillMs = 0, lastTop = -1, hasIO = "IntersectionObserver" in window, inView = false;
+    var top = function () { return (d.scrollingElement || d.documentElement).scrollTop; };
+    var stop = function () { clearInterval(poll); poll = null; inViewMs = 0; stillMs = 0; lastTop = -1; };
+    var start = function () {
+      if (poll || !fr.dataset.src) return;
+      inViewMs = 0; stillMs = 0; lastTop = top();
+      poll = setInterval(function () {
+        var t = top(); inViewMs += 150;
+        if (t === lastTop) stillMs += 150; else { stillMs = 0; lastTop = t; }
+        if ((tapPending && stillMs >= 300) || (inViewMs >= 1200 && stillMs >= 600)) go();
+      }, 150);
+    };
     if (hasIO) {
       new IntersectionObserver(function (es) {
-        es.forEach(function (e) {
-          inView = e.isIntersecting;
-          if (inView) {
-            if (tapPending) { tapPending = false; startSoon(); }
-            if (!linger) linger = setTimeout(go, 1200);
-          } else { clearTimeout(linger); linger = null; }
-        });
+        es.forEach(function (e) { inView = e.isIntersecting; if (inView) start(); else stop(); });
       }, { threshold: 0 }).observe(card);
     }
     d.addEventListener("click", function (e) {
       var a = e.target.closest && e.target.closest('a[href$="#book"]');
       if (!a || !fr.dataset.src) return;
       clearTimeout(tapHard); tapHard = setTimeout(go, 1500);
-      if (hasIO && !inView) tapPending = true; else startSoon();
+      tapPending = true; if (hasIO && inView) start();
     });
     if (location.hash === "#book") { var h = function () { setTimeout(go, 500); }; if (d.readyState === "complete") h(); else window.addEventListener("load", h); }
   }
