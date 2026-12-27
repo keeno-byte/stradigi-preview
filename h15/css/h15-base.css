@@ -34,7 +34,7 @@ p{margin:0;max-width:64ch}
 .card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--r-card);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
 .dot-live{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);vertical-align:middle}
 /* reveal: JS adds .is-in once per block (IntersectionObserver). Without JS everything shows. */
-.js [data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .52s var(--ease),transform .52s var(--ease);transition-delay:calc(var(--i,0)*60ms)}
+.js [data-reveal]{opacity:.35;transform:translateY(10px);transition:opacity .52s var(--ease),transform .52s var(--ease);transition-delay:calc(var(--i,0)*60ms)}
 .js [data-reveal].is-in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js [data-reveal]{opacity:1;transform:none;transition:none}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

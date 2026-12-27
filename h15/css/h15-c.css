@@ -67,7 +67,7 @@
 .h15-c-call .btn{min-width:240px}
 .h15-c-hours{display:flex;align-items:center;gap:10px;color:var(--ink-soft);font-size:16px;font-variant-numeric:tabular-nums}
 /* light paper card around the CRM's own light form: one shadow level, cobalt seam */
-.h15-c-form-card{background:#f6f8fb;border-radius:var(--r-card);padding:16px;border:1px solid rgba(78,140,232,.4);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);min-height:calc(var(--h15-form-h) + 34px);margin-inline:4px} /* wrapper = iframe height + 2x16 padding + 2x1 border */
+.h15-c-form-card{background:var(--surface-2);border-radius:var(--r-card);padding:16px;border:1px solid rgba(78,140,232,.4);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);min-height:calc(var(--h15-form-h) + 34px);margin-inline:4px} /* wrapper = iframe height + 2x16 padding + 2x1 border */
 .h15-c-form-card iframe{display:block;border-radius:var(--r-input);background:#f6f8fb}
 
 /* Footer: padding for the phone dock */
@@ -117,3 +117,8 @@
   .h15-c-footer{padding-bottom:48px}
   .h15-c-foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr;gap:48px}
 }
+
+/* R3: no blank white box while the CRM form loads: dark card first, the form fades in on load */
+.js .h15-c-form-card iframe{opacity:0;transition:opacity .3s var(--ease);background:transparent}
+.js .h15-c-form-card.is-ready iframe{opacity:1}
+.h15-c-form-card.is-ready{background:#f6f8fb}

@@ -7,7 +7,7 @@
   var rv = [].slice.call(d.querySelectorAll("[data-reveal]"));
   if (!("IntersectionObserver" in window) || reduce) { rv.forEach(function (e) { e.classList.add("is-in"); }); }
   else {
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px 35% 0px", threshold: 0 });
     rv.forEach(function (e) { io.observe(e); });
   }
   /* loops: [data-loop] videos load when near, play only while in view, one at a time; never under reduced motion */

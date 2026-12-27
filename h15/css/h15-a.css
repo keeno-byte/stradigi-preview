@@ -6,9 +6,7 @@
 .h15-a-skip:focus,.h15-a-skip:focus-visible{transform:none;opacity:1}
 
 /* ---------- sticky header ---------- */
-.h15-a-nav{position:sticky;top:0;z-index:50;background:rgba(7,10,17,.94);border-bottom:1px solid var(--line)}
-@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
-  .h15-a-nav{background:rgba(7,10,17,.68);-webkit-backdrop-filter:saturate(140%) blur(14px);backdrop-filter:saturate(140%) blur(14px)}
+.h15-a-nav{position:sticky;top:0;z-index:50;background:#070a11;border-bottom:1px solid var(--line)}
 }
 .h15-a-nav-in{display:flex;align-items:center;gap:8px;height:var(--nav-h);padding-inline:max(var(--gut),env(safe-area-inset-left)) max(var(--gut),env(safe-area-inset-right))}
 .h15-a-logo{display:inline-flex;align-items:center;min-height:48px;min-width:48px;margin-right:auto}
@@ -113,7 +111,7 @@
 .h15-a-dock{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center;
   height:calc(var(--dock-h) + env(safe-area-inset-bottom));
   padding:8px max(var(--gut),env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom)) max(var(--gut),env(safe-area-inset-right));
-  background:rgba(7,10,17,.97);border-top:1px solid var(--line-strong)}
+  background:#070a11;border-top:1px solid var(--line-strong)}
 .h15-a-dock-btn{min-height:48px;padding:0 8px;white-space:nowrap;font-size:16px;letter-spacing:-.01em}
 .h15-a-dock .btn:hover{transform:none}
 @media (max-width:374px){.h15-a-dock{gap:6px;padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}.h15-a-dock-btn{padding:0 4px;letter-spacing:-.02em}}
@@ -171,3 +169,6 @@
   .h15-a-con-rows li{padding:15px 24px}
   .h15-a-con-head,.h15-a-con-foot{padding:18px 24px}
 }
+
+/* R3: phone header carries the menu only (the hero and the dock already say Book a free session) */
+@media (max-width:767px){.h15-a-cta{display:none}}

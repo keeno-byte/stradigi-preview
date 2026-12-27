@@ -10,7 +10,7 @@
 | Work on your business. Not in your business. | hero label (a, c); h1 (b) | h14/index.html hero ("Work on your business." / "Not in your business."); https://stradigi.io/ ("Work On Your Business...Not In Your Business") |
 | AI Automation for Small Businesses | hero h1 (a); label (b) | https://stradigi.io/ h1 |
 | One standard, not a stack of software. | hero h1 (c) | h14/index.html hero |
-| The Stradigi Success System™ connects growth mentorship, automation, and four more real systems, so nothing falls through the cracks. | hero sub | h14/index.html hero |
+| Helping small business owners across Canonsburg, Washington County, and Pittsburgh simplify growth, automate operations, and work on their business instead of in it. | hero sub | h14/index.html hero |
 | See the six systems | hero ghost button | h14/index.html hero button |
 | The Stradigi Success System™ | console header | h14/index.html systems section heading |
 | Growth Mentorship™ / Smart Automation™ / Authority Builder™ / Business Engine™ / Financial Clarity System™ / Productivity Powerhouse™ | console rows | h14/index.html systems list and footer |
@@ -23,3 +23,5 @@
 | Toggle menu (aria-label only, not visible) | menu button | h14/index.html nav-toggle aria-label |
 | Stradigi home (aria-label only) | logo link | h14/index.html nav-logo aria-label |
 | Primary / The six systems (aria-labels only) | nav | h14/index.html aria-labels |
+
+| (R3) hero sub now the footer blurb: "Helping small business owners across Canonsburg, Washington County, and Pittsburgh simplify growth, automate operations, and work on their business instead of in it." | https://keeno-byte.github.io/stradigi-preview/h14/ footer (and stradigi.io footer) |
