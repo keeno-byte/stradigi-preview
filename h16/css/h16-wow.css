@@ -145,7 +145,6 @@ html:not(.js) .w-rig{transform:translateY(-96px)}
 .w-net i.m{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;box-shadow:0 0 0 7px rgba(78,140,232,.16),0 0 20px rgba(78,140,232,.6)}
 @keyframes w-npulse{0%,100%{opacity:.4}50%{opacity:.95}}
 @media (max-width:767px) and (min-height:621px){.w-net-p{display:block}}
-@media (max-width:767px) and (min-height:800px){.w-net-t{display:block}}
 @media (min-width:768px) and (min-height:621px) and (min-aspect-ratio:6/5){.w-net-db{display:block}}
 @media (min-width:768px) and (min-height:760px) and (min-aspect-ratio:6/5){.w-net-dt{display:block}}
 @media (prefers-reduced-motion:reduce){.w-hamb,.w-nets,.w-net line,.w-net i,.w-amb-s{animation:none!important}.w-amb-s{display:none}.w-net line{opacity:.3}.w-net i{opacity:.7}}
@@ -155,5 +154,18 @@ html:not(.js) .w-rig{transform:translateY(-96px)}
 @keyframes w-glowdrift{from{transform:translate3d(-40px,-24px,0) scale(1);opacity:.09}to{transform:translate3d(110px,48px,0) scale(1.14);opacity:.14}}
 @media (min-width:768px) and (min-height:621px) and (min-aspect-ratio:6/5){.w-hglow{display:block}}
 @media (prefers-reduced-motion:reduce){.w-hglow{animation:none!important;opacity:.12}}
+
+/* round 5 (hub: Safari's real viewport is about 430 x 740 to 800; the tall-phone chain keyed on 800 px missed it). The under-the-buttons chain is a box of its own, placed in pixels below the buttons (they end at about 436 px at 430 wide and 458 px at 390 wide from the hero top) and above the stack, shown only when that band is at least 50 px tall. */
+.w-net-t{inset:auto 0 100px 0}
+@media (max-width:767px) and (min-width:420px) and (min-height:726px){.w-net-t{display:block;top:454px}}
+@media (max-width:419px) and (min-width:376px) and (min-height:748px){.w-net-t{display:block;top:476px}}
+/* desktop chains follow the content column (152 to 1288 at 1440), not the page edges */
+@media (min-width:768px){.w-net-dt,.w-net-db{left:max(var(--gut),calc((100% - var(--maxw))/2 + var(--gut)));right:max(var(--gut),calc((100% - var(--maxw))/2 + var(--gut)));inset-inline:max(var(--gut),calc((100% - var(--maxw))/2 + var(--gut)))}}
+/* glow behind the headline: visible (hub's measure: at least +18 blue levels over the baseline) and drifting at least 100 px in under 20 s */
+.w-hglow{animation:w-glowdrift 24s ease-in-out infinite alternate;opacity:.3}
+@keyframes w-glowdrift{from{transform:translate3d(-70px,-34px,0) scale(1);opacity:.24}to{transform:translate3d(170px,70px,0) scale(1.18);opacity:.34}}
+
+.w-hglow{left:max(0px,calc((100% - var(--maxw))/2 + var(--gut) - 100px))}
+@media (max-width:370px) and (max-height:699px){.w-net-p{display:none}}
 
 .h15-b-panel:nth-child(1){--k:0}.h15-b-panel:nth-child(2){--k:1}.h15-b-panel:nth-child(3){--k:2}.h15-b-panel:nth-child(4){--k:3}.h15-b-panel:nth-child(5){--k:4}.h15-b-panel:nth-child(6){--k:5}.h15-c-plan:nth-child(2){--k:1}.h15-c-plan:nth-child(3){--k:2}
