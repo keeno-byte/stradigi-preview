@@ -127,17 +127,27 @@ html:not(.js) .w-rig{transform:translateY(-96px)}
 /* hero ambient layer (R6 round 2, Keeno 12-28): six faint nodes linked by faint lines drift and breathe behind the headline, with two slow light bands crossing. Low opacity (about 10 to 25 percent), 26 to 30 s loops, transform and opacity only, nothing blurred, paused off screen, still frame under reduced motion. */
 .w-hamb{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;opacity:.55;animation:w-ambin 2.2s ease .2s both}
 @keyframes w-ambin{from{opacity:0}to{opacity:.55}}
-.w-hamb svg{position:absolute;inset:0;width:100%;height:100%}
-.w-amb-g{transform-origin:500px 500px;animation:w-ambdrift 28s ease-in-out infinite alternate;animation-play-state:var(--w-play,running)}
-@keyframes w-ambdrift{from{transform:translate3d(-16px,10px,0) rotate(-1.6deg)}to{transform:translate3d(16px,-10px,0) rotate(1.6deg)}}
-.w-amb-l line{stroke:#4e8ce8;stroke-width:1.4;opacity:.32}
-.w-amb-n circle{fill:#4e8ce8;animation:w-ambpulse 8s ease-in-out infinite;animation-delay:calc(var(--k)*-1.3s);animation-play-state:var(--w-play,running)}
-.w-amb-n circle.w-ring{fill:none;stroke:#4e8ce8;stroke-width:1.2;opacity:.26;animation:none}
-@keyframes w-ambpulse{0%,100%{opacity:.18}50%{opacity:.38}}
 .w-amb-s{position:absolute;top:-20%;left:0;width:55%;height:140%;background:linear-gradient(90deg,transparent,rgba(78,140,232,.22) 50%,transparent);transform:translate3d(-110%,0,0) rotate(18deg);animation:w-ambsweep 30s linear infinite;animation-play-state:var(--w-play,running);will-change:transform}
 .w-amb-s2{width:38%;animation-duration:42s;animation-delay:-16s;background:linear-gradient(90deg,transparent,rgba(143,182,236,.16) 50%,transparent)}
 @keyframes w-ambsweep{from{transform:translate3d(-110%,0,0) rotate(18deg)}to{transform:translate3d(300%,0,0) rotate(18deg)}}
 @media (max-height:620px){.w-amb-s{display:none}}
-@media (prefers-reduced-motion:reduce){.w-hamb,.w-amb-g,.w-amb-n circle,.w-amb-s{animation:none!important}.w-hamb{opacity:.55}.w-amb-s{display:none}}
+
+/* round 3: two chains of linked nodes in the free zones (above and below the text block on desktop, under the buttons on phone), brighter, with a light that runs along the lines (line opacity waves in sequence), no line ever over text */
+.w-hamb{opacity:1}
+@keyframes w-ambin{from{opacity:0}to{opacity:1}}
+.w-nets{position:absolute;inset:0;animation:w-netdrift 30s ease-in-out infinite alternate;animation-play-state:var(--w-play,running)}
+@keyframes w-netdrift{from{transform:translate3d(-8px,5px,0)}to{transform:translate3d(8px,-5px,0)}}
+.w-net{position:absolute;inset:0;display:none}
+.w-net svg{position:absolute;inset:0;width:100%;height:100%}
+.w-net line{stroke:#4e8ce8;stroke-width:1.3;vector-effect:non-scaling-stroke;opacity:.26;animation:w-lwave 12s ease-in-out infinite;animation-delay:calc(var(--e)*-1.1s);animation-play-state:var(--w-play,running)}
+@keyframes w-lwave{0%,100%{opacity:.2}12%{opacity:.62}28%{opacity:.26}}
+.w-net i{position:absolute;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:#7fb0f5;box-shadow:0 0 0 5px rgba(78,140,232,.14),0 0 14px rgba(78,140,232,.5);opacity:.5;animation:w-npulse 7s ease-in-out infinite;animation-delay:calc(var(--k)*-.9s);animation-play-state:var(--w-play,running)}
+.w-net i.m{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;box-shadow:0 0 0 7px rgba(78,140,232,.16),0 0 20px rgba(78,140,232,.6)}
+@keyframes w-npulse{0%,100%{opacity:.4}50%{opacity:.95}}
+@media (max-width:767px) and (min-height:621px){.w-net-p{display:block}}
+@media (max-width:767px) and (min-height:800px){.w-net-t{display:block}}
+@media (min-width:768px) and (min-height:621px) and (min-aspect-ratio:6/5){.w-net-db{display:block}}
+@media (min-width:768px) and (min-height:760px) and (min-aspect-ratio:6/5){.w-net-dt{display:block}}
+@media (prefers-reduced-motion:reduce){.w-hamb,.w-nets,.w-net line,.w-net i,.w-amb-s{animation:none!important}.w-amb-s{display:none}.w-net line{opacity:.3}.w-net i{opacity:.7}}
 
 .h15-b-panel:nth-child(1){--k:0}.h15-b-panel:nth-child(2){--k:1}.h15-b-panel:nth-child(3){--k:2}.h15-b-panel:nth-child(4){--k:3}.h15-b-panel:nth-child(5){--k:4}.h15-b-panel:nth-child(6){--k:5}.h15-c-plan:nth-child(2){--k:1}.h15-c-plan:nth-child(3){--k:2}
