@@ -109,4 +109,19 @@ html:not(.js) .w-rig{transform:translateY(-96px)}
 .h15-c-ph a{position:relative;z-index:1}
 @media (prefers-reduced-motion:reduce){.w-skel::after,.w-ring{display:none}.w-blk{transform:scaleY(.12)}}
 
+/* hero base: six-block systems stack (R6, Keeno 12-28). Drops in once with the crane ease, numerals fade in, a glint runs block by block. Decorative, no words that are not on the page (01 to 06 are the system numerals). */
+.w-hstack{position:absolute;left:var(--gut);bottom:16px;z-index:1;pointer-events:none}
+.w-hs-row{display:flex;align-items:flex-end;gap:8px}
+.w-hs-row span{display:flex;flex-direction:column;align-items:center;gap:7px}
+.w-hs-row i{position:relative;display:block;width:34px;height:calc(14px + var(--k)*7px);border-radius:6px;overflow:hidden;background:linear-gradient(160deg,#7fb0f5,#1d5fbf);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 0 14px rgba(78,140,232,.32);animation:w-hdrop 1.1s cubic-bezier(.3,.1,.2,1) both;animation-delay:calc(.9s + var(--k)*.13s)}
+.w-hs-row i::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.34) 50%,transparent 65%);transform:translateX(-130%);animation:w-hglint 6.5s ease-in-out infinite;animation-delay:calc(2.8s + var(--k)*.16s);animation-play-state:var(--w-play,running)}
+.w-hs-row b{font:500 14px/1 var(--font-body);letter-spacing:.06em;color:var(--tint);opacity:0;animation:w-hfade .6s ease both;animation-delay:calc(1.7s + var(--k)*.13s)}
+@keyframes w-hdrop{0%{opacity:0;transform:translateY(-44px)}35%{opacity:1}62%{transform:translateY(4px)}74%{transform:translateY(0)}100%{opacity:1;transform:none}}
+@keyframes w-hglint{0%,60%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+@keyframes w-hfade{to{opacity:.85}}
+@media (max-height:620px){.w-hstack{display:none}}
+@media (min-width:768px){.w-hstack{bottom:28px}.w-hs-row{gap:10px}.w-hs-row i{width:44px;height:calc(18px + var(--k)*9px)}.w-hs-row b{font-size:14px}}
+@media (min-width:1100px){.w-hstack{left:max(var(--gut),calc((100% - var(--maxw))/2 + var(--gut)))}}
+@media (prefers-reduced-motion:reduce){.w-hs-row i,.w-hs-row i::after,.w-hs-row b{animation:none!important}.w-hs-row b{opacity:.85}.w-hs-row i::after{display:none}}
+
 .h15-b-panel:nth-child(1){--k:0}.h15-b-panel:nth-child(2){--k:1}.h15-b-panel:nth-child(3){--k:2}.h15-b-panel:nth-child(4){--k:3}.h15-b-panel:nth-child(5){--k:4}.h15-b-panel:nth-child(6){--k:5}.h15-c-plan:nth-child(2){--k:1}.h15-c-plan:nth-child(3){--k:2}
