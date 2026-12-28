@@ -168,10 +168,4 @@ html:not(.js) .w-rig{transform:translateY(-96px)}
 .w-hglow{left:max(0px,calc((100% - var(--maxw))/2 + var(--gut) - 100px))}
 @media (max-width:370px) and (max-height:699px){.w-net-p{display:none}}
 
-/* round 6: the glow travels about 500 px per 24 s (so two stills 12 s apart differ clearly), and carries a faint dot grid INSIDE it (about 2 px dots, 28 px pitch, about 6 percent), masked to the upper part of the glow so it drifts with it and is gone before the body copy. No lines, no nodes. */
-.w-hglow{animation:w-glowdrift 24s ease-in-out infinite alternate}
-@keyframes w-glowdrift{from{transform:translate3d(-140px,-60px,0) scale(1);opacity:.24}to{transform:translate3d(330px,120px,0) scale(1.18);opacity:.34}}
-.w-hglow::after{content:"";position:absolute;inset:0;border-radius:50%;background-image:radial-gradient(circle,#8fb6ec 0,#8fb6ec 1px,transparent 1.6px);background-size:28px 28px;opacity:.26;-webkit-mask-image:radial-gradient(closest-side,#000 0,#000 40%,transparent 95%),linear-gradient(to bottom,#000 0,#000 26%,transparent 42%);-webkit-mask-composite:source-in;mask-image:radial-gradient(closest-side,#000 0,#000 40%,transparent 95%),linear-gradient(to bottom,#000 0,#000 26%,transparent 42%);mask-composite:intersect}
-@media (prefers-reduced-motion:reduce){.w-hglow{animation:none!important;opacity:.28;transform:translate3d(60px,20px,0)}}
-
 .h15-b-panel:nth-child(1){--k:0}.h15-b-panel:nth-child(2){--k:1}.h15-b-panel:nth-child(3){--k:2}.h15-b-panel:nth-child(4){--k:3}.h15-b-panel:nth-child(5){--k:4}.h15-b-panel:nth-child(6){--k:5}.h15-c-plan:nth-child(2){--k:1}.h15-c-plan:nth-child(3){--k:2}
