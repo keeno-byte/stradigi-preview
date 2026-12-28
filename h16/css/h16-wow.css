@@ -124,4 +124,20 @@ html:not(.js) .w-rig{transform:translateY(-96px)}
 @media (min-width:1100px){.w-hstack{left:max(var(--gut),calc((100% - var(--maxw))/2 + var(--gut)))}}
 @media (prefers-reduced-motion:reduce){.w-hs-row i,.w-hs-row i::after,.w-hs-row b{animation:none!important}.w-hs-row b{opacity:.85}.w-hs-row i::after{display:none}}
 
+/* hero ambient layer (R6 round 2, Keeno 12-28): six faint nodes linked by faint lines drift and breathe behind the headline, with two slow light bands crossing. Low opacity (about 10 to 25 percent), 26 to 30 s loops, transform and opacity only, nothing blurred, paused off screen, still frame under reduced motion. */
+.w-hamb{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;opacity:.55;animation:w-ambin 2.2s ease .2s both}
+@keyframes w-ambin{from{opacity:0}to{opacity:.55}}
+.w-hamb svg{position:absolute;inset:0;width:100%;height:100%}
+.w-amb-g{transform-origin:500px 500px;animation:w-ambdrift 28s ease-in-out infinite alternate;animation-play-state:var(--w-play,running)}
+@keyframes w-ambdrift{from{transform:translate3d(-16px,10px,0) rotate(-1.6deg)}to{transform:translate3d(16px,-10px,0) rotate(1.6deg)}}
+.w-amb-l line{stroke:#4e8ce8;stroke-width:1.4;opacity:.32}
+.w-amb-n circle{fill:#4e8ce8;animation:w-ambpulse 8s ease-in-out infinite;animation-delay:calc(var(--k)*-1.3s);animation-play-state:var(--w-play,running)}
+.w-amb-n circle.w-ring{fill:none;stroke:#4e8ce8;stroke-width:1.2;opacity:.26;animation:none}
+@keyframes w-ambpulse{0%,100%{opacity:.18}50%{opacity:.38}}
+.w-amb-s{position:absolute;top:-20%;left:0;width:55%;height:140%;background:linear-gradient(90deg,transparent,rgba(78,140,232,.22) 50%,transparent);transform:translate3d(-110%,0,0) rotate(18deg);animation:w-ambsweep 30s linear infinite;animation-play-state:var(--w-play,running);will-change:transform}
+.w-amb-s2{width:38%;animation-duration:42s;animation-delay:-16s;background:linear-gradient(90deg,transparent,rgba(143,182,236,.16) 50%,transparent)}
+@keyframes w-ambsweep{from{transform:translate3d(-110%,0,0) rotate(18deg)}to{transform:translate3d(300%,0,0) rotate(18deg)}}
+@media (max-height:620px){.w-amb-s{display:none}}
+@media (prefers-reduced-motion:reduce){.w-hamb,.w-amb-g,.w-amb-n circle,.w-amb-s{animation:none!important}.w-hamb{opacity:.55}.w-amb-s{display:none}}
+
 .h15-b-panel:nth-child(1){--k:0}.h15-b-panel:nth-child(2){--k:1}.h15-b-panel:nth-child(3){--k:2}.h15-b-panel:nth-child(4){--k:3}.h15-b-panel:nth-child(5){--k:4}.h15-b-panel:nth-child(6){--k:5}.h15-c-plan:nth-child(2){--k:1}.h15-c-plan:nth-child(3){--k:2}
