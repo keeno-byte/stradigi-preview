@@ -150,4 +150,10 @@ html:not(.js) .w-rig{transform:translateY(-96px)}
 @media (min-width:768px) and (min-height:760px) and (min-aspect-ratio:6/5){.w-net-dt{display:block}}
 @media (prefers-reduced-motion:reduce){.w-hamb,.w-nets,.w-net line,.w-net i,.w-amb-s{animation:none!important}.w-amb-s{display:none}.w-net line{opacity:.3}.w-net i{opacity:.7}}
 
+/* round 4 (final touch, Keeno: movement BEHIND THE TITLE): on desktop a slow soft blue glow drifts behind the headline block. No lines, no nodes there. transform and opacity only, 36 s loop, 9 to 14 percent. */
+.w-hglow{position:absolute;left:6%;top:24%;width:640px;height:480px;border-radius:50%;background:radial-gradient(closest-side,rgba(78,140,232,.9),rgba(78,140,232,0));opacity:.12;display:none;animation:w-glowdrift 36s ease-in-out infinite alternate;animation-play-state:var(--w-play,running);will-change:transform}
+@keyframes w-glowdrift{from{transform:translate3d(-40px,-24px,0) scale(1);opacity:.09}to{transform:translate3d(110px,48px,0) scale(1.14);opacity:.14}}
+@media (min-width:768px) and (min-height:621px) and (min-aspect-ratio:6/5){.w-hglow{display:block}}
+@media (prefers-reduced-motion:reduce){.w-hglow{animation:none!important;opacity:.12}}
+
 .h15-b-panel:nth-child(1){--k:0}.h15-b-panel:nth-child(2){--k:1}.h15-b-panel:nth-child(3){--k:2}.h15-b-panel:nth-child(4){--k:3}.h15-b-panel:nth-child(5){--k:4}.h15-b-panel:nth-child(6){--k:5}.h15-c-plan:nth-child(2){--k:1}.h15-c-plan:nth-child(3){--k:2}
